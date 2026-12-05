@@ -31,7 +31,7 @@ export const de: UIStrings = {
     privacy: {
       title: "Datenschutzerklärung",
       description:
-        "Spiele von Kitto Studio speichern deinen Fortschritt auf deinem Gerät. Keine Konten, keine Analyse, keine Werbung, kein Tracking."
+        "Spiele von Kitto Studio speichern deinen Fortschritt auf deinem Gerät. Die Spielanalyse läuft unter einer zufälligen ID und lässt sich ausschalten. Keine Konten, keine Werbung, kein Tracking."
     },
     terms: {
       title: "Nutzungsbedingungen",
@@ -41,7 +41,7 @@ export const de: UIStrings = {
     deleteData: {
       title: "Daten löschen",
       description:
-        "So löschst du deine Daten aus Spielen von Kitto Studio: kein Konto, nichts auf unseren Servern, du löschst sie auf deinem Gerät."
+        "So löschst du deine Daten aus Spielen von Kitto Studio: Lösche die Spieldaten auf deinem Gerät und schick uns deine Spieler-ID per E-Mail, um die Analysedaten zu löschen."
     },
     notFound: {
       title: "Seite nicht gefunden",
@@ -259,7 +259,8 @@ export const de: UIStrings = {
       game: "Der Name des Spiels",
       device: "Das Modell deines Handys oder Tablets",
       os: "Die iOS- oder Android-Version (steht in den Einstellungen)",
-      what: "Was passiert ist und was du erwartet hast. Ein Screenshot hilft sehr."
+      what: "Was passiert ist und was du erwartet hast. Ein Screenshot hilft sehr.",
+      playerId: "Deine Spieler-ID aus den Einstellungen des Spiels, wenn es um deine Daten geht"
     },
     faq: {
       title: "Häufige Fragen",
@@ -298,8 +299,9 @@ export const de: UIStrings = {
     mailSubject: "Delete my data",
     deleted: "Gelöscht",
     kept: "Aufbewahrt",
-    nothing: "Nichts.",
-    nothingNote: "Nach der Löschung bewahren wir keine deiner Daten auf."
+    keptValue: "Nur Statistiken.",
+    keptNote:
+      "Statistiken über alle Spielerinnen und Spieler zusammen, zum Beispiel „wie viele Spielerinnen und Spieler haben Kapitel 2 abgeschlossen“. Sie enthalten deine Spieler-ID nicht und lassen sich nicht auf dich zurückverfolgen."
   },
   notFound: {
     title: "Seite nicht gefunden",

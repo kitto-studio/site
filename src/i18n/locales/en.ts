@@ -30,7 +30,7 @@ export const en: UIStrings = {
     privacy: {
       title: "Privacy Policy",
       description:
-        "Kitto Studio games keep your progress on your device. No accounts, no analytics, no ads, no tracking."
+        "Kitto Studio games keep your progress on your device. Game analytics runs under a random ID and can be switched off. No accounts, no ads, no tracking."
     },
     terms: {
       title: "Terms of Use",
@@ -39,7 +39,7 @@ export const en: UIStrings = {
     deleteData: {
       title: "Delete your data",
       description:
-        "How to delete your data from Kitto Studio games: no account, nothing on our servers, clear it on your device."
+        "How to delete your data from Kitto Studio games: clear the game on your device, and email us your player ID to delete the analytics."
     },
     notFound: {
       title: "Page not found",
@@ -256,7 +256,8 @@ export const en: UIStrings = {
       game: "The name of the game",
       device: "Your phone or tablet model",
       os: "The iOS or Android version (you find it in Settings)",
-      what: "What happened, and what you expected. A screenshot helps a lot."
+      what: "What happened, and what you expected. A screenshot helps a lot.",
+      playerId: "Your player ID from the game settings, if your question is about your data"
     },
     faq: {
       title: "Common questions",
@@ -294,8 +295,9 @@ export const en: UIStrings = {
     mailSubject: "Delete my data",
     deleted: "Deleted",
     kept: "Kept",
-    nothing: "Nothing.",
-    nothingNote: "We do not keep any of your data after deletion."
+    keptValue: "Statistics only.",
+    keptNote:
+      "Statistics about all players together, for example “how many players finished chapter 2”. They do not contain your player ID and cannot be traced back to you."
   },
   notFound: {
     title: "Page not found",

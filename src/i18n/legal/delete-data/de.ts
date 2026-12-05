@@ -2,8 +2,9 @@
  * @file German «Daten löschen», translated from `en.ts`.
  *
  * Same sections, blocks, slots and tags as `en.ts`; only the words are translated. Menu labels are
- * the ones Android and iOS show in German. The mail subject stays «Delete my data», the same as
- * `deleteData.mailSubject` in `locales/de.ts`.
+ * the ones Android and iOS show in German. The mail subjects stay English: «Delete my data», the
+ * same as `deleteData.mailSubject` in `locales/de.ts`, and «Copy of my data». The address slot is
+ * `{email:support}`.
  */
 import type { LegalDocument } from "../../types";
 
@@ -12,22 +13,45 @@ export const deleteDataDe: LegalDocument = {
   intro: "Auf dieser Seite erfährst du, wie du deine Daten aus Spielen von Kitto Studio löschst.",
   inShort: [
     "Es gibt kein Konto, also auch kein Konto zum Löschen.",
-    "Wir speichern keine Spieldaten auf unseren Servern.",
-    "Spieldaten liegen nur auf deinem Gerät. Du kannst sie mit ein paar Fingertipps selbst löschen.",
-    "Wenn du uns geschrieben hast, löschen wir deine E-Mails innerhalb von 30 Tagen nach deiner Anfrage."
+    "Dein Fortschritt und deine Einstellungen liegen nur auf deinem Gerät. Du kannst sie mit ein paar Fingertipps selbst löschen.",
+    "Die Analysedaten des Spiels liegen auf unserem Server unter einer zufälligen Spieler-ID. Um sie zu löschen, schick uns die ID per E-Mail.",
+    "Wir löschen sie innerhalb von 30 Tagen und schicken dir eine Bestätigung."
   ],
   sections: [
     {
-      id: "nothing",
-      heading: "Kein Konto, nichts auf unseren Servern",
+      id: "what",
+      heading: "Was wir haben und was wir nicht haben",
       blocks: [
         {
           kind: "paragraph",
-          html: "Unsere Spiele haben keine Konten und senden uns keine Daten. Dein Fortschritt und deine Einstellungen werden nur auf deinem Gerät gespeichert."
+          html: "Unsere Spiele haben keine Konten. Dein Fortschritt und deine Einstellungen werden nur auf deinem Gerät gespeichert."
         },
         {
           kind: "paragraph",
-          html: "Auf unserer Seite gibt es also nichts zu löschen. Du hast die volle Kontrolle über deine Spieldaten."
+          html: 'Auf unserem Server haben wir die Analysedaten, die das Spiel gesendet hat: Spielstatistiken, Käufe und Fehlerberichte unter deiner zufälligen Spieler-ID. Was das ist, erklären wir in unserer <a href="{route:privacy}">Datenschutzerklärung</a>.'
+        }
+      ]
+    },
+    {
+      id: "analytics",
+      heading: "Analysedaten löschen",
+      blocks: [
+        {
+          kind: "steps",
+          items: [
+            "Öffne das Spiel und dann die Einstellungen. Suche deine <b>Spieler-ID</b> und kopiere sie.",
+            "Wenn du nicht möchtest, dass neue Daten erhoben werden, schalte an derselben Stelle die Analyse aus.",
+            "Schreib an {email:support} mit dem Betreff „Delete my data“ und füge die Spieler-ID ein.",
+            "Wir löschen die Datensätze dieser ID innerhalb von 30 Tagen und schicken dir eine Bestätigung."
+          ]
+        },
+        {
+          kind: "list",
+          items: [
+            "Schick die ID, bevor du das Spiel löschst. Die ID liegt im Spielstand. Ohne sie können wir deine Datensätze nicht finden. Sie werden dann nach ihren eigenen Fristen gelöscht, wie es in der Datenschutzerklärung steht.",
+            "Wenn die Analyse eingeschaltet bleibt, sendet das Spiel auch nach der Löschung weiter Daten.",
+            "Auf dieselbe Weise kannst du eine Kopie deiner Daten anfordern. Schreib „Copy of my data“ in den Betreff."
+          ]
         }
       ]
     },
@@ -80,7 +104,7 @@ export const deleteDataDe: LegalDocument = {
         {
           kind: "steps",
           items: [
-            "Schreib an {email:delete}, und zwar von der Adresse, die du vorher verwendet hast.",
+            "Schreib an {email:support}, und zwar von der Adresse, die du vorher verwendet hast.",
             "Verwende den Betreff „Delete my data“.",
             "Wir löschen deine Nachrichten innerhalb von 30 Tagen und schicken dir eine Bestätigung."
           ]
@@ -94,8 +118,9 @@ export const deleteDataDe: LegalDocument = {
         {
           kind: "list",
           items: [
-            "Dein Spielfortschritt und deine Einstellungen. Du löschst sie auf deinem Gerät.",
-            "Deine E-Mails und deine E-Mail-Adresse. Wir löschen sie, wenn du darum bittest."
+            "Die Datensätze, die unter deiner Spieler-ID auf unserem Server gespeichert sind: Ereignisse, Käufe, Fehlerberichte, Aktivität nach Tagen. Wir löschen sie, wenn du darum bittest.",
+            "Deine E-Mails und deine E-Mail-Adresse. Wir löschen sie, wenn du darum bittest.",
+            "Dein Spielfortschritt und deine Einstellungen. Du löschst sie auf deinem Gerät."
           ]
         }
       ]
@@ -106,7 +131,7 @@ export const deleteDataDe: LegalDocument = {
       blocks: [
         {
           kind: "paragraph",
-          html: 'Schreib an {email:delete}. Wie wir mit Daten umgehen, erklären wir in unserer <a href="{route:privacy}">Datenschutzerklärung</a>.'
+          html: 'Schreib an {email:support}. Wie wir mit Daten umgehen, erklären wir in unserer <a href="{route:privacy}">Datenschutzerklärung</a>.'
         }
       ]
     }

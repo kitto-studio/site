@@ -8,11 +8,12 @@ import type { LegalDocument } from "../../types";
 /** The Spanish «Privacy Policy» document. */
 export const privacyEs: LegalDocument = {
   intro:
-    "Esta política explica qué ocurre con tu información cuando juegas a los juegos de Kitto, visitas kitto.studio o nos escribes. En pocas palabras: nuestros juegos guardan todo en tu dispositivo y no recopilamos datos personales.",
+    "Esta política explica qué ocurre con tu información cuando juegas a los juegos de Kitto, visitas kitto.studio o nos escribes. En pocas palabras: tu progreso se queda en tu dispositivo. El juego nos envía estadísticas sobre cómo se juega e informes de errores bajo un ID de jugador aleatorio. Puedes desactivarlo en los ajustes del juego.",
   inShort: [
     "Nuestros juegos guardan el progreso y los ajustes solo en tu dispositivo.",
-    "Sin cuentas, sin analíticas, sin publicidad, sin rastreo.",
-    "No recopilamos ni vendemos datos personales.",
+    "El juego nos envía estadísticas de juego e informes de errores bajo un ID de jugador aleatorio. No es tu nombre, ni tu correo electrónico, ni tu dispositivo.",
+    "Puedes desactivar las analíticas en los ajustes del juego en cualquier momento.",
+    "Sin cuentas, sin publicidad, sin rastreo entre apps. No vendemos ni compartimos tus datos.",
     "Si nos escribes, usamos tu dirección solo para responderte."
   ],
   sections: [
@@ -22,7 +23,7 @@ export const privacyEs: LegalDocument = {
       blocks: [
         {
           kind: "paragraph",
-          html: "Kitto Studio es un pequeño estudio familiar. Hacemos juegos de puzles para móviles. Kitto Studio está gestionado por una persona física, Hanna Kucherenko, Calle Ventura Selva González 9, Bungalow 28, 03130 Gran Alacant, Santa Pola (Alicante), España, que es la responsable del tratamiento de la información descrita en esta política. Puedes contactar con nosotros en {email:support}."
+          html: "Kitto Studio es un pequeño estudio familiar. Hacemos juegos de puzles para móviles. Kitto Studio está gestionado por una persona física, Hanna Kucherenko, Calle Ventura Selva González 9, Bungalow 28, 03130 Gran Alacant, Santa Pola (Alicante), España, que es la responsable de la información descrita en esta política y la responsable del tratamiento de estos datos. Puedes contactar con nosotros en {email:support}."
         }
       ]
     },
@@ -43,7 +44,7 @@ export const privacyEs: LegalDocument = {
     },
     {
       id: "games",
-      heading: "Nuestros juegos",
+      heading: "Qué se queda en tu dispositivo",
       blocks: [
         {
           kind: "paragraph",
@@ -53,15 +54,142 @@ export const privacyEs: LegalDocument = {
           kind: "list",
           items: [
             "<strong>Sin cuentas.</strong> Nunca te registras ni inicias sesión.",
-            "<strong>Sin analíticas.</strong> No medimos cómo juegas.",
-            "<strong>Sin publicidad.</strong> Nuestros juegos no muestran anuncios.",
-            "<strong>Sin rastreo.</strong> No te seguimos a través de otras apps ni sitios web.",
-            "<strong>Sin SDK que recopilen datos.</strong> No usamos SDK de terceros que recopilen datos personales."
+            "<strong>Sin publicidad.</strong> Nuestros juegos no muestran anuncios y no usan tu ID de publicidad.",
+            "<strong>Sin rastreo.</strong> No te seguimos a través de otras apps, juegos ni sitios web.",
+            "<strong>Sin SDK que recopilen datos.</strong> No usamos SDK de terceros que recopilen datos personales. Las analíticas son nuestras y funcionan en nuestro propio servidor."
+          ]
+        }
+      ]
+    },
+    {
+      id: "analytics",
+      heading: "Qué nos envía el juego",
+      blocks: [
+        {
+          kind: "paragraph",
+          html: 'Nuestros juegos usan Moku Analytics, nuestra propia herramienta. Envía lo siguiente a nuestro servidor en <span translate="no">analytics.kitto.studio</span>:'
+        },
+        {
+          kind: "list",
+          items: [
+            "<strong>Un ID de jugador aleatorio.</strong> Consulta la sección siguiente.",
+            "<strong>Cómo se juega.</strong> Cuándo empieza y termina una sesión, qué pasos del juego empiezas, terminas o fallas, la moneda del juego que ganas y gastas, las ofertas que ves y abres.",
+            "<strong>Compras.</strong> Que una compra se inició, se completó, falló o se canceló, qué producto era y una marca si la confirmación de la compra parece falsa. Ni el precio ni los datos de pago.",
+            "<strong>Datos técnicos.</strong> La versión del juego, iOS o Android y su versión, el modelo del dispositivo cuando el juego puede leerlo, la cantidad de memoria, el idioma del juego, la región configurada en los ajustes de tu dispositivo, la velocidad de fotogramas y el uso de memoria.",
+            "<strong>Informes de errores.</strong> El tipo de error, el mensaje de error y el lugar en nuestro código, la pantalla en la que estabas y los últimos eventos del juego antes del error."
+          ]
+        },
+        { kind: "paragraph", html: "Qué no recopilamos:" },
+        {
+          kind: "list",
+          items: [
+            "Tu dirección IP no se guarda y no se usa para localizarte. No recopilamos tu ubicación.",
+            "Ni nombre, ni correo electrónico, ni número de teléfono, ni contactos, ni fotos.",
+            "Ni ID de publicidad ni ID del dispositivo.",
+            "Ningún texto que escribas. El juego no tiene chat."
+          ]
+        }
+      ]
+    },
+    {
+      id: "player-id",
+      heading: "Tu ID de jugador",
+      blocks: [
+        {
+          kind: "list",
+          items: [
+            "El juego crea un ID de jugador aleatorio la primera vez que envía analíticas. Son 22 caracteres aleatorios.",
+            "Se guarda en los datos guardados del juego en tu dispositivo. Puedes verlo en los ajustes del juego.",
+            "Se crea para un solo juego. Otro juego de Kitto tiene un ID distinto, y no los vinculamos.",
+            "No está ligado a tu dispositivo, tu nombre, tu correo electrónico ni tu ID de publicidad.",
+            "El juego lo sustituye por un nuevo ID aleatorio cada 13 meses. Después de eso te vemos como un jugador nuevo."
           ]
         },
         {
           kind: "paragraph",
-          html: "No recopilamos datos personales a través de nuestros juegos, así que no tenemos ninguno que vender o compartir."
+          html: "El ID no nos dice quién eres. Pero marca los registros de un jugador, así que la ley trata estos registros como datos personales."
+        }
+      ]
+    },
+    {
+      id: "purposes",
+      heading: "Por qué usamos estos datos",
+      blocks: [
+        { kind: "paragraph", html: "Usamos los datos para tres cosas:" },
+        {
+          kind: "list",
+          items: [
+            "para ver cómo se juega al juego, en forma de estadísticas, y así poder mejorarlo;",
+            "para encontrar y corregir errores y pantallas lentas;",
+            "para ver qué productos se compran y detectar compras falsas."
+          ]
+        },
+        {
+          kind: "paragraph",
+          html: "Nuestra base jurídica es nuestro interés legítimo en hacer un juego que funcione bien (artículo 6, apartado 1, letra f), del RGPD). La medición es limitada: solo para este juego, solo para nosotros, y el resultado son estadísticas sobre todos los jugadores en conjunto."
+        },
+        {
+          kind: "paragraph",
+          html: "No usamos los datos para publicidad. No elaboramos un perfil tuyo. No tomamos decisiones automatizadas sobre ti. No combinamos los datos con datos de otras fuentes."
+        },
+        {
+          kind: "paragraph",
+          html: "Abrimos los registros de un jugador solo en un caso: ese jugador escribió a soporte y nos envió su ID de jugador."
+        },
+        {
+          kind: "paragraph",
+          html: "No tienes que darnos estos datos. El juego funciona igual con las analíticas desactivadas."
+        }
+      ]
+    },
+    {
+      id: "opt-out",
+      heading: "Cómo desactivar las analíticas",
+      blocks: [
+        {
+          kind: "paragraph",
+          html: "Abre los ajustes del juego y desactiva las analíticas."
+        },
+        {
+          kind: "list",
+          items: [
+            "Mientras están desactivadas, el juego no envía analíticas: ni eventos, ni compras, ni informes de errores.",
+            "Puedes volver a activarlas en cualquier momento. El juego usa entonces el mismo ID de jugador que antes.",
+            "El juego puede seguir pidiendo la hora actual a nuestro servidor. Esta petición no lleva ningún ID de jugador y no se guarda nada."
+          ]
+        },
+        {
+          kind: "paragraph",
+          html: "Este interruptor es la forma de oponerte a las analíticas. No necesitas escribirnos ni dar un motivo."
+        }
+      ]
+    },
+    {
+      id: "retention",
+      heading: "Cuánto tiempo los conservamos",
+      blocks: [
+        {
+          kind: "list",
+          items: [
+            "Registros detallados, los eventos y los informes de errores tal como los envió el juego: hasta 30 días.",
+            "Tu actividad por día: 32 días.",
+            "Una línea para tu ID de jugador (primer día, último mes, versión del juego, plataforma, región): hasta 13 meses después del último mes en que jugaste con ese ID.",
+            "Las estadísticas sobre todos los jugadores en conjunto no contienen tu ID de jugador. Las conservamos sin límite de tiempo."
+          ]
+        }
+      ]
+    },
+    {
+      id: "recipients",
+      heading: "Quién recibe los datos",
+      blocks: [
+        {
+          kind: "paragraph",
+          html: 'Nuestro servidor y su base de datos funcionan en Cloudflare, en nuestra propia cuenta. Cloudflare trata los datos por nosotros y siguiendo nuestras instrucciones. La base de datos se almacena en la Unión Europea. Las peticiones viajan por la red de Cloudflare, que funciona en todo el mundo. Para las transferencias fuera de la UE, Cloudflare se basa en el EU-U.S. Data Privacy Framework (Marco de Privacidad de Datos UE-EE. UU.) y en cláusulas contractuales tipo. Lee la <a href="https://www.cloudflare.com/privacypolicy/" rel="noopener">Política de privacidad de Cloudflare</a>.'
+        },
+        {
+          kind: "paragraph",
+          html: "Nadie más recibe los datos. Ni redes publicitarias, ni empresas de analítica, ni intermediarios de datos. No vendemos tus datos y no los compartimos."
         }
       ]
     },
@@ -72,6 +200,10 @@ export const privacyEs: LegalDocument = {
         {
           kind: "paragraph",
           html: "Si un juego ofrece compras, las procesa el App Store de Apple o Google Play según sus propias condiciones. Nunca recibimos tus datos de pago."
+        },
+        {
+          kind: "paragraph",
+          html: "Después de una compra, el juego envía a nuestro servidor la confirmación de compra que recibió de la tienda. Nuestro servidor la comprueba con Apple o Google para detectar compras falsas. Guardamos el producto y el resultado de la comprobación bajo tu ID de jugador. No guardamos la confirmación en sí y no guardamos ningún dato de la cuenta de la tienda."
         },
         {
           kind: "paragraph",
@@ -90,6 +222,10 @@ export const privacyEs: LegalDocument = {
         {
           kind: "paragraph",
           html: "Los conservamos solo mientras los necesitemos para ayudarte. Los eliminamos cuando nos lo pidas."
+        },
+        {
+          kind: "paragraph",
+          html: "Si nos envías tu ID de jugador, lo usamos solo para encontrar tus registros y para hacer lo que nos has pedido."
         }
       ]
     },
@@ -117,7 +253,7 @@ export const privacyEs: LegalDocument = {
       blocks: [
         {
           kind: "paragraph",
-          html: "Nuestros juegos están pensados para jugadores de 13 años o más. No están dirigidos a menores de 13 años y no recopilamos a sabiendas datos personales de menores. De hecho, nuestros juegos no recopilan datos personales de nadie."
+          html: "Nuestros juegos están pensados para jugadores de 13 años o más. No están dirigidos a menores de 13 años y no recopilamos a sabiendas datos personales de menores."
         }
       ]
     },
@@ -132,16 +268,22 @@ export const privacyEs: LegalDocument = {
         {
           kind: "list",
           items: [
-            "acceder a los datos personales que tenemos sobre ti;",
+            "acceder a los datos personales que tenemos sobre ti y obtener una copia;",
             "rectificarlos;",
             "solicitar su supresión;",
-            "oponerte a la forma en que los usamos;",
-            "presentar una reclamación ante una autoridad de control en materia de protección de datos."
+            "oponerte a la forma en que los usamos, o pedirnos que limitemos ese uso;",
+            'presentar una reclamación ante una autoridad de control en materia de protección de datos. En España es la Agencia Española de Protección de Datos (<a href="https://www.aepd.es" rel="noopener">www.aepd.es</a>).'
           ]
         },
+        { kind: "paragraph", html: "Cómo ejercerlos:" },
         {
-          kind: "paragraph",
-          html: 'En la práctica, los únicos datos personales que podríamos tener son los de un correo que nos hayas enviado. Para ejercer cualquiera de estos derechos, escribe a {email:support}. Para eliminar tus datos, consulta <a href="{route:deleteData}">Eliminar tus datos</a>.'
+          kind: "list",
+          items: [
+            "<strong>Para oponerte:</strong> desactiva las analíticas en los ajustes del juego.",
+            '<strong>Para obtener una copia o eliminar tus datos:</strong> escribe a {email:support} e incluye tu ID de jugador. Lo encontrarás en los ajustes del juego. Respondemos en un plazo de 30 días. Los pasos están en <a href="{route:deleteData}">Eliminar tus datos</a>.',
+            "Solo podemos encontrar tus registros del juego por el ID de jugador. Sin él no podemos saber qué registros son tuyos.",
+            "No pedimos nada más: ni formulario, ni cuenta, ni documentos."
+          ]
         }
       ]
     },

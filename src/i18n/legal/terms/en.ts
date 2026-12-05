@@ -65,7 +65,11 @@ export const termsEn: LegalDocument = {
           kind: "paragraph",
           html: "If a game offers purchases, they are sold and processed by the Apple App Store or Google Play. Their terms apply to payments and refunds. To ask for a refund, contact the store where you made the purchase."
         },
-        { kind: "paragraph", html: "We never receive your payment details." }
+        { kind: "paragraph", html: "We never receive your payment details." },
+        {
+          kind: "paragraph",
+          html: 'After a purchase, the game checks it with our server to spot fake purchases. This check never takes a purchase away from you. See our <a href="{route:privacy}">Privacy Policy</a>.'
+        }
       ]
     },
     {
@@ -137,7 +141,7 @@ export const termsEn: LegalDocument = {
       blocks: [
         {
           kind: "paragraph",
-          html: 'How we handle information is explained in our <a href="{route:privacy}">Privacy Policy</a>. In short: our games keep everything on your device, and we do not collect personal data.'
+          html: 'How we handle information is explained in our <a href="{route:privacy}">Privacy Policy</a>. In short: your progress stays on your device. The game sends us gameplay statistics and error reports under a random player ID, and you can switch this off in the game settings.'
         }
       ]
     },

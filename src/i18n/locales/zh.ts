@@ -28,7 +28,7 @@ export const zh: UIStrings = {
     privacy: {
       title: "隐私政策",
       description:
-        "Kitto Studio 的游戏将进度保存在你的设备上。没有账号，没有数据分析，没有广告，没有追踪。"
+        "Kitto Studio 的游戏将进度保存在你的设备上。游戏的数据分析使用随机 ID，并且可以关闭。没有账号，没有广告，没有追踪。"
     },
     terms: {
       title: "使用条款",
@@ -37,7 +37,7 @@ export const zh: UIStrings = {
     deleteData: {
       title: "删除数据",
       description:
-        "如何删除 Kitto Studio 游戏中的数据：没有账号，我们的服务器上也没有任何数据，在你的设备上清除即可。"
+        "如何删除 Kitto Studio 游戏中的数据：在你的设备上清除游戏，并把你的玩家 ID 通过邮件发给我们，以删除分析数据。"
     },
     notFound: {
       title: "页面未找到",
@@ -249,7 +249,8 @@ export const zh: UIStrings = {
       game: "游戏名称",
       device: "你的手机或平板型号",
       os: "iOS 或 Android 版本（可在“设置”中查看）",
-      what: "发生了什么，以及你原本期望的结果。附上截图会很有帮助。"
+      what: "发生了什么，以及你原本期望的结果。附上截图会很有帮助。",
+      playerId: "游戏设置中的玩家 ID（如果你的问题与你的数据有关）"
     },
     faq: {
       title: "常见问题",
@@ -287,8 +288,9 @@ export const zh: UIStrings = {
     mailSubject: "删除我的数据",
     deleted: "已删除",
     kept: "已保留",
-    nothing: "无。",
-    nothingNote: "删除后，我们不会保留你的任何数据。"
+    keptValue: "仅统计数据。",
+    keptNote:
+      "关于全体玩家的汇总统计数据，例如“有多少玩家完成了第 2 章”。其中不包含你的玩家 ID，也无法追溯到你。"
   },
   notFound: {
     title: "页面未找到",

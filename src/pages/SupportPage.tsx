@@ -73,6 +73,7 @@ export function SupportPage({ locale }: SupportPageProps): VNode {
             <li>{text(letter.device)}</li>
             <li>{text(letter.os)}</li>
             <li>{text(letter.what)}</li>
+            <li>{text(letter.playerId)}</li>
           </ul>
         </PaperSheet>
         <Faq

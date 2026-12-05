@@ -235,12 +235,12 @@ export function splitSlot(template: string, slot: string): [before: string, afte
  * The `mailto:` link of the deletion request button.
  *
  * @param subject - The mail subject in the page's locale.
- * @returns A link to the deletion address with the encoded subject.
+ * @returns A link to the support address with the encoded subject.
  * @example
  * ```ts
- * deletionRequestHref("Delete my data"); // "mailto:delete@kitto.studio?subject=Delete%20my%20data"
+ * deletionRequestHref("Delete my data"); // "mailto:support@kitto.studio?subject=Delete%20my%20data"
  * ```
  */
 export function deletionRequestHref(subject: string): string {
-  return `mailto:${EMAILS.delete}?subject=${encodeURIComponent(subject)}`;
+  return `mailto:${EMAILS.support}?subject=${encodeURIComponent(subject)}`;
 }

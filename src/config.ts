@@ -21,12 +21,12 @@ export const SITE = {
 export const EMAILS = {
   /** Support and general questions. */
   support: "support@kitto.studio",
-  /** Data deletion requests. */
+  /** Older address for data deletion requests. The pages name `support` since 2026-12-05. */
   delete: "delete@kitto.studio"
 } as const;
 
 /** «Last updated» date of the legal pages, set at release (ISO date). */
-export const LEGAL_UPDATED = "2026-11-02";
+export const LEGAL_UPDATED = "2026-12-05";
 
 /**
  * Head defaults of every page, the same in the build and in the browser: the title template, the

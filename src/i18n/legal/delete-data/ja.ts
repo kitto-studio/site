@@ -1,9 +1,9 @@
 /**
  * @file Japanese «Delete your data», translated from the English text.
  *
- * Keeps every slot of the English document: `{email:delete}` and `{route:privacy}`. The menu labels
- * in the steps are the ones Android and iOS show in Japanese. The subject in the `email` steps is
- * the `deleteData.mailSubject` string of `locales/ja.ts`.
+ * Keeps every slot of the English document: `{email:support}` and `{route:privacy}`. The menu labels
+ * in the steps are the ones Android and iOS show in Japanese. The delete subject in the `analytics`
+ * and `email` steps is the `deleteData.mailSubject` string of `locales/ja.ts`.
  */
 import type { LegalDocument } from "../../types";
 
@@ -12,22 +12,45 @@ export const deleteDataJa: LegalDocument = {
   intro: "このページでは、Kitto Studio のゲームのデータを削除する方法を説明します。",
   inShort: [
     "アカウントがないため、削除するアカウントもありません。",
-    "ゲームのデータを私たちのサーバーには保存していません。",
-    "ゲームのデータはお使いの端末にのみ保存されています。数回のタップで、ご自身で削除できます。",
-    "メールをいただいた場合は、ご依頼から30日以内にメールを削除します。"
+    "進行状況と設定は、お使いの端末にのみ保存されています。数回のタップで、ご自身で削除できます。",
+    "ゲームの分析データは、ランダムなプレイヤー ID のもとで私たちのサーバーに保存されています。削除するには、その ID をメールでお送りください。",
+    "30日以内に削除し、確認のメールをお送りします。"
   ],
   sections: [
     {
-      id: "nothing",
-      heading: "アカウントなし、サーバーにもデータなし",
+      id: "what",
+      heading: "私たちが持っているものと持っていないもの",
       blocks: [
         {
           kind: "paragraph",
-          html: "私たちのゲームにはアカウントがなく、私たちにデータを送信することもありません。進行状況と設定は、お使いの端末にのみ保存されます。"
+          html: "私たちのゲームにはアカウントがありません。進行状況と設定は、お使いの端末にのみ保存されます。"
         },
         {
           kind: "paragraph",
-          html: "そのため、私たちの側で削除するものはありません。ゲームのデータは、すべてお客様ご自身で管理できます。"
+          html: '私たちのサーバーには、ゲームが送信した分析データがあります。お客様のランダムなプレイヤー ID のもとにある、プレイの統計、購入、エラーレポートです。その内容については、<a href="{route:privacy}">プライバシーポリシー</a>で説明しています。'
+        }
+      ]
+    },
+    {
+      id: "analytics",
+      heading: "分析データを削除する",
+      blocks: [
+        {
+          kind: "steps",
+          items: [
+            "ゲームを開き、続けて設定を開きます。<b>プレイヤー ID</b> を見つけてコピーします。",
+            "新しいデータを収集されたくない場合は、同じ場所で分析をオフにします。",
+            "件名を「データの削除依頼」として {email:support} にメールを送り、プレイヤー ID を貼り付けてください。",
+            "30日以内にこの ID の記録を削除し、確認のメールをお送りします。"
+          ]
+        },
+        {
+          kind: "list",
+          items: [
+            "ID は、ゲームを削除する前にお送りください。ID はゲームのセーブデータの中にあります。ID がなければ、私たちはお客様の記録を見つけることができません。その場合、記録はプライバシーポリシーに記載のとおり、所定の期間で削除されます。",
+            "分析がオンのままだと、削除の後もゲームはデータを送信し続けます。",
+            "同じ方法で、データの写しを請求することもできます。件名に「データの写しの請求」と書いてください。"
+          ]
         }
       ]
     },
@@ -80,7 +103,7 @@ export const deleteDataJa: LegalDocument = {
         {
           kind: "steps",
           items: [
-            "以前に使用したアドレスから {email:delete} にメールを送ってください。",
+            "以前に使用したアドレスから {email:support} にメールを送ってください。",
             "件名は「データの削除依頼」としてください。",
             "30日以内にメッセージを削除し、確認のメールをお送りします。"
           ]
@@ -94,8 +117,9 @@ export const deleteDataJa: LegalDocument = {
         {
           kind: "list",
           items: [
-            "ゲームの進行状況と設定。お使いの端末で、ご自身で削除します。",
-            "メールとメールアドレス。ご依頼に応じて、私たちが削除します。"
+            "お客様のプレイヤー ID のもとで私たちのサーバーに保存されている記録：イベント、購入、エラーレポート、日ごとのアクティビティ。ご依頼に応じて、私たちが削除します。",
+            "メールとメールアドレス。ご依頼に応じて、私たちが削除します。",
+            "ゲームの進行状況と設定。お使いの端末で、ご自身で削除します。"
           ]
         }
       ]
@@ -106,7 +130,7 @@ export const deleteDataJa: LegalDocument = {
       blocks: [
         {
           kind: "paragraph",
-          html: '{email:delete} までご連絡ください。データの取り扱いについては、<a href="{route:privacy}">プライバシーポリシー</a>で説明しています。'
+          html: '{email:support} までご連絡ください。データの取り扱いについては、<a href="{route:privacy}">プライバシーポリシー</a>で説明しています。'
         }
       ]
     }

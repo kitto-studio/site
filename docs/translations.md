@@ -56,8 +56,13 @@ Each pass runs over every string, in this order.
    in ja and zh.
 3. **Legal accuracy and layout.** Every fact is present in every legal text: owner Hanna
    Kucherenko, the address in Gran Alacant, law of Spain, audience 13+, progress only on the
-   device, no accounts, ads, analytics or tracking, purchases through the stores, both mail
-   addresses, 30 days and a confirmation, no cookies, Cloudflare server logs, the app ID
+   device, no accounts, ads or tracking, the game's own analytics (Moku Analytics on
+   `analytics.kitto.studio`): the random player ID of 22 characters, one per game, replaced every
+   13 months; what is sent and what is not (no IP address stored, no location); legitimate
+   interest; the switch in the game settings; 30 days, 32 days and 13 months of storage;
+   Cloudflare and storage in the EU; the purchase check; purchases through the stores; the
+   support mail address, 30 days and a confirmation, the AEPD, no cookies on the site, Cloudflare
+   server logs, the app ID
    `studio.kitto.memorymissing`. Slots and tags are the same as in `en`. Nav labels and buttons
    stay short.
 

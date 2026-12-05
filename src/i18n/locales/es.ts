@@ -32,7 +32,7 @@ export const es: UIStrings = {
     privacy: {
       title: "Política de privacidad",
       description:
-        "Los juegos de Kitto Studio guardan tu progreso en tu dispositivo. Sin cuentas, sin analíticas, sin anuncios, sin rastreo."
+        "Los juegos de Kitto Studio guardan tu progreso en tu dispositivo. Las analíticas del juego funcionan bajo un ID aleatorio y se pueden desactivar. Sin cuentas, sin anuncios, sin rastreo."
     },
     terms: {
       title: "Condiciones de uso",
@@ -42,7 +42,7 @@ export const es: UIStrings = {
     deleteData: {
       title: "Eliminar tus datos",
       description:
-        "Cómo eliminar tus datos de los juegos de Kitto Studio: sin cuenta, nada en nuestros servidores, bórralos en tu dispositivo."
+        "Cómo eliminar tus datos de los juegos de Kitto Studio: borra los datos del juego en tu dispositivo y envíanos por correo tu ID de jugador para eliminar las analíticas."
     },
     notFound: {
       title: "Página no encontrada",
@@ -259,7 +259,8 @@ export const es: UIStrings = {
       game: "El nombre del juego",
       device: "El modelo de tu teléfono o tableta",
       os: "La versión de iOS o Android (la encontrarás en Ajustes)",
-      what: "Qué pasó y qué esperabas. Una captura de pantalla ayuda mucho."
+      what: "Qué pasó y qué esperabas. Una captura de pantalla ayuda mucho.",
+      playerId: "Tu ID de jugador, de los ajustes del juego, si tu pregunta es sobre tus datos"
     },
     faq: {
       title: "Preguntas frecuentes",
@@ -298,8 +299,9 @@ export const es: UIStrings = {
     mailSubject: "Delete my data",
     deleted: "Se elimina",
     kept: "Se conserva",
-    nothing: "Nada.",
-    nothingNote: "Tras la eliminación, no conservamos ninguno de tus datos."
+    keptValue: "Solo estadísticas.",
+    keptNote:
+      "Estadísticas sobre todos los jugadores en conjunto, por ejemplo «cuántos jugadores terminaron el capítulo 2». No contienen tu ID de jugador y no se pueden vincular contigo."
   },
   notFound: {
     title: "Página no encontrada",

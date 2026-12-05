@@ -1,7 +1,7 @@
 /**
- * @file Delete your data page (A8): the Google Play data deletion URL. Six numbered sections plus
- * the developer and app card, the Android, iPhone and email steps as step tokens, the one orange
- * «Email a deletion request» button and the deleted-and-kept ledger.
+ * @file Delete your data page (A8): the Google Play data deletion URL. Seven numbered sections plus
+ * the developer and app card, the analytics, Android, iPhone and email steps as step tokens, the one
+ * orange «Email a deletion request» button and the deleted-and-kept ledger.
  */
 import type { ComponentChildren, VNode } from "preact";
 import { LegalDocument } from "../components/LegalDocument";
@@ -56,7 +56,7 @@ export function DeleteDataPage({ locale }: DeleteDataPageProps): VNode {
     </a>
   );
 
-  // The section's own list is the «Deleted» column; «Kept» is always nothing.
+  // The section's own list is the «Deleted» column; «Kept» is the statistics without a player ID.
   const ledger = (deleted: ComponentChildren): VNode => (
     <div data-legal-ledger>
       <div>
@@ -65,8 +65,8 @@ export function DeleteDataPage({ locale }: DeleteDataPageProps): VNode {
       </div>
       <div>
         <h3>{text(strings.kept)}</h3>
-        <p data-ledger-none>{text(strings.nothing)}</p>
-        <p>{text(strings.nothingNote)}</p>
+        <p data-ledger-kept>{text(strings.keptValue)}</p>
+        <p>{text(strings.keptNote)}</p>
       </div>
     </div>
   );
@@ -76,7 +76,7 @@ export function DeleteDataPage({ locale }: DeleteDataPageProps): VNode {
       locale={locale}
       id="deleteData"
       facts={facts}
-      sections={{ email: { after: requestButton }, kept: { wrap: ledger } }}
+      sections={{ analytics: { after: requestButton }, kept: { wrap: ledger } }}
     />
   );
 }
