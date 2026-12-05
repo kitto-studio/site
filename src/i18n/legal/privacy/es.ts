@@ -173,7 +173,7 @@ export const privacyEs: LegalDocument = {
           items: [
             "Registros detallados, los eventos y los informes de errores tal como los envió el juego: hasta 30 días.",
             "Tu actividad por día: 32 días.",
-            "Una línea para tu ID de jugador (primer día, último mes, versión del juego, plataforma, región): hasta 13 meses después del último mes en que jugaste con ese ID.",
+            "Una línea para tu ID de jugador (primer día, último mes, versión del juego, plataforma, región): hasta que pasen 13 meses desde el último mes en que jugaste con ese ID.",
             "Las estadísticas sobre todos los jugadores en conjunto no contienen tu ID de jugador. Las conservamos sin límite de tiempo."
           ]
         }

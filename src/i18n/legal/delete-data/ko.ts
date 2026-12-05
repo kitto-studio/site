@@ -103,7 +103,7 @@ export const deleteDataKo: LegalDocument = {
         {
           kind: "steps",
           items: [
-            "이전에 사용한 주소로 {email:support}에 메일을 보내 주십시오.",
+            "이전에 사용한 주소에서 {email:support}로 메일을 보내 주십시오.",
             "제목은 “내 데이터 삭제”로 해 주십시오.",
             "저희는 30일 이내에 메시지를 삭제하고 확인 메일을 보내 드립니다."
           ]

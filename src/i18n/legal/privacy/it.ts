@@ -173,7 +173,7 @@ export const privacyIt: LegalDocument = {
           items: [
             "Registrazioni dettagliate, cioè gli eventi e le segnalazioni di errore così come li ha inviati il gioco: fino a 30 giorni.",
             "La tua attività giorno per giorno: 32 giorni.",
-            "Una riga per il tuo ID giocatore (primo giorno, ultimo mese, versione del gioco, piattaforma, regione): fino a 13 mesi dopo l’ultimo mese in cui hai giocato con quell’ID.",
+            "Una riga per il tuo ID giocatore (primo giorno, ultimo mese, versione del gioco, piattaforma, regione): per 13 mesi dopo l’ultimo mese in cui hai giocato con quell’ID.",
             "Le statistiche su tutti i giocatori insieme non contengono il tuo ID giocatore. Le conserviamo senza limiti di tempo."
           ]
         }
