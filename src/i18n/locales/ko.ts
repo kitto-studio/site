@@ -30,7 +30,7 @@ export const ko: UIStrings = {
     privacy: {
       title: "개인정보 처리방침",
       description:
-        "Kitto Studio 게임은 진행 상황을 기기에 저장해요. 계정도, 분석도, 광고도, 추적도 없어요."
+        "Kitto Studio 게임은 진행 상황을 기기에 저장해요. 게임 분석은 무작위 ID로 이루어지고 끌 수 있어요. 계정도, 광고도, 추적도 없어요."
     },
     terms: {
       title: "이용약관",
@@ -39,7 +39,7 @@ export const ko: UIStrings = {
     deleteData: {
       title: "데이터 삭제",
       description:
-        "Kitto Studio 게임에서 데이터를 삭제하는 방법이에요. 계정도 없고 저희 서버에도 아무것도 없어요. 기기에서 직접 지우면 돼요."
+        "Kitto Studio 게임에서 데이터를 삭제하는 방법이에요. 기기에서 게임 데이터를 지우고, 분석 데이터를 삭제하려면 플레이어 ID를 메일로 보내 주세요."
     },
     notFound: {
       title: "페이지를 찾을 수 없어요",
@@ -254,7 +254,8 @@ export const ko: UIStrings = {
       game: "게임 이름",
       device: "휴대폰 또는 태블릿 모델",
       os: "iOS 또는 Android 버전(설정에서 확인할 수 있어요)",
-      what: "무슨 일이 있었는지, 원래 어떻게 될 거라 예상했는지. 스크린샷이 있으면 큰 도움이 돼요."
+      what: "무슨 일이 있었는지, 원래 어떻게 될 거라 예상했는지. 스크린샷이 있으면 큰 도움이 돼요.",
+      playerId: "데이터에 관한 문의라면 게임 설정에 있는 플레이어 ID"
     },
     faq: {
       title: "자주 묻는 질문",
@@ -292,8 +293,9 @@ export const ko: UIStrings = {
     mailSubject: "내 데이터 삭제",
     deleted: "삭제됨",
     kept: "보관됨",
-    nothing: "없음.",
-    nothingNote: "삭제 후에는 어떤 데이터도 보관하지 않아요."
+    keptValue: "통계만.",
+    keptNote:
+      "모든 플레이어를 합친 통계예요. 예를 들면 “챕터 2를 끝낸 플레이어 수” 같은 것이에요. 플레이어 ID가 들어 있지 않고, 누구의 것인지 거슬러 알아낼 수 없어요."
   },
   notFound: {
     title: "페이지를 찾을 수 없어요",

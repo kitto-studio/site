@@ -111,7 +111,7 @@ Give the stores the English pages.
 | Data deletion (Google Play) | <https://kitto.studio/en/delete-data/> |
 | Marketing (App Store) | <https://kitto.studio/> |
 
-Mail: `support@kitto.studio` for support, `delete@kitto.studio` for data deletion
+Mail: `support@kitto.studio` for support and data requests (the pages name it since 2026-12-05); `delete@kitto.studio` still works for older links
 (`src/config.ts`, `EMAILS`).
 
 ## Scripts

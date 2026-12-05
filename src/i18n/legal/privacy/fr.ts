@@ -9,11 +9,12 @@ import type { LegalDocument } from "../../types";
 /** The French «Privacy Policy» document. */
 export const privacyFr: LegalDocument = {
   intro:
-    "Cette politique explique ce que deviennent vos informations lorsque vous jouez aux jeux Kitto, visitez kitto.studio ou nous écrivez. En bref : nos jeux conservent tout sur votre appareil, et nous ne collectons aucune donnée personnelle.",
+    "Cette politique explique ce que deviennent vos informations lorsque vous jouez aux jeux Kitto, visitez kitto.studio ou nous écrivez. En bref : votre progression reste sur votre appareil. Le jeu nous envoie des statistiques sur la façon dont on y joue et des rapports d’erreur, sous un identifiant de joueur aléatoire. Vous pouvez désactiver cet envoi dans les réglages du jeu.",
   inShort: [
     "Nos jeux enregistrent la progression et les réglages uniquement sur votre appareil.",
-    "Pas de compte, pas de mesure d’audience, pas de publicité, pas de suivi.",
-    "Nous ne collectons ni ne vendons de données personnelles.",
+    "Le jeu nous envoie des statistiques de jeu et des rapports d’erreur sous un identifiant de joueur aléatoire. Ce n’est ni votre nom, ni votre adresse e-mail, ni votre appareil.",
+    "Vous pouvez désactiver la mesure d’audience à tout moment dans les réglages du jeu.",
+    "Pas de compte, pas de publicité, pas de suivi d’une application à l’autre. Nous ne vendons pas vos données et ne les partageons pas.",
     "Si vous nous écrivez, nous utilisons votre adresse uniquement pour vous répondre."
   ],
   sections: [
@@ -23,7 +24,7 @@ export const privacyFr: LegalDocument = {
       blocks: [
         {
           kind: "paragraph",
-          html: "Kitto Studio est un petit studio familial. Nous créons des jeux de réflexion pour téléphone. Kitto Studio est exploité par une personne physique, Hanna Kucherenko, Calle Ventura Selva González 9, Bungalow 28, 03130 Gran Alacant, Santa Pola (Alicante), Espagne, qui est responsable du traitement des informations décrites dans la présente politique. Vous pouvez nous contacter à l’adresse {email:support}."
+          html: "Kitto Studio est un petit studio familial. Nous créons des jeux de réflexion pour téléphone. Kitto Studio est exploité par une personne physique, Hanna Kucherenko, Calle Ventura Selva González 9, Bungalow 28, 03130 Gran Alacant, Santa Pola (Alicante), Espagne, qui est responsable des informations décrites dans la présente politique et responsable du traitement de ces données. Vous pouvez nous contacter à l’adresse {email:support}."
         }
       ]
     },
@@ -44,7 +45,7 @@ export const privacyFr: LegalDocument = {
     },
     {
       id: "games",
-      heading: "Nos jeux",
+      heading: "Ce qui reste sur votre appareil",
       blocks: [
         {
           kind: "paragraph",
@@ -54,15 +55,146 @@ export const privacyFr: LegalDocument = {
           kind: "list",
           items: [
             "<strong>Pas de compte.</strong> Vous n’avez jamais à vous inscrire ni à vous connecter.",
-            "<strong>Pas de mesure d’audience.</strong> Nous ne mesurons pas votre façon de jouer.",
-            "<strong>Pas de publicité.</strong> Nos jeux n’affichent aucune publicité.",
-            "<strong>Pas de suivi.</strong> Nous ne vous suivons pas d’une application ou d’un site web à l’autre.",
-            "<strong>Pas de SDK de collecte de données.</strong> Nous n’utilisons aucun SDK tiers qui collecte des données personnelles."
+            "<strong>Pas de publicité.</strong> Nos jeux n’affichent aucune publicité et n’utilisent pas votre identifiant publicitaire.",
+            "<strong>Pas de suivi.</strong> Nous ne vous suivons pas d’une application, d’un jeu ou d’un site web à l’autre.",
+            "<strong>Pas de SDK de collecte de données.</strong> Nous n’utilisons aucun SDK tiers qui collecte des données personnelles. La mesure d’audience est la nôtre et fonctionne sur notre propre serveur."
+          ]
+        }
+      ]
+    },
+    {
+      id: "analytics",
+      heading: "Ce que le jeu nous envoie",
+      blocks: [
+        {
+          kind: "paragraph",
+          html: 'Nos jeux utilisent Moku Analytics, notre propre outil. Il envoie les éléments suivants à notre serveur, à l’adresse <span translate="no">analytics.kitto.studio</span> :'
+        },
+        {
+          kind: "list",
+          items: [
+            "<strong>Un identifiant de joueur aléatoire.</strong> Voir la section suivante.",
+            "<strong>La façon dont on joue.</strong> Le début et la fin d’une session, les étapes du jeu que vous commencez, terminez ou ratez, la monnaie du jeu que vous gagnez et dépensez, les offres que vous voyez et ouvrez.",
+            "<strong>Les achats.</strong> Le fait qu’un achat a été commencé, terminé, a échoué ou a été annulé, le produit concerné, et une marque si la confirmation d’achat semble fausse. Ni le prix ni les informations de paiement.",
+            "<strong>Des données techniques.</strong> La version du jeu, iOS ou Android et sa version, le modèle de l’appareil quand le jeu peut le lire, la quantité de mémoire, la langue du jeu, la région définie dans les réglages de votre appareil, la fréquence d’images et l’utilisation de la mémoire.",
+            "<strong>Des rapports d’erreur.</strong> Le type d’erreur, le message d’erreur et l’endroit dans notre code, l’écran où vous étiez et les derniers événements du jeu avant l’erreur."
+          ]
+        },
+        { kind: "paragraph", html: "Ce que nous ne collectons pas :" },
+        {
+          kind: "list",
+          items: [
+            "Votre adresse IP n’est pas enregistrée et ne sert pas à vous localiser. Nous ne collectons pas votre position.",
+            "Ni nom, ni adresse e-mail, ni numéro de téléphone, ni contacts, ni photos.",
+            "Ni identifiant publicitaire ni identifiant d’appareil.",
+            "Aucun texte que vous saisissez. Le jeu n’a pas de chat."
+          ]
+        }
+      ]
+    },
+    {
+      id: "player-id",
+      heading: "Votre identifiant de joueur",
+      blocks: [
+        {
+          kind: "list",
+          items: [
+            "Le jeu crée un identifiant de joueur aléatoire la première fois qu’il envoie des données de mesure d’audience. Il se compose de 22 caractères aléatoires.",
+            "Il est conservé dans la sauvegarde du jeu, sur votre appareil. Vous pouvez le voir dans les réglages du jeu.",
+            "Il est créé pour un seul jeu. Un autre jeu Kitto a un identifiant différent, et nous ne les relions pas.",
+            "Il n’est lié ni à votre appareil, ni à votre nom, ni à votre adresse e-mail, ni à votre identifiant publicitaire.",
+            "Le jeu le remplace par un nouvel identifiant aléatoire tous les 13 mois. Après cela, nous vous voyons comme un nouveau joueur."
           ]
         },
         {
           kind: "paragraph",
-          html: "Nous ne collectons aucune donnée personnelle par l’intermédiaire de nos jeux : nous n’en avons donc aucune à vendre ou à partager."
+          html: "L’identifiant ne nous dit pas qui vous êtes. Mais il marque les enregistrements d’un même joueur : la loi considère donc ces enregistrements comme des données personnelles."
+        }
+      ]
+    },
+    {
+      id: "purposes",
+      heading: "Pourquoi nous utilisons ces données",
+      blocks: [
+        { kind: "paragraph", html: "Nous utilisons ces données pour trois choses :" },
+        {
+          kind: "list",
+          items: [
+            "voir comment on joue au jeu, sous forme de statistiques, afin de l’améliorer ;",
+            "trouver et corriger les erreurs et les écrans lents ;",
+            "voir quels produits sont achetés."
+          ]
+        },
+        {
+          kind: "paragraph",
+          html: "Notre base légale est notre intérêt légitime à créer un jeu qui fonctionne bien (article 6, paragraphe 1, point f, du RGPD). La mesure est limitée : uniquement pour ce jeu, uniquement pour nous, et le résultat est une statistique sur l’ensemble des joueurs."
+        },
+        {
+          kind: "paragraph",
+          html: "Séparément, nous vérifions les achats pour empêcher la fraude, et nous marquons un achat qui semble faux. Cela ne fait pas partie des statistiques. Notre base légale est notre intérêt légitime à prévenir la fraude (article 6, paragraphe 1, point f, du RGPD)."
+        },
+        {
+          kind: "paragraph",
+          html: "Nous n’utilisons pas ces données pour la publicité. Nous ne créons pas de profil vous concernant. Nous ne prenons aucune décision automatisée à votre sujet. Nous ne combinons pas ces données avec des données provenant d’autres sources."
+        },
+        {
+          kind: "paragraph",
+          html: "Nous n’ouvrons les enregistrements d’un joueur que dans un seul cas : ce joueur a écrit à l’assistance et nous a envoyé son identifiant de joueur. Nous le faisons parce que le joueur l’a demandé."
+        },
+        {
+          kind: "paragraph",
+          html: "Vous n’êtes pas obligé de nous fournir ces données. Le jeu fonctionne de la même façon lorsque la mesure d’audience est désactivée."
+        }
+      ]
+    },
+    {
+      id: "opt-out",
+      heading: "Comment désactiver la mesure d’audience",
+      blocks: [
+        {
+          kind: "paragraph",
+          html: "Ouvrez les réglages du jeu et désactivez la mesure d’audience."
+        },
+        {
+          kind: "list",
+          items: [
+            "Tant qu’elle est désactivée, le jeu n’envoie aucune donnée de mesure d’audience : ni événements, ni achats, ni rapports d’erreur.",
+            "Vous pouvez la réactiver à tout moment. Le jeu utilise alors le même identifiant de joueur qu’avant.",
+            "Le jeu peut tout de même demander l’heure actuelle à notre serveur. Cette requête ne contient aucun identifiant de joueur, et rien n’est enregistré."
+          ]
+        },
+        {
+          kind: "paragraph",
+          html: "Cet interrupteur est votre moyen de vous opposer à la mesure d’audience. Vous n’avez pas besoin de nous écrire ni de donner de raison."
+        }
+      ]
+    },
+    {
+      id: "retention",
+      heading: "Combien de temps nous les conservons",
+      blocks: [
+        {
+          kind: "list",
+          items: [
+            "Les enregistrements détaillés, c’est-à-dire les événements et les rapports d’erreur tels que le jeu les a envoyés : jusqu’à 30 jours.",
+            "Votre activité par jour : 32 jours.",
+            "Une ligne pour votre identifiant de joueur (premier jour, dernier mois, version du jeu, plateforme, région) : pendant 13 mois après le dernier mois où vous avez joué avec cet identifiant.",
+            "Les statistiques sur l’ensemble des joueurs ne contiennent pas votre identifiant de joueur. Nous les conservons sans limite de durée."
+          ]
+        }
+      ]
+    },
+    {
+      id: "recipients",
+      heading: "Qui reçoit les données",
+      blocks: [
+        {
+          kind: "paragraph",
+          html: 'Notre serveur et sa base de données fonctionnent chez Cloudflare, sur notre propre compte. Cloudflare traite les données pour nous et selon nos instructions. La base de données est stockée dans l’Union européenne. Les requêtes passent par le réseau de Cloudflare, qui fonctionne dans le monde entier. Pour les transferts hors de l’UE, Cloudflare s’appuie sur l’EU-U.S. Data Privacy Framework (cadre de protection des données UE-États-Unis) et sur les clauses contractuelles types. Ces clauses font partie du <a href="https://www.cloudflare.com/cloudflare-customer-dpa/" rel="noopener">Cloudflare Data Processing Addendum</a>. Consultez la <a href="https://www.cloudflare.com/privacypolicy/" rel="noopener">Politique de confidentialité de Cloudflare</a>.'
+        },
+        {
+          kind: "paragraph",
+          html: "Personne d’autre ne reçoit les données. Ni réseaux publicitaires, ni sociétés de mesure d’audience, ni courtiers en données. Nous ne vendons pas vos données et ne les partageons pas."
         }
       ]
     },
@@ -76,6 +208,10 @@ export const privacyFr: LegalDocument = {
         },
         {
           kind: "paragraph",
+          html: "Après un achat, le jeu envoie à notre serveur la confirmation d’achat qu’il a reçue de la boutique. Notre serveur la vérifie auprès d’Apple ou de Google, afin de repérer les faux achats. Nous enregistrons le produit et le résultat de la vérification sous votre identifiant de joueur. Nous n’enregistrons pas la confirmation elle-même, ni aucune donnée de votre compte de boutique."
+        },
+        {
+          kind: "paragraph",
           html: 'Pour savoir comment Apple et Google traitent vos données, consultez la <a href="https://www.apple.com/legal/privacy/" rel="noopener">Politique de confidentialité d’Apple</a> et les <a href="https://policies.google.com/privacy" rel="noopener">Règles de confidentialité de Google</a>.'
         }
       ]
@@ -86,11 +222,15 @@ export const privacyFr: LegalDocument = {
       blocks: [
         {
           kind: "paragraph",
-          html: "Si vous écrivez à {email:support}, nous recevons votre adresse e-mail et votre message. Nous les utilisons uniquement pour vous répondre."
+          html: "Si vous écrivez à {email:support}, nous recevons votre adresse e-mail et votre message. Nous les utilisons uniquement pour vous répondre. Notre base légale est notre intérêt légitime à répondre aux personnes qui nous écrivent (article 6, paragraphe 1, point f, du RGPD)."
         },
         {
           kind: "paragraph",
           html: "Nous les conservons seulement le temps nécessaire pour vous aider. Nous les supprimons à votre demande."
+        },
+        {
+          kind: "paragraph",
+          html: "Si vous nous envoyez votre identifiant de joueur, nous l’utilisons uniquement pour retrouver vos enregistrements et faire ce que vous avez demandé. Votre e-mail est alors lié à cet identifiant dans notre messagerie, jusqu’à ce que l’e-mail soit supprimé."
         }
       ]
     },
@@ -118,7 +258,7 @@ export const privacyFr: LegalDocument = {
       blocks: [
         {
           kind: "paragraph",
-          html: "Nos jeux sont destinés aux joueurs âgés de 13 ans et plus. Ils ne s’adressent pas aux enfants de moins de 13 ans, et nous ne collectons pas sciemment de données personnelles auprès d’enfants. En réalité, nos jeux ne collectent de données personnelles auprès de personne."
+          html: "Nos jeux sont destinés aux joueurs âgés de 13 ans et plus. Ils ne s’adressent pas aux enfants de moins de 13 ans, et nous ne collectons pas sciemment de données personnelles auprès d’enfants."
         }
       ]
     },
@@ -133,16 +273,23 @@ export const privacyFr: LegalDocument = {
         {
           kind: "list",
           items: [
-            "d’accéder aux données personnelles que nous détenons à votre sujet ;",
+            "d’accéder aux données personnelles que nous détenons à votre sujet et d’en obtenir une copie ;",
             "de les faire rectifier ;",
             "de les faire effacer ;",
-            "de vous opposer à la manière dont nous les utilisons ;",
-            "d’introduire une réclamation auprès d’une autorité de contrôle de la protection des données."
+            "de recevoir vos données dans un format portable, lorsque la loi donne ce droit ;",
+            "de vous opposer à la manière dont nous les utilisons, ou de nous demander d’en limiter l’utilisation ;",
+            'd’introduire une réclamation auprès d’une autorité de contrôle de la protection des données. En Espagne, il s’agit de l’Agencia Española de Protección de Datos (<a href="https://www.aepd.es" rel="noopener">www.aepd.es</a>).'
           ]
         },
+        { kind: "paragraph", html: "Comment les exercer :" },
         {
-          kind: "paragraph",
-          html: 'En pratique, les seules données personnelles que nous pourrions détenir sont celles d’un e-mail que vous nous avez envoyé. Pour exercer l’un de ces droits, écrivez à {email:support}. Pour supprimer vos données, consultez la page <a href="{route:deleteData}">Supprimer vos données</a>.'
+          kind: "list",
+          items: [
+            "<strong>Pour vous opposer :</strong> désactivez la mesure d’audience dans les réglages du jeu.",
+            '<strong>Pour obtenir une copie ou faire supprimer vos données :</strong> écrivez à {email:support} en indiquant votre identifiant de joueur. Vous le trouverez dans les réglages du jeu. Nous répondons dans un délai de 30 jours. Les étapes sont décrites sur la page <a href="{route:deleteData}">Supprimer vos données</a>.',
+            "Nous ne pouvons retrouver vos enregistrements de jeu que grâce à l’identifiant de joueur. Sans lui, nous ne pouvons pas savoir quels enregistrements sont les vôtres.",
+            "Nous ne demandons rien d’autre : ni formulaire, ni compte, ni documents."
+          ]
         }
       ]
     },

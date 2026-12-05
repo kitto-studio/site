@@ -429,6 +429,8 @@ export type SupportStrings = {
     os: string;
     /** What happened item. */
     what: string;
+    /** The player ID item, for a question about data. */
+    playerId: string;
   };
   /** Three short answers. */
   faq: {
@@ -497,10 +499,10 @@ export type DeleteDataStrings = {
   deleted: string;
   /** Kept column heading. */
   kept: string;
-  /** Kept value. */
-  nothing: string;
+  /** Kept value, in large type. */
+  keptValue: string;
   /** Kept note. */
-  nothingNote: string;
+  keptNote: string;
 };
 
 /** The 404 page. */

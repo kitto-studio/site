@@ -63,7 +63,11 @@ export const termsDe: LegalDocument = {
           kind: "paragraph",
           html: "Wenn ein Spiel Käufe anbietet, werden sie über den Apple App Store oder Google Play verkauft und abgewickelt. Für Zahlungen und Erstattungen gelten deren Bedingungen. Wenn du eine Erstattung möchtest, wende dich an den Store, in dem du den Kauf getätigt hast."
         },
-        { kind: "paragraph", html: "Wir erhalten nie deine Zahlungsdaten." }
+        { kind: "paragraph", html: "Wir erhalten nie deine Zahlungsdaten." },
+        {
+          kind: "paragraph",
+          html: 'Nach einem Kauf prüft das Spiel ihn bei unserem Server, um gefälschte Käufe zu erkennen. Diese Prüfung nimmt dir nie einen Kauf weg. Siehe unsere <a href="{route:privacy}">Datenschutzerklärung</a>.'
+        }
       ]
     },
     {
@@ -135,7 +139,7 @@ export const termsDe: LegalDocument = {
       blocks: [
         {
           kind: "paragraph",
-          html: 'Wie wir mit Informationen umgehen, erklären wir in unserer <a href="{route:privacy}">Datenschutzerklärung</a>. Kurz gesagt: Unsere Spiele speichern alles auf deinem Gerät, und wir erheben keine personenbezogenen Daten.'
+          html: 'Wie wir mit Informationen umgehen, erklären wir in unserer <a href="{route:privacy}">Datenschutzerklärung</a>. Kurz gesagt: Dein Fortschritt bleibt auf deinem Gerät. Das Spiel sendet uns Spielstatistiken und Fehlerberichte unter einer zufälligen Spieler-ID, und du kannst das in den Einstellungen des Spiels ausschalten.'
         }
       ]
     },

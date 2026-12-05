@@ -62,7 +62,11 @@ export const termsKo: LegalDocument = {
           kind: "paragraph",
           html: "게임에서 구매를 제공하는 경우, Apple App Store 또는 Google Play가 이를 판매하고 처리합니다. 결제와 환불에는 해당 스토어의 약관이 적용됩니다. 환불을 요청하려면 구매한 스토어에 문의하십시오."
         },
-        { kind: "paragraph", html: "저희는 이용자의 결제 정보를 받지 않습니다." }
+        { kind: "paragraph", html: "저희는 이용자의 결제 정보를 받지 않습니다." },
+        {
+          kind: "paragraph",
+          html: '구매 후 게임은 가짜 구매를 찾아내기 위해 저희 서버를 통해 구매를 검증합니다. 이 검증으로 이용자의 구매가 사라지는 일은 결코 없습니다. <a href="{route:privacy}">개인정보 처리방침</a>을 참고하십시오.'
+        }
       ]
     },
     {
@@ -134,7 +138,7 @@ export const termsKo: LegalDocument = {
       blocks: [
         {
           kind: "paragraph",
-          html: '정보를 처리하는 방식은 <a href="{route:privacy}">개인정보 처리방침</a>에 설명되어 있습니다. 간단히 말해, 저희 게임은 모든 데이터를 기기에 보관하며 저희는 개인정보를 수집하지 않습니다.'
+          html: '정보를 처리하는 방식은 <a href="{route:privacy}">개인정보 처리방침</a>에 설명되어 있습니다. 간단히 말해, 진행 상황은 기기에 남습니다. 게임은 플레이 통계와 오류 보고서를 무작위 플레이어 ID와 함께 저희에게 보내며, 게임 설정에서 이를 끌 수 있습니다.'
         }
       ]
     },

@@ -1,5 +1,5 @@
 /**
- * @file Privacy Policy page (A6): the store Privacy URL of the App Store and Google Play. Ten
+ * @file Privacy Policy page (A6): the store Privacy URL of the App Store and Google Play. Sixteen
  * numbered sections; «Our games» lists its promises with dot bullets, Contact ends with the address.
  */
 import type { VNode } from "preact";

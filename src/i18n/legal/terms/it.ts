@@ -62,7 +62,11 @@ export const termsIt: LegalDocument = {
           kind: "paragraph",
           html: "Se un gioco offre acquisti, questi vengono venduti ed elaborati dall’App Store di Apple o da Google Play. Ai pagamenti e ai rimborsi si applicano i loro termini. Per chiedere un rimborso, contatta lo store in cui hai effettuato l’acquisto."
         },
-        { kind: "paragraph", html: "Non riceviamo mai i tuoi dati di pagamento." }
+        { kind: "paragraph", html: "Non riceviamo mai i tuoi dati di pagamento." },
+        {
+          kind: "paragraph",
+          html: 'Dopo un acquisto, il gioco lo verifica con il nostro server per individuare gli acquisti falsi. Questa verifica non ti toglie mai un acquisto. Vedi la nostra <a href="{route:privacy}">Informativa sulla privacy</a>.'
+        }
       ]
     },
     {
@@ -134,7 +138,7 @@ export const termsIt: LegalDocument = {
       blocks: [
         {
           kind: "paragraph",
-          html: 'Come trattiamo le informazioni è spiegato nella nostra <a href="{route:privacy}">Informativa sulla privacy</a>. In breve: i nostri giochi conservano tutto sul tuo dispositivo e non raccogliamo dati personali.'
+          html: 'Come trattiamo le informazioni è spiegato nella nostra <a href="{route:privacy}">Informativa sulla privacy</a>. In breve: i tuoi progressi restano sul tuo dispositivo. Il gioco ci invia statistiche di gioco e segnalazioni di errore associate a un ID giocatore casuale, e puoi disattivare questo invio nelle impostazioni del gioco.'
         }
       ]
     },

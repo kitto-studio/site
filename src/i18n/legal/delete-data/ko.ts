@@ -1,8 +1,8 @@
 /**
  * @file Korean «Delete your data», translated from the English text in the formal style (합니다체).
  *
- * Keeps every slot of the English document: `{email:delete}` and `{route:privacy}`. The menu labels
- * in the steps are the ones Android and iOS show in Korean. The subject in the `email` steps is the
+ * Keeps every slot of the English document: `{email:support}` and `{route:privacy}`. The menu labels
+ * in the steps are the ones Android and iOS show in Korean. The subject in the `analytics` and `email` steps is the
  * `deleteData.mailSubject` string of `locales/ko.ts`.
  */
 import type { LegalDocument } from "../../types";
@@ -12,22 +12,45 @@ export const deleteDataKo: LegalDocument = {
   intro: "이 페이지는 Kitto Studio가 만든 게임에서 데이터를 삭제하는 방법을 설명합니다.",
   inShort: [
     "계정이 없으므로 삭제할 계정도 없습니다.",
-    "저희 서버에는 게임 데이터를 보관하지 않습니다.",
-    "게임 데이터는 기기에만 있습니다. 몇 번의 탭으로 직접 삭제할 수 있습니다.",
-    "저희에게 메일을 보내셨다면, 요청 후 30일 이내에 메일을 삭제합니다."
+    "진행 상황과 설정은 기기에만 있습니다. 몇 번의 탭으로 직접 삭제할 수 있습니다.",
+    "게임의 분석 데이터는 무작위 플레이어 ID와 함께 저희 서버에 저장됩니다. 삭제하려면 그 ID를 메일로 보내 주십시오.",
+    "저희는 30일 이내에 삭제하고 확인 메일을 보내 드립니다."
   ],
   sections: [
     {
-      id: "nothing",
-      heading: "계정 없음, 저희 서버에도 데이터 없음",
+      id: "what",
+      heading: "저희가 가진 것과 가지지 않은 것",
       blocks: [
         {
           kind: "paragraph",
-          html: "저희 게임에는 계정이 없으며 저희에게 어떤 데이터도 보내지 않습니다. 진행 상황과 설정은 기기에만 저장됩니다."
+          html: "저희 게임에는 계정이 없습니다. 진행 상황과 설정은 기기에만 저장됩니다."
         },
         {
           kind: "paragraph",
-          html: "따라서 저희 쪽에서 삭제할 것은 없습니다. 게임 데이터는 전적으로 이용자가 관리합니다."
+          html: '저희 서버에는 게임이 보낸 분석 데이터가 있습니다. 이용자의 무작위 플레이어 ID와 함께 저장된 플레이 통계, 구매, 오류 보고서입니다. 이것이 무엇인지는 <a href="{route:privacy}">개인정보 처리방침</a>에 설명되어 있습니다.'
+        }
+      ]
+    },
+    {
+      id: "analytics",
+      heading: "분석 데이터 삭제",
+      blocks: [
+        {
+          kind: "steps",
+          items: [
+            "게임을 연 다음 설정을 엽니다. <b>플레이어 ID</b>를 찾아 복사합니다.",
+            "새 데이터가 수집되는 것을 원하지 않으면 같은 곳에서 분석을 끕니다.",
+            "{email:support}로 제목을 “내 데이터 삭제”로 하여 메일을 보내고 플레이어 ID를 붙여 넣어 주십시오.",
+            "저희는 30일 이내에 이 ID의 기록을 삭제하고 확인 메일을 보내 드립니다."
+          ]
+        },
+        {
+          kind: "list",
+          items: [
+            "게임을 삭제하기 전에 ID를 보내 주십시오. ID는 게임 저장 데이터 안에 있습니다. ID가 없으면 저희는 이용자의 기록을 찾을 수 없습니다. 그 경우 기록은 개인정보 처리방침에 적힌 대로 정해진 일정에 따라 삭제됩니다.",
+            "분석이 켜져 있으면 삭제 후에도 게임은 계속 데이터를 보냅니다.",
+            "같은 방법으로 데이터 사본을 요청할 수 있습니다. 제목에 “내 데이터 사본”이라고 적어 주십시오."
+          ]
         }
       ]
     },
@@ -80,7 +103,7 @@ export const deleteDataKo: LegalDocument = {
         {
           kind: "steps",
           items: [
-            "이전에 사용한 주소로 {email:delete}에 메일을 보내 주십시오.",
+            "이전에 사용한 주소에서 {email:support}로 메일을 보내 주십시오.",
             "제목은 “내 데이터 삭제”로 해 주십시오.",
             "저희는 30일 이내에 메시지를 삭제하고 확인 메일을 보내 드립니다."
           ]
@@ -94,8 +117,9 @@ export const deleteDataKo: LegalDocument = {
         {
           kind: "list",
           items: [
-            "게임 진행 상황과 설정. 이용자가 기기에서 직접 삭제합니다.",
-            "메일과 이메일 주소. 요청하시면 저희가 삭제합니다."
+            "저희 서버에 이용자의 플레이어 ID와 함께 저장된 기록: 이벤트, 구매, 오류 보고서, 일별 활동. 요청하시면 저희가 삭제합니다.",
+            "메일과 이메일 주소. 요청하시면 저희가 삭제합니다.",
+            "게임 진행 상황과 설정. 이용자가 기기에서 직접 삭제합니다."
           ]
         }
       ]
@@ -106,7 +130,7 @@ export const deleteDataKo: LegalDocument = {
       blocks: [
         {
           kind: "paragraph",
-          html: '{email:delete}로 메일을 보내 주십시오. 데이터 처리 방식은 <a href="{route:privacy}">개인정보 처리방침</a>에 설명되어 있습니다.'
+          html: '{email:support}로 메일을 보내 주십시오. 데이터 처리 방식은 <a href="{route:privacy}">개인정보 처리방침</a>에 설명되어 있습니다.'
         }
       ]
     }

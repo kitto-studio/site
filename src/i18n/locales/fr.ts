@@ -32,7 +32,7 @@ export const fr: UIStrings = {
     privacy: {
       title: "Politique de confidentialité",
       description:
-        "Les jeux de Kitto Studio conservent votre progression sur votre appareil. Pas de compte, pas de mesure d’audience, pas de publicité, pas de suivi."
+        "Les jeux de Kitto Studio conservent votre progression sur votre appareil. La mesure d’audience du jeu utilise un identifiant aléatoire et peut être désactivée. Pas de compte, pas de publicité, pas de suivi."
     },
     terms: {
       title: "Conditions d’utilisation",
@@ -41,7 +41,7 @@ export const fr: UIStrings = {
     deleteData: {
       title: "Supprimer vos données",
       description:
-        "Comment supprimer vos données des jeux de Kitto Studio : pas de compte, rien sur nos serveurs, effacez-les sur votre appareil."
+        "Comment supprimer vos données des jeux de Kitto Studio : effacez le jeu sur votre appareil et envoyez-nous votre identifiant de joueur par e-mail pour faire supprimer les données de mesure d’audience."
     },
     notFound: {
       title: "Page introuvable",
@@ -259,7 +259,9 @@ export const fr: UIStrings = {
       game: "Le nom du jeu",
       device: "Le modèle de votre téléphone ou de votre tablette",
       os: "La version d’iOS ou d’Android (dans les réglages de l’appareil)",
-      what: "Ce qui s’est passé et ce à quoi vous vous attendiez. Une capture d’écran aide beaucoup."
+      what: "Ce qui s’est passé et ce à quoi vous vous attendiez. Une capture d’écran aide beaucoup.",
+      playerId:
+        "Votre identifiant de joueur, indiqué dans les réglages du jeu, si votre question concerne vos données"
     },
     faq: {
       title: "Questions fréquentes",
@@ -298,8 +300,9 @@ export const fr: UIStrings = {
     mailSubject: "Delete my data",
     deleted: "Supprimé",
     kept: "Conservé",
-    nothing: "Rien.",
-    nothingNote: "Après la suppression, nous ne conservons aucune de vos données."
+    keptValue: "Statistiques uniquement.",
+    keptNote:
+      "Des statistiques sur l’ensemble des joueurs, par exemple « combien de joueurs ont terminé le chapitre 2 ». Elles ne contiennent pas votre identifiant de joueur et ne permettent pas de remonter jusqu’à vous."
   },
   notFound: {
     title: "Page introuvable",

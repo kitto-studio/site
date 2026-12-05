@@ -62,7 +62,11 @@ export const termsZh: LegalDocument = {
           kind: "paragraph",
           html: "如果游戏提供购买项目，将由 Apple App Store 或 Google Play 进行销售和处理。付款和退款适用其条款。如需退款，请联系您购买时所用的商店。"
         },
-        { kind: "paragraph", html: "我们永远不会收到您的支付信息。" }
+        { kind: "paragraph", html: "我们永远不会收到您的支付信息。" },
+        {
+          kind: "paragraph",
+          html: '购买之后，游戏会通过我们的服务器核实这次购买，以识别伪造的购买。这项核实绝不会收回您已购买的内容。请参阅我们的<a href="{route:privacy}">隐私政策</a>。'
+        }
       ]
     },
     {
@@ -134,7 +138,7 @@ export const termsZh: LegalDocument = {
       blocks: [
         {
           kind: "paragraph",
-          html: '我们如何处理信息，请参阅我们的<a href="{route:privacy}">隐私政策</a>。简单来说：我们的游戏把所有数据都保存在您的设备上，我们不收集个人数据。'
+          html: '我们如何处理信息，请参阅我们的<a href="{route:privacy}">隐私政策</a>。简单来说：您的进度保存在您的设备上。游戏会以一个随机的玩家 ID 向我们发送游玩统计数据和错误报告，您可以在游戏设置中将其关闭。'
         }
       ]
     },

@@ -62,7 +62,11 @@ export const termsPt: LegalDocument = {
           kind: "paragraph",
           html: "Se um jogo oferecer compras, elas são vendidas e processadas pela App Store da Apple ou pelo Google Play. Os termos deles se aplicam a pagamentos e reembolsos. Para pedir um reembolso, entre em contato com a loja em que você fez a compra."
         },
-        { kind: "paragraph", html: "Nunca recebemos seus dados de pagamento." }
+        { kind: "paragraph", html: "Nunca recebemos seus dados de pagamento." },
+        {
+          kind: "paragraph",
+          html: 'Depois de uma compra, o jogo a verifica com o nosso servidor para identificar compras falsas. Essa verificação nunca tira uma compra de você. Veja nossa <a href="{route:privacy}">Política de Privacidade</a>.'
+        }
       ]
     },
     {
@@ -134,7 +138,7 @@ export const termsPt: LegalDocument = {
       blocks: [
         {
           kind: "paragraph",
-          html: 'Como tratamos as informações está explicado na nossa <a href="{route:privacy}">Política de Privacidade</a>. Resumindo: nossos jogos guardam tudo no seu dispositivo, e não coletamos dados pessoais.'
+          html: 'Como tratamos as informações está explicado na nossa <a href="{route:privacy}">Política de Privacidade</a>. Resumindo: seu progresso fica no seu dispositivo. O jogo nos envia estatísticas de jogo e relatórios de erros sob um ID de jogador aleatório, e você pode desativar isso nas configurações do jogo.'
         }
       ]
     },

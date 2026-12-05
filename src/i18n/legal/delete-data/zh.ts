@@ -1,9 +1,9 @@
 /**
  * @file Simplified Chinese «Delete your data», translated from the English text (formal 您).
  *
- * Keeps every slot of the English document: `{email:delete}` and `{route:privacy}`. The menu labels
- * in the steps are the ones Android and iOS show in Simplified Chinese. The subject in the `email`
- * steps is the `deleteData.mailSubject` string of `locales/zh.ts`.
+ * Keeps every slot of the English document: `{email:support}` and `{route:privacy}`. The menu labels
+ * in the steps are the ones Android and iOS show in Simplified Chinese. The subject in the `analytics`
+ * and `email` steps is the `deleteData.mailSubject` string of `locales/zh.ts`.
  */
 import type { LegalDocument } from "../../types";
 
@@ -12,22 +12,45 @@ export const deleteDataZh: LegalDocument = {
   intro: "本页面说明如何删除 Kitto Studio 所制作游戏中的数据。",
   inShort: [
     "没有账号，因此也没有需要删除的账号。",
-    "我们的服务器上不保存任何游戏数据。",
-    "游戏数据只保存在您的设备上。您只需轻点几下即可自行删除。",
-    "如果您给我们写过信，我们会在您提出请求后 30 天内删除您的邮件。"
+    "您的进度和设置只保存在您的设备上。您只需轻点几下即可自行删除。",
+    "游戏的分析数据以一个随机的玩家 ID 存储在我们的服务器上。如需删除，请把这个 ID 通过邮件发给我们。",
+    "我们会在 30 天内将其删除，并向您发送确认邮件。"
   ],
   sections: [
     {
-      id: "nothing",
-      heading: "没有账号，我们的服务器上也没有数据",
+      id: "what",
+      heading: "我们有什么，没有什么",
       blocks: [
         {
           kind: "paragraph",
-          html: "我们的游戏没有账号，也不会向我们发送任何数据。您的进度和设置只保存在您的设备上。"
+          html: "我们的游戏没有账号。您的进度和设置只保存在您的设备上。"
         },
         {
           kind: "paragraph",
-          html: "因此，我们这边没有任何需要删除的内容。您可以完全掌控自己的游戏数据。"
+          html: '我们的服务器上有游戏发送的分析数据：在您的随机玩家 ID 下的游玩统计数据、购买和错误报告。这些数据是什么，请参阅我们的<a href="{route:privacy}">隐私政策</a>。'
+        }
+      ]
+    },
+    {
+      id: "analytics",
+      heading: "删除分析数据",
+      blocks: [
+        {
+          kind: "steps",
+          items: [
+            "打开游戏，再打开设置。找到您的<b>玩家 ID</b> 并复制。",
+            "如果您不希望继续收集新的数据，请在同一位置关闭数据分析。",
+            "写信至 {email:support}，邮件主题填写“删除我的数据”，并粘贴玩家 ID。",
+            "我们会在 30 天内删除该 ID 的记录，并向您发送确认邮件。"
+          ]
+        },
+        {
+          kind: "list",
+          items: [
+            "请在删除游戏之前发送 ID。ID 保存在游戏存档中。没有它，我们无法找到您的记录。那样的话，这些记录会按原定的期限自动删除，如隐私政策所述。",
+            "如果数据分析保持开启，游戏在删除之后会继续发送数据。",
+            "您可以用同样的方式索取您的数据副本。请在邮件主题中填写“我的数据副本”。"
+          ]
         }
       ]
     },
@@ -80,7 +103,7 @@ export const deleteDataZh: LegalDocument = {
         {
           kind: "steps",
           items: [
-            "使用您之前用过的邮箱地址写信至 {email:delete}。",
+            "使用您之前用过的邮箱地址写信至 {email:support}。",
             "使用邮件主题“删除我的数据”。",
             "我们会在 30 天内删除您的邮件，并向您发送确认邮件。"
           ]
@@ -94,8 +117,9 @@ export const deleteDataZh: LegalDocument = {
         {
           kind: "list",
           items: [
-            "您的游戏进度和设置。由您在设备上自行删除。",
-            "您的邮件和邮箱地址。我们会应您的要求删除。"
+            "我们的服务器上保存在您的玩家 ID 下的记录：事件、购买、错误报告、按天记录的活动。我们会应您的要求删除。",
+            "您的邮件和邮箱地址。我们会应您的要求删除。",
+            "您的游戏进度和设置。由您在设备上自行删除。"
           ]
         }
       ]
@@ -106,7 +130,7 @@ export const deleteDataZh: LegalDocument = {
       blocks: [
         {
           kind: "paragraph",
-          html: '请写信至 {email:delete}。我们如何处理数据，请参阅我们的<a href="{route:privacy}">隐私政策</a>。'
+          html: '请写信至 {email:support}。我们如何处理数据，请参阅我们的<a href="{route:privacy}">隐私政策</a>。'
         }
       ]
     }

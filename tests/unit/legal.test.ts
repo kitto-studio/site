@@ -91,11 +91,11 @@ describe("legal page content", () => {
   // what is deleted when it wraps the section.
   it("gives the delete page its request button and its deleted-and-kept ledger", () => {
     const html = render("deleteData", "en");
-    expect(html).toContain('href="mailto:delete@kitto.studio?subject=Delete%20my%20data"');
+    expect(html).toContain('href="mailto:support@kitto.studio?subject=Delete%20my%20data"');
     const ledger = html.match(/<div data-legal-ledger[\s\S]*?<\/section>/)?.[0] ?? "";
     expect(ledger).toContain("Your game progress and settings. You delete them on your device.");
     expect(ledger).toContain("Your emails and email address. We delete them when you ask.");
-    expect(ledger).toContain("Nothing.");
+    expect(ledger).toContain("Statistics only.");
   });
 });
 
@@ -175,7 +175,7 @@ describe("deletionRequestHref", () => {
   // Catches: an unencoded subject that mail apps cut at the first space or garble in Cyrillic.
   it("encodes the subject of the deletion request", () => {
     expect(deletionRequestHref("Удалить мои данные")).toBe(
-      "mailto:delete@kitto.studio?subject=%D0%A3%D0%B4%D0%B0%D0%BB%D0%B8%D1%82%D1%8C%20%D0%BC%D0%BE%D0%B8%20%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D0%B5"
+      "mailto:support@kitto.studio?subject=%D0%A3%D0%B4%D0%B0%D0%BB%D0%B8%D1%82%D1%8C%20%D0%BC%D0%BE%D0%B8%20%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D0%B5"
     );
   });
 });

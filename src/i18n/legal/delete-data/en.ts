@@ -1,7 +1,7 @@
 /**
  * @file English «Delete your data», the approved prototype text.
  *
- * Slots the page fills (see `src/lib/legal.ts`): `{email:delete}` becomes the deletion address link,
+ * Slots the page fills (see `src/lib/legal.ts`): `{email:support}` becomes the support address link,
  * `{route:privacy}` the URL of that page in the same locale. The list of the `kept` section is the
  * «Deleted» column of the deleted-and-kept ledger the page draws there. A translation keeps every
  * slot, section id and block exactly as written here.
@@ -13,22 +13,45 @@ export const deleteDataEn: LegalDocument = {
   intro: "This page explains how to delete your data from games made by Kitto Studio.",
   inShort: [
     "There is no account, so there is no account to delete.",
-    "We keep no game data on our servers.",
-    "Game data lives only on your device. You can delete it yourself in a few taps.",
-    "If you wrote to us, we delete your emails within 30 days of your request."
+    "Your progress and settings live only on your device. You can delete them yourself in a few taps.",
+    "The game’s analytics is stored on our server under a random player ID. To delete it, email us the ID.",
+    "We delete it within 30 days and send you a confirmation."
   ],
   sections: [
     {
-      id: "nothing",
-      heading: "No account, nothing on our servers",
+      id: "what",
+      heading: "What we have and what we do not have",
       blocks: [
         {
           kind: "paragraph",
-          html: "Our games have no accounts and send no data to us. Your progress and settings are saved only on your device."
+          html: "Our games have no accounts. Your progress and settings are saved only on your device."
         },
         {
           kind: "paragraph",
-          html: "So there is nothing for us to delete on our side. You are in full control of your game data."
+          html: 'On our server we have the analytics the game sent: gameplay statistics, purchases and error reports under your random player ID. What this is, is explained in our <a href="{route:privacy}">Privacy Policy</a>.'
+        }
+      ]
+    },
+    {
+      id: "analytics",
+      heading: "Delete the analytics data",
+      blocks: [
+        {
+          kind: "steps",
+          items: [
+            "Open the game, then the settings. Find your <b>player ID</b> and copy it.",
+            "If you do not want new data to be collected, switch analytics off in the same place.",
+            "Write to {email:support} with the subject “Delete my data” and paste the player ID.",
+            "We delete the records of this ID within 30 days and send you a confirmation."
+          ]
+        },
+        {
+          kind: "list",
+          items: [
+            "Send the ID before you delete the game. The ID lives in the game’s save. Without it we cannot find your records. They are then deleted on their own schedule, as the Privacy Policy says.",
+            "If analytics stays on, the game keeps sending data after the deletion.",
+            "You can ask for a copy of your data the same way. Write “Copy of my data” in the subject."
+          ]
         }
       ]
     },
@@ -81,7 +104,7 @@ export const deleteDataEn: LegalDocument = {
         {
           kind: "steps",
           items: [
-            "Write to {email:delete} from the address you used before.",
+            "Write to {email:support} from the address you used before.",
             "Use the subject “Delete my data”.",
             "We delete your messages within 30 days and send you a confirmation."
           ]
@@ -95,8 +118,9 @@ export const deleteDataEn: LegalDocument = {
         {
           kind: "list",
           items: [
-            "Your game progress and settings. You delete them on your device.",
-            "Your emails and email address. We delete them when you ask."
+            "The records stored under your player ID on our server: events, purchases, error reports, activity by day. We delete them when you ask.",
+            "Your emails and email address. We delete them when you ask.",
+            "Your game progress and settings. You delete them on your device."
           ]
         }
       ]
@@ -107,7 +131,7 @@ export const deleteDataEn: LegalDocument = {
       blocks: [
         {
           kind: "paragraph",
-          html: 'Write to {email:delete}. How we handle data is explained in our <a href="{route:privacy}">Privacy Policy</a>.'
+          html: 'Write to {email:support}. How we handle data is explained in our <a href="{route:privacy}">Privacy Policy</a>.'
         }
       ]
     }

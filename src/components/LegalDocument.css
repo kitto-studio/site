@@ -309,7 +309,7 @@
     }
   }
 
-  [data-ledger-none] {
+  [data-ledger-kept] {
     margin: var(--space-8) 0 0;
     color: var(--ink);
     font: 900 36px / 1.1 var(--font-heading);

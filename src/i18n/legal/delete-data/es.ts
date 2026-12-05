@@ -3,7 +3,7 @@
  *
  * Same sections, blocks, slots and tags as `en.ts`; only the words are translated. Menu labels are
  * the ones Android and iOS show in Spanish (Spain). The mail subject stays «Delete my data», the same
- * as `deleteData.mailSubject` in `locales/es.ts`.
+ * as `deleteData.mailSubject` in `locales/es.ts`; «Copy of my data» stays English the same way.
  */
 import type { LegalDocument } from "../../types";
 
@@ -12,22 +12,45 @@ export const deleteDataEs: LegalDocument = {
   intro: "Esta página explica cómo eliminar tus datos de los juegos de Kitto Studio.",
   inShort: [
     "No hay cuentas, así que no hay ninguna cuenta que eliminar.",
-    "No guardamos datos de los juegos en nuestros servidores.",
-    "Los datos de los juegos están solo en tu dispositivo. Puedes eliminarlos por tu cuenta con unos pocos toques.",
-    "Si nos has escrito, eliminamos tus correos en un plazo de 30 días desde tu solicitud."
+    "Tu progreso y tus ajustes están solo en tu dispositivo. Puedes eliminarlos por tu cuenta con unos pocos toques.",
+    "Las analíticas del juego se guardan en nuestro servidor bajo un ID de jugador aleatorio. Para eliminarlas, envíanos el ID por correo.",
+    "Las eliminamos en un plazo de 30 días y te enviamos una confirmación."
   ],
   sections: [
     {
-      id: "nothing",
-      heading: "Sin cuentas y nada en nuestros servidores",
+      id: "what",
+      heading: "Qué tenemos y qué no tenemos",
       blocks: [
         {
           kind: "paragraph",
-          html: "Nuestros juegos no tienen cuentas y no nos envían ningún dato. Tu progreso y tus ajustes se guardan solo en tu dispositivo."
+          html: "Nuestros juegos no tienen cuentas. Tu progreso y tus ajustes se guardan solo en tu dispositivo."
         },
         {
           kind: "paragraph",
-          html: "Por eso no hay nada que eliminar por nuestra parte. Tienes el control total de los datos de tus juegos."
+          html: 'En nuestro servidor tenemos las analíticas que envió el juego: estadísticas de juego, compras e informes de errores bajo tu ID de jugador aleatorio. Qué es esto se explica en nuestra <a href="{route:privacy}">Política de privacidad</a>.'
+        }
+      ]
+    },
+    {
+      id: "analytics",
+      heading: "Eliminar los datos de analíticas",
+      blocks: [
+        {
+          kind: "steps",
+          items: [
+            "Abre el juego y, después, los ajustes. Busca tu <b>ID de jugador</b> y cópialo.",
+            "Si no quieres que se recopilen datos nuevos, desactiva las analíticas en el mismo lugar.",
+            "Escribe a {email:support} con el asunto «Delete my data» y pega el ID de jugador.",
+            "Eliminaremos los registros de este ID en un plazo de 30 días y te enviaremos una confirmación."
+          ]
+        },
+        {
+          kind: "list",
+          items: [
+            "Envía el ID antes de eliminar el juego. El ID está en los datos guardados del juego. Sin él no podemos encontrar tus registros. En ese caso se eliminan en sus propios plazos, como dice la Política de privacidad.",
+            "Si las analíticas siguen activadas, el juego sigue enviando datos después de la eliminación.",
+            "Puedes pedir una copia de tus datos de la misma forma. Escribe «Copy of my data» en el asunto."
+          ]
         }
       ]
     },
@@ -80,7 +103,7 @@ export const deleteDataEs: LegalDocument = {
         {
           kind: "steps",
           items: [
-            "Escribe a {email:delete} desde la misma dirección que usaste antes.",
+            "Escribe a {email:support} desde la misma dirección que usaste antes.",
             "Pon como asunto «Delete my data».",
             "Eliminaremos tus mensajes en un plazo de 30 días y te enviaremos una confirmación."
           ]
@@ -94,8 +117,9 @@ export const deleteDataEs: LegalDocument = {
         {
           kind: "list",
           items: [
-            "El progreso y los ajustes de tus juegos. Los eliminas tú en tu dispositivo.",
-            "Tus correos y tu dirección de correo electrónico. Los eliminamos cuando nos lo pidas."
+            "Los registros guardados bajo tu ID de jugador en nuestro servidor: eventos, compras, informes de errores, actividad por día. Los eliminamos cuando nos lo pidas.",
+            "Tus correos y tu dirección de correo electrónico. Los eliminamos cuando nos lo pidas.",
+            "El progreso y los ajustes de tus juegos. Los eliminas tú en tu dispositivo."
           ]
         }
       ]
@@ -106,7 +130,7 @@ export const deleteDataEs: LegalDocument = {
       blocks: [
         {
           kind: "paragraph",
-          html: 'Escribe a {email:delete}. Cómo tratamos los datos se explica en nuestra <a href="{route:privacy}">Política de privacidad</a>.'
+          html: 'Escribe a {email:support}. Cómo tratamos los datos se explica en nuestra <a href="{route:privacy}">Política de privacidad</a>.'
         }
       ]
     }

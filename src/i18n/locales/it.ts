@@ -31,7 +31,7 @@ export const it: UIStrings = {
     privacy: {
       title: "Informativa sulla privacy",
       description:
-        "I giochi di Kitto Studio salvano i tuoi progressi sul tuo dispositivo. Niente account, analisi, pubblicità o tracciamento."
+        "I giochi di Kitto Studio salvano i tuoi progressi sul tuo dispositivo. L’analisi del gioco usa un ID casuale e si può disattivare. Niente account, pubblicità o tracciamento."
     },
     terms: {
       title: "Termini di utilizzo",
@@ -40,7 +40,7 @@ export const it: UIStrings = {
     deleteData: {
       title: "Elimina i tuoi dati",
       description:
-        "Come eliminare i tuoi dati dai giochi di Kitto Studio: nessun account, niente sui nostri server, li cancelli dal tuo dispositivo."
+        "Come eliminare i tuoi dati dai giochi di Kitto Studio: cancella il gioco dal tuo dispositivo e inviaci via email il tuo ID giocatore per eliminare i dati di analisi."
     },
     notFound: {
       title: "Pagina non trovata",
@@ -257,7 +257,9 @@ export const it: UIStrings = {
       game: "Il nome del gioco",
       device: "Il modello del tuo telefono o tablet",
       os: "La versione di iOS o Android (la trovi in Impostazioni)",
-      what: "Cosa è successo e cosa ti aspettavi. Uno screenshot aiuta molto."
+      what: "Cosa è successo e cosa ti aspettavi. Uno screenshot aiuta molto.",
+      playerId:
+        "Il tuo ID giocatore dalle impostazioni del gioco, se la domanda riguarda i tuoi dati"
     },
     faq: {
       title: "Domande frequenti",
@@ -295,8 +297,9 @@ export const it: UIStrings = {
     mailSubject: "Delete my data",
     deleted: "Eliminato",
     kept: "Conservato",
-    nothing: "Niente.",
-    nothingNote: "Dopo l’eliminazione non conserviamo nessuno dei tuoi dati."
+    keptValue: "Solo statistiche.",
+    keptNote:
+      "Statistiche su tutti i giocatori insieme, ad esempio «quanti giocatori hanno completato il capitolo 2». Non contengono il tuo ID giocatore e non permettono di risalire a te."
   },
   notFound: {
     title: "Pagina non trovata",

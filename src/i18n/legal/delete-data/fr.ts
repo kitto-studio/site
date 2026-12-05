@@ -2,8 +2,9 @@
  * @file French «Supprimer vos données», translated from `en.ts`.
  *
  * Same sections, blocks, slots and tags as `en.ts`; only the words are translated. Menu labels are
- * the ones Android and iOS show in French. The mail subject stays «Delete my data», the same as
- * `deleteData.mailSubject` in `locales/fr.ts`.
+ * the ones Android and iOS show in French. The mail subjects stay in English: «Delete my data»,
+ * the same as `deleteData.mailSubject` in `locales/fr.ts`, and «Copy of my data». The address slot
+ * is `{email:support}`.
  */
 import type { LegalDocument } from "../../types";
 
@@ -12,22 +13,45 @@ export const deleteDataFr: LegalDocument = {
   intro: "Cette page explique comment supprimer vos données des jeux créés par Kitto Studio.",
   inShort: [
     "Il n’y a pas de compte, donc aucun compte à supprimer.",
-    "Nous ne conservons aucune donnée de jeu sur nos serveurs.",
-    "Les données de jeu se trouvent uniquement sur votre appareil. Vous pouvez les supprimer vous-même en quelques gestes.",
-    "Si vous nous avez écrit, nous supprimons vos e-mails dans les 30 jours suivant votre demande."
+    "Votre progression et vos réglages se trouvent uniquement sur votre appareil. Vous pouvez les supprimer vous-même en quelques gestes.",
+    "Les données de mesure d’audience du jeu sont stockées sur notre serveur sous un identifiant de joueur aléatoire. Pour les faire supprimer, envoyez-nous cet identifiant par e-mail.",
+    "Nous les supprimons dans un délai de 30 jours et vous envoyons une confirmation."
   ],
   sections: [
     {
-      id: "nothing",
-      heading: "Pas de compte, rien sur nos serveurs",
+      id: "what",
+      heading: "Ce que nous avons et ce que nous n’avons pas",
       blocks: [
         {
           kind: "paragraph",
-          html: "Nos jeux n’ont pas de compte et ne nous envoient aucune donnée. Votre progression et vos réglages sont enregistrés uniquement sur votre appareil."
+          html: "Nos jeux n’ont pas de compte. Votre progression et vos réglages sont enregistrés uniquement sur votre appareil."
         },
         {
           kind: "paragraph",
-          html: "Il n’y a donc rien à supprimer de notre côté. Vous gardez le contrôle total de vos données de jeu."
+          html: 'Sur notre serveur, nous avons les données de mesure d’audience envoyées par le jeu : des statistiques de jeu, des achats et des rapports d’erreur, sous votre identifiant de joueur aléatoire. Notre <a href="{route:privacy}">Politique de confidentialité</a> explique de quoi il s’agit.'
+        }
+      ]
+    },
+    {
+      id: "analytics",
+      heading: "Supprimer les données de mesure d’audience",
+      blocks: [
+        {
+          kind: "steps",
+          items: [
+            "Ouvrez le jeu, puis les réglages. Trouvez votre <b>identifiant de joueur</b> et copiez-le.",
+            "Si vous ne voulez pas que de nouvelles données soient collectées, désactivez la mesure d’audience au même endroit.",
+            "Écrivez à {email:support} avec l’objet « Delete my data » et collez l’identifiant de joueur.",
+            "Nous supprimons les enregistrements de cet identifiant dans un délai de 30 jours et vous envoyons une confirmation."
+          ]
+        },
+        {
+          kind: "list",
+          items: [
+            "Envoyez l’identifiant avant de supprimer le jeu. L’identifiant se trouve dans la sauvegarde du jeu. Sans lui, nous ne pouvons pas retrouver vos enregistrements. Ils sont alors supprimés selon leur propre calendrier, comme l’indique la Politique de confidentialité.",
+            "Si la mesure d’audience reste activée, le jeu continue d’envoyer des données après la suppression.",
+            "Vous pouvez demander une copie de vos données de la même manière. Indiquez « Copy of my data » en objet."
+          ]
         }
       ]
     },
@@ -80,7 +104,7 @@ export const deleteDataFr: LegalDocument = {
         {
           kind: "steps",
           items: [
-            "Écrivez à {email:delete} depuis l’adresse que vous aviez utilisée.",
+            "Écrivez à {email:support} depuis l’adresse que vous aviez utilisée.",
             "Indiquez l’objet « Delete my data ».",
             "Nous supprimons vos messages dans un délai de 30 jours et vous envoyons une confirmation."
           ]
@@ -94,8 +118,9 @@ export const deleteDataFr: LegalDocument = {
         {
           kind: "list",
           items: [
-            "Votre progression et vos réglages de jeu. Vous les supprimez sur votre appareil.",
-            "Vos e-mails et votre adresse e-mail. Nous les supprimons à votre demande."
+            "Les enregistrements stockés sous votre identifiant de joueur sur notre serveur : événements, achats, rapports d’erreur, activité par jour. Nous les supprimons à votre demande.",
+            "Vos e-mails et votre adresse e-mail. Nous les supprimons à votre demande.",
+            "Votre progression et vos réglages de jeu. Vous les supprimez sur votre appareil."
           ]
         }
       ]
@@ -106,7 +131,7 @@ export const deleteDataFr: LegalDocument = {
       blocks: [
         {
           kind: "paragraph",
-          html: 'Écrivez à {email:delete}. La manière dont nous traitons les données est expliquée dans notre <a href="{route:privacy}">Politique de confidentialité</a>.'
+          html: 'Écrivez à {email:support}. La manière dont nous traitons les données est expliquée dans notre <a href="{route:privacy}">Politique de confidentialité</a>.'
         }
       ]
     }
