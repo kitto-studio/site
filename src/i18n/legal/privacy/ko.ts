@@ -121,7 +121,7 @@ export const privacyKo: LegalDocument = {
           items: [
             "게임이 어떻게 플레이되는지 통계로 파악하여 게임을 더 좋게 만드는 것",
             "오류와 느린 화면을 찾아 고치는 것",
-            "어떤 상품이 구매되는지 파악하고 가짜 구매를 찾아내는 것"
+            "어떤 상품이 구매되는지 파악하는 것"
           ]
         },
         {
@@ -130,11 +130,15 @@ export const privacyKo: LegalDocument = {
         },
         {
           kind: "paragraph",
+          html: "이와 별도로, 저희는 사기를 막기 위해 구매를 검증하며, 가짜로 보이는 구매에 표시를 합니다. 이는 통계의 일부가 아닙니다. 법적 근거는 사기를 방지하는 데 대한 저희의 정당한 이익입니다(GDPR 제6조 제1항 (f)호)."
+        },
+        {
+          kind: "paragraph",
           html: "저희는 이 데이터를 광고에 사용하지 않습니다. 이용자의 프로필을 만들지 않습니다. 이용자에 대해 자동화된 결정을 내리지 않습니다. 이 데이터를 다른 출처의 데이터와 결합하지 않습니다."
         },
         {
           kind: "paragraph",
-          html: "저희가 한 플레이어의 기록을 열어 보는 경우는 단 하나입니다. 그 플레이어가 지원 주소로 메일을 보내 자신의 플레이어 ID를 저희에게 알려 준 경우입니다."
+          html: "저희가 한 플레이어의 기록을 열어 보는 경우는 단 하나입니다. 그 플레이어가 지원 주소로 메일을 보내 자신의 플레이어 ID를 저희에게 알려 준 경우입니다. 저희는 그 플레이어가 요청했기 때문에 그렇게 합니다."
         },
         {
           kind: "paragraph",
@@ -185,7 +189,7 @@ export const privacyKo: LegalDocument = {
       blocks: [
         {
           kind: "paragraph",
-          html: '저희 서버와 그 데이터베이스는 저희 자체 계정으로 Cloudflare에서 운영됩니다. Cloudflare는 저희를 위해 저희의 지시에 따라 데이터를 처리합니다. 데이터베이스는 유럽 연합에 저장됩니다. 요청은 전 세계에서 작동하는 Cloudflare 네트워크를 거쳐 전달됩니다. EU 밖으로의 이전에 대해 Cloudflare는 EU-U.S. Data Privacy Framework(EU-미국 데이터 프라이버시 프레임워크)와 표준계약조항에 의거합니다. <a href="https://www.cloudflare.com/privacypolicy/" rel="noopener">Cloudflare 개인정보 처리방침</a>을 확인하십시오.'
+          html: '저희 서버와 그 데이터베이스는 저희 자체 계정으로 Cloudflare에서 운영됩니다. Cloudflare는 저희를 위해 저희의 지시에 따라 데이터를 처리합니다. 데이터베이스는 유럽 연합에 저장됩니다. 요청은 전 세계에서 작동하는 Cloudflare 네트워크를 거쳐 전달됩니다. EU 밖으로의 이전에 대해 Cloudflare는 EU-U.S. Data Privacy Framework(EU-미국 데이터 프라이버시 프레임워크)와 표준계약조항에 의거합니다. 이 조항은 <a href="https://www.cloudflare.com/cloudflare-customer-dpa/" rel="noopener">Cloudflare Data Processing Addendum</a>의 일부입니다. <a href="https://www.cloudflare.com/privacypolicy/" rel="noopener">Cloudflare 개인정보 처리방침</a>을 확인하십시오.'
         },
         {
           kind: "paragraph",
@@ -217,7 +221,7 @@ export const privacyKo: LegalDocument = {
       blocks: [
         {
           kind: "paragraph",
-          html: "{email:support}로 메일을 보내시면 저희는 이용자의 이메일 주소와 메시지를 받습니다. 이는 답장하는 데에만 사용합니다."
+          html: "{email:support}로 메일을 보내시면 저희는 이용자의 이메일 주소와 메시지를 받습니다. 이는 답장하는 데에만 사용합니다. 법적 근거는 저희에게 메일을 보내신 분께 답변하는 데 대한 저희의 정당한 이익입니다(GDPR 제6조 제1항 (f)호)."
         },
         {
           kind: "paragraph",
@@ -225,7 +229,7 @@ export const privacyKo: LegalDocument = {
         },
         {
           kind: "paragraph",
-          html: "플레이어 ID를 보내 주시면, 저희는 이용자의 기록을 찾고 요청하신 일을 처리하는 데에만 이를 사용합니다."
+          html: "플레이어 ID를 보내 주시면, 저희는 이용자의 기록을 찾고 요청하신 일을 처리하는 데에만 이를 사용합니다. 그러면 이용자의 이메일은 그 이메일이 삭제될 때까지 저희 메일함에서 그 ID와 연결됩니다."
         }
       ]
     },
@@ -271,6 +275,7 @@ export const privacyKo: LegalDocument = {
             "저희가 보유한 이용자의 개인정보에 접근하고 사본을 받을 권리",
             "이를 정정할 권리",
             "이를 삭제하도록 할 권리",
+            "법이 이 권리를 부여하는 경우, 이용자의 데이터를 이동 가능한 형식으로 받을 권리",
             "저희의 이용 방식에 이의를 제기하거나 이용을 제한하도록 요청할 권리",
             '개인정보 보호 감독기관에 민원을 제기할 권리. 스페인에서는 Agencia Española de Protección de Datos(<a href="https://www.aepd.es" rel="noopener">www.aepd.es</a>)입니다.'
           ]

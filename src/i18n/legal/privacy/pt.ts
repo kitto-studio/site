@@ -121,7 +121,7 @@ export const privacyPt: LegalDocument = {
           items: [
             "ver como o jogo é jogado, em forma de estatísticas, para poder melhorá-lo;",
             "encontrar e corrigir erros e telas lentas;",
-            "ver quais produtos são comprados e identificar compras falsas."
+            "ver quais produtos são comprados."
           ]
         },
         {
@@ -130,11 +130,15 @@ export const privacyPt: LegalDocument = {
         },
         {
           kind: "paragraph",
+          html: "Separadamente, verificamos as compras para impedir fraudes e marcamos uma compra que parece falsa. Isso não faz parte das estatísticas. Nossa base legal é o nosso interesse legítimo em prevenir fraudes (artigo 6(1)(f) do GDPR)."
+        },
+        {
+          kind: "paragraph",
           html: "Não usamos os dados para publicidade. Não criamos um perfil seu. Não tomamos decisões automatizadas sobre você. Não combinamos os dados com dados de outras fontes."
         },
         {
           kind: "paragraph",
-          html: "Abrimos os registros de um jogador em um único caso: esse jogador escreveu para o suporte e nos enviou seu ID de jogador."
+          html: "Abrimos os registros de um jogador em um único caso: esse jogador escreveu para o suporte e nos enviou seu ID de jogador. Fazemos isso porque o jogador pediu."
         },
         {
           kind: "paragraph",
@@ -185,7 +189,7 @@ export const privacyPt: LegalDocument = {
       blocks: [
         {
           kind: "paragraph",
-          html: 'Nosso servidor e o banco de dados dele rodam na Cloudflare, na nossa própria conta. A Cloudflare trata os dados para nós e de acordo com nossas instruções. O banco de dados fica armazenado na União Europeia. Os pedidos passam pela rede da Cloudflare, que funciona no mundo todo. Para transferências para fora da UE, a Cloudflare se baseia no EU-U.S. Data Privacy Framework e em cláusulas contratuais padrão. Leia a <a href="https://www.cloudflare.com/privacypolicy/" rel="noopener">Política de Privacidade da Cloudflare</a>.'
+          html: 'Nosso servidor e o banco de dados dele rodam na Cloudflare, na nossa própria conta. A Cloudflare trata os dados para nós e de acordo com nossas instruções. O banco de dados fica armazenado na União Europeia. Os pedidos passam pela rede da Cloudflare, que funciona no mundo todo. Para transferências para fora da UE, a Cloudflare se baseia no EU-U.S. Data Privacy Framework e em cláusulas contratuais padrão. As cláusulas fazem parte do <a href="https://www.cloudflare.com/cloudflare-customer-dpa/" rel="noopener">Cloudflare Data Processing Addendum</a>. Leia a <a href="https://www.cloudflare.com/privacypolicy/" rel="noopener">Política de Privacidade da Cloudflare</a>.'
         },
         {
           kind: "paragraph",
@@ -217,7 +221,7 @@ export const privacyPt: LegalDocument = {
       blocks: [
         {
           kind: "paragraph",
-          html: "Se você enviar um e-mail para {email:support}, recebemos seu endereço de e-mail e sua mensagem. Usamos esses dados apenas para responder a você."
+          html: "Se você enviar um e-mail para {email:support}, recebemos seu endereço de e-mail e sua mensagem. Usamos esses dados apenas para responder a você. Nossa base legal é o nosso interesse legítimo em responder às pessoas que nos escrevem (artigo 6(1)(f) do GDPR)."
         },
         {
           kind: "paragraph",
@@ -225,7 +229,7 @@ export const privacyPt: LegalDocument = {
         },
         {
           kind: "paragraph",
-          html: "Se você nos enviar seu ID de jogador, nós o usamos apenas para encontrar seus registros e fazer o que você pediu."
+          html: "Se você nos enviar seu ID de jogador, nós o usamos apenas para encontrar seus registros e fazer o que você pediu. Seu e-mail fica então vinculado a esse ID na nossa caixa de e-mail até que o e-mail seja excluído."
         }
       ]
     },
@@ -271,6 +275,7 @@ export const privacyPt: LegalDocument = {
             "acessar os dados pessoais que mantemos sobre você e obter uma cópia;",
             "corrigi-los;",
             "pedir a exclusão deles;",
+            "receber seus dados em um formato portátil, quando a lei der esse direito;",
             "se opor à forma como os usamos ou pedir que limitemos esse uso;",
             'apresentar reclamação a uma autoridade supervisora de proteção de dados. Na Espanha, é a Agencia Española de Protección de Datos (<a href="https://www.aepd.es" rel="noopener">www.aepd.es</a>).'
           ]

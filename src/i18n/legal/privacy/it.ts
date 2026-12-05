@@ -121,7 +121,7 @@ export const privacyIt: LegalDocument = {
           items: [
             "vedere come viene giocato il gioco, sotto forma di statistiche, per poterlo migliorare;",
             "trovare e correggere errori e schermate lente;",
-            "vedere quali prodotti vengono acquistati e individuare gli acquisti falsi."
+            "vedere quali prodotti vengono acquistati."
           ]
         },
         {
@@ -130,11 +130,15 @@ export const privacyIt: LegalDocument = {
         },
         {
           kind: "paragraph",
+          html: "Separatamente, verifichiamo gli acquisti per fermare le frodi e contrassegniamo un acquisto che sembra falso. Questo non fa parte delle statistiche. La nostra base giuridica è il nostro legittimo interesse a prevenire le frodi (articolo 6, paragrafo 1, lettera f), del GDPR)."
+        },
+        {
+          kind: "paragraph",
           html: "Non usiamo i dati per la pubblicità. Non creiamo un tuo profilo. Non prendiamo decisioni automatizzate su di te. Non combiniamo i dati con dati provenienti da altre fonti."
         },
         {
           kind: "paragraph",
-          html: "Apriamo le registrazioni di un singolo giocatore in un solo caso: quel giocatore ha scritto all’assistenza e ci ha inviato il suo ID giocatore."
+          html: "Apriamo le registrazioni di un singolo giocatore in un solo caso: quel giocatore ha scritto all’assistenza e ci ha inviato il suo ID giocatore. Lo facciamo perché il giocatore lo ha chiesto."
         },
         {
           kind: "paragraph",
@@ -185,7 +189,7 @@ export const privacyIt: LegalDocument = {
       blocks: [
         {
           kind: "paragraph",
-          html: 'Il nostro server e il suo database funzionano su Cloudflare, con un nostro account. Cloudflare tratta i dati per nostro conto e secondo le nostre istruzioni. Il database è conservato nell’Unione europea. Le richieste passano attraverso la rete di Cloudflare, che opera in tutto il mondo. Per i trasferimenti fuori dall’UE, Cloudflare si basa sull’EU-U.S. Data Privacy Framework (quadro UE-USA per la protezione dei dati personali) e sulle clausole contrattuali tipo. Leggi l’<a href="https://www.cloudflare.com/privacypolicy/" rel="noopener">Informativa sulla privacy di Cloudflare</a>.'
+          html: 'Il nostro server e il suo database funzionano su Cloudflare, con un nostro account. Cloudflare tratta i dati per nostro conto e secondo le nostre istruzioni. Il database è conservato nell’Unione europea. Le richieste passano attraverso la rete di Cloudflare, che opera in tutto il mondo. Per i trasferimenti fuori dall’UE, Cloudflare si basa sull’EU-U.S. Data Privacy Framework (quadro UE-USA per la protezione dei dati personali) e sulle clausole contrattuali tipo. Le clausole fanno parte del <a href="https://www.cloudflare.com/cloudflare-customer-dpa/" rel="noopener">Cloudflare Data Processing Addendum</a>. Leggi l’<a href="https://www.cloudflare.com/privacypolicy/" rel="noopener">Informativa sulla privacy di Cloudflare</a>.'
         },
         {
           kind: "paragraph",
@@ -217,7 +221,7 @@ export const privacyIt: LegalDocument = {
       blocks: [
         {
           kind: "paragraph",
-          html: "Se scrivi a {email:support}, riceviamo il tuo indirizzo email e il tuo messaggio. Li usiamo solo per risponderti."
+          html: "Se scrivi a {email:support}, riceviamo il tuo indirizzo email e il tuo messaggio. Li usiamo solo per risponderti. La nostra base giuridica è il nostro legittimo interesse a rispondere alle persone che ci scrivono (articolo 6, paragrafo 1, lettera f), del GDPR)."
         },
         {
           kind: "paragraph",
@@ -225,7 +229,7 @@ export const privacyIt: LegalDocument = {
         },
         {
           kind: "paragraph",
-          html: "Se ci invii il tuo ID giocatore, lo usiamo solo per trovare le tue registrazioni e per fare ciò che hai chiesto."
+          html: "Se ci invii il tuo ID giocatore, lo usiamo solo per trovare le tue registrazioni e per fare ciò che hai chiesto. La tua email è quindi collegata a quell’ID nella nostra casella di posta finché l’email non viene eliminata."
         }
       ]
     },
@@ -271,6 +275,7 @@ export const privacyIt: LegalDocument = {
             "accedere ai dati personali che conserviamo su di te e ottenerne una copia;",
             "rettificarli;",
             "ottenerne la cancellazione;",
+            "ricevere i tuoi dati in un formato portabile, dove la legge dà questo diritto;",
             "opporti al modo in cui li usiamo o chiederci di limitarlo;",
             'proporre reclamo a un’autorità di controllo per la protezione dei dati. In Spagna è l’Agencia Española de Protección de Datos (<a href="https://www.aepd.es" rel="noopener">www.aepd.es</a>).'
           ]

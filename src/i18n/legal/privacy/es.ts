@@ -121,7 +121,7 @@ export const privacyEs: LegalDocument = {
           items: [
             "para ver cómo se juega al juego, en forma de estadísticas, y así poder mejorarlo;",
             "para encontrar y corregir errores y pantallas lentas;",
-            "para ver qué productos se compran y detectar compras falsas."
+            "para ver qué productos se compran."
           ]
         },
         {
@@ -130,11 +130,15 @@ export const privacyEs: LegalDocument = {
         },
         {
           kind: "paragraph",
+          html: "Aparte, comprobamos las compras para frenar el fraude y marcamos una compra que parece falsa. Esto no forma parte de las estadísticas. Nuestra base jurídica es nuestro interés legítimo en prevenir el fraude (artículo 6, apartado 1, letra f), del RGPD)."
+        },
+        {
+          kind: "paragraph",
           html: "No usamos los datos para publicidad. No elaboramos un perfil tuyo. No tomamos decisiones automatizadas sobre ti. No combinamos los datos con datos de otras fuentes."
         },
         {
           kind: "paragraph",
-          html: "Abrimos los registros de un jugador solo en un caso: ese jugador escribió a soporte y nos envió su ID de jugador."
+          html: "Abrimos los registros de un jugador solo en un caso: ese jugador escribió a soporte y nos envió su ID de jugador. Lo hacemos porque el jugador lo pidió."
         },
         {
           kind: "paragraph",
@@ -185,7 +189,7 @@ export const privacyEs: LegalDocument = {
       blocks: [
         {
           kind: "paragraph",
-          html: 'Nuestro servidor y su base de datos funcionan en Cloudflare, en nuestra propia cuenta. Cloudflare trata los datos por nosotros y siguiendo nuestras instrucciones. La base de datos se almacena en la Unión Europea. Las peticiones viajan por la red de Cloudflare, que funciona en todo el mundo. Para las transferencias fuera de la UE, Cloudflare se basa en el EU-U.S. Data Privacy Framework (Marco de Privacidad de Datos UE-EE. UU.) y en cláusulas contractuales tipo. Lee la <a href="https://www.cloudflare.com/privacypolicy/" rel="noopener">Política de privacidad de Cloudflare</a>.'
+          html: 'Nuestro servidor y su base de datos funcionan en Cloudflare, en nuestra propia cuenta. Cloudflare trata los datos por nosotros y siguiendo nuestras instrucciones. La base de datos se almacena en la Unión Europea. Las peticiones viajan por la red de Cloudflare, que funciona en todo el mundo. Para las transferencias fuera de la UE, Cloudflare se basa en el EU-U.S. Data Privacy Framework (Marco de Privacidad de Datos UE-EE. UU.) y en cláusulas contractuales tipo. Las cláusulas forman parte del <a href="https://www.cloudflare.com/cloudflare-customer-dpa/" rel="noopener">Cloudflare Data Processing Addendum</a>. Lee la <a href="https://www.cloudflare.com/privacypolicy/" rel="noopener">Política de privacidad de Cloudflare</a>.'
         },
         {
           kind: "paragraph",
@@ -217,7 +221,7 @@ export const privacyEs: LegalDocument = {
       blocks: [
         {
           kind: "paragraph",
-          html: "Si escribes a {email:support}, recibimos tu dirección de correo electrónico y tu mensaje. Solo los usamos para responderte."
+          html: "Si escribes a {email:support}, recibimos tu dirección de correo electrónico y tu mensaje. Solo los usamos para responderte. Nuestra base jurídica es nuestro interés legítimo en responder a las personas que nos escriben (artículo 6, apartado 1, letra f), del RGPD)."
         },
         {
           kind: "paragraph",
@@ -225,7 +229,7 @@ export const privacyEs: LegalDocument = {
         },
         {
           kind: "paragraph",
-          html: "Si nos envías tu ID de jugador, lo usamos solo para encontrar tus registros y para hacer lo que nos has pedido."
+          html: "Si nos envías tu ID de jugador, lo usamos solo para encontrar tus registros y para hacer lo que nos has pedido. Tu correo queda entonces vinculado a ese ID en nuestro buzón hasta que el correo se elimine."
         }
       ]
     },
@@ -271,6 +275,7 @@ export const privacyEs: LegalDocument = {
             "acceder a los datos personales que tenemos sobre ti y obtener una copia;",
             "rectificarlos;",
             "solicitar su supresión;",
+            "recibir tus datos en un formato portable, cuando la ley dé este derecho;",
             "oponerte a la forma en que los usamos, o pedirnos que limitemos ese uso;",
             'presentar una reclamación ante una autoridad de control en materia de protección de datos. En España es la Agencia Española de Protección de Datos (<a href="https://www.aepd.es" rel="noopener">www.aepd.es</a>).'
           ]

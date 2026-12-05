@@ -122,7 +122,7 @@ export const privacyDe: LegalDocument = {
           items: [
             "um als Statistik zu sehen, wie das Spiel gespielt wird, damit wir es besser machen können;",
             "um Fehler und langsame Bildschirme zu finden und zu beheben;",
-            "um zu sehen, welche Produkte gekauft werden, und um gefälschte Käufe zu erkennen."
+            "um zu sehen, welche Produkte gekauft werden."
           ]
         },
         {
@@ -131,11 +131,15 @@ export const privacyDe: LegalDocument = {
         },
         {
           kind: "paragraph",
+          html: "Getrennt davon prüfen wir Käufe, um Betrug zu stoppen, und wir markieren einen Kauf, der gefälscht aussieht. Das ist nicht Teil der Statistik. Unsere Rechtsgrundlage ist unser berechtigtes Interesse daran, Betrug zu verhindern (Art. 6 Abs. 1 Buchst. f DSGVO)."
+        },
+        {
+          kind: "paragraph",
           html: "Wir nutzen die Daten nicht für Werbung. Wir erstellen kein Profil von dir. Wir treffen keine automatisierten Entscheidungen über dich. Wir führen die Daten nicht mit Daten aus anderen Quellen zusammen."
         },
         {
           kind: "paragraph",
-          html: "Wir öffnen die Datensätze einer einzelnen Spielerin oder eines einzelnen Spielers nur in einem Fall: Diese Person hat an den Support geschrieben und uns ihre Spieler-ID geschickt."
+          html: "Wir öffnen die Datensätze einer einzelnen Spielerin oder eines einzelnen Spielers nur in einem Fall: Diese Person hat an den Support geschrieben und uns ihre Spieler-ID geschickt. Wir tun das, weil die Person darum gebeten hat."
         },
         {
           kind: "paragraph",
@@ -186,7 +190,7 @@ export const privacyDe: LegalDocument = {
       blocks: [
         {
           kind: "paragraph",
-          html: 'Unser Server und seine Datenbank laufen bei Cloudflare, in unserem eigenen Konto. Cloudflare verarbeitet die Daten für uns und nach unseren Weisungen. Die Datenbank wird in der Europäischen Union gespeichert. Anfragen laufen über das Netzwerk von Cloudflare, das weltweit arbeitet. Für Übermittlungen außerhalb der EU stützt sich Cloudflare auf das EU-U.S. Data Privacy Framework und auf Standardvertragsklauseln. Lies dazu die <a href="https://www.cloudflare.com/privacypolicy/" rel="noopener">Datenschutzrichtlinie von Cloudflare</a>.'
+          html: 'Unser Server und seine Datenbank laufen bei Cloudflare, in unserem eigenen Konto. Cloudflare verarbeitet die Daten für uns und nach unseren Weisungen. Die Datenbank wird in der Europäischen Union gespeichert. Anfragen laufen über das Netzwerk von Cloudflare, das weltweit arbeitet. Für Übermittlungen außerhalb der EU stützt sich Cloudflare auf das EU-U.S. Data Privacy Framework und auf Standardvertragsklauseln. Die Klauseln sind Teil des <a href="https://www.cloudflare.com/cloudflare-customer-dpa/" rel="noopener">Cloudflare Data Processing Addendum</a>. Lies dazu die <a href="https://www.cloudflare.com/privacypolicy/" rel="noopener">Datenschutzrichtlinie von Cloudflare</a>.'
         },
         {
           kind: "paragraph",
@@ -218,7 +222,7 @@ export const privacyDe: LegalDocument = {
       blocks: [
         {
           kind: "paragraph",
-          html: "Wenn du an {email:support} schreibst, erhalten wir deine E-Mail-Adresse und deine Nachricht. Wir nutzen sie nur, um dir zu antworten."
+          html: "Wenn du an {email:support} schreibst, erhalten wir deine E-Mail-Adresse und deine Nachricht. Wir nutzen sie nur, um dir zu antworten. Unsere Rechtsgrundlage ist unser berechtigtes Interesse daran, Menschen zu antworten, die uns schreiben (Art. 6 Abs. 1 Buchst. f DSGVO)."
         },
         {
           kind: "paragraph",
@@ -226,7 +230,7 @@ export const privacyDe: LegalDocument = {
         },
         {
           kind: "paragraph",
-          html: "Wenn du uns deine Spieler-ID schickst, nutzen wir sie nur, um deine Datensätze zu finden und das zu tun, worum du gebeten hast."
+          html: "Wenn du uns deine Spieler-ID schickst, nutzen wir sie nur, um deine Datensätze zu finden und das zu tun, worum du gebeten hast. Deine E-Mail ist dann in unserem Postfach mit dieser ID verknüpft, bis die E-Mail gelöscht wird."
         }
       ]
     },
@@ -272,6 +276,7 @@ export const privacyDe: LegalDocument = {
             "Auskunft über die personenbezogenen Daten zu erhalten, die wir über dich gespeichert haben, und eine Kopie zu bekommen;",
             "sie berichtigen zu lassen;",
             "sie löschen zu lassen;",
+            "deine Daten in einem übertragbaren Format zu erhalten, soweit das Gesetz dieses Recht gibt;",
             "der Art, wie wir sie nutzen, zu widersprechen oder von uns zu verlangen, die Nutzung einzuschränken;",
             'dich bei einer Datenschutz-Aufsichtsbehörde zu beschweren. In Spanien ist das die Agencia Española de Protección de Datos (<a href="https://www.aepd.es" rel="noopener">www.aepd.es</a>).'
           ]

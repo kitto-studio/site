@@ -126,7 +126,7 @@ export const privacyEn: LegalDocument = {
           items: [
             "to see how the game is played, as statistics, so we can make it better;",
             "to find and fix errors and slow screens;",
-            "to see which products are bought and to spot fake purchases."
+            "to see which products are bought."
           ]
         },
         {
@@ -135,11 +135,15 @@ export const privacyEn: LegalDocument = {
         },
         {
           kind: "paragraph",
+          html: "Separately, we check purchases to stop fraud, and we mark a purchase that looks fake. This is not part of the statistics. Our legal basis is our legitimate interest in preventing fraud (Article 6(1)(f) GDPR)."
+        },
+        {
+          kind: "paragraph",
           html: "We do not use the data for advertising. We do not build a profile of you. We do not make automated decisions about you. We do not combine the data with data from other sources."
         },
         {
           kind: "paragraph",
-          html: "We open the records of one player only in one case: that player wrote to support and sent us their player ID."
+          html: "We open the records of one player only in one case: that player wrote to support and sent us their player ID. We do it because the player asked."
         },
         {
           kind: "paragraph",
@@ -190,7 +194,7 @@ export const privacyEn: LegalDocument = {
       blocks: [
         {
           kind: "paragraph",
-          html: 'Our server and its database run on Cloudflare, on our own account. Cloudflare processes the data for us and on our instructions. The database is stored in the European Union. Requests travel through Cloudflare’s network, which works worldwide. For transfers outside the EU, Cloudflare relies on the EU-U.S. Data Privacy Framework and standard contractual clauses. Read the <a href="https://www.cloudflare.com/privacypolicy/" rel="noopener">Cloudflare Privacy Policy</a>.'
+          html: 'Our server and its database run on Cloudflare, on our own account. Cloudflare processes the data for us and on our instructions. The database is stored in the European Union. Requests travel through Cloudflare’s network, which works worldwide. For transfers outside the EU, Cloudflare relies on the EU-U.S. Data Privacy Framework and standard contractual clauses. The clauses are part of the <a href="https://www.cloudflare.com/cloudflare-customer-dpa/" rel="noopener">Cloudflare Data Processing Addendum</a>. Read the <a href="https://www.cloudflare.com/privacypolicy/" rel="noopener">Cloudflare Privacy Policy</a>.'
         },
         {
           kind: "paragraph",
@@ -222,7 +226,7 @@ export const privacyEn: LegalDocument = {
       blocks: [
         {
           kind: "paragraph",
-          html: "If you email {email:support}, we receive your email address and your message. We use them only to reply to you."
+          html: "If you email {email:support}, we receive your email address and your message. We use them only to reply to you. Our legal basis is our legitimate interest in answering people who write to us (Article 6(1)(f) GDPR)."
         },
         {
           kind: "paragraph",
@@ -230,7 +234,7 @@ export const privacyEn: LegalDocument = {
         },
         {
           kind: "paragraph",
-          html: "If you send us your player ID, we use it only to find your records and to do what you asked."
+          html: "If you send us your player ID, we use it only to find your records and to do what you asked. Your email is then linked to that ID in our mailbox until the email is deleted."
         }
       ]
     },
@@ -276,6 +280,7 @@ export const privacyEn: LegalDocument = {
             "access the personal data we hold about you and get a copy;",
             "correct it;",
             "have it deleted;",
+            "receive your data in a portable format, where the law gives this right;",
             "object to how we use it, or ask us to limit it;",
             'complain to a data protection supervisory authority. In Spain this is the Agencia Española de Protección de Datos (<a href="https://www.aepd.es" rel="noopener">www.aepd.es</a>).'
           ]

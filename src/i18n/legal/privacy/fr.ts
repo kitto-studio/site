@@ -122,7 +122,7 @@ export const privacyFr: LegalDocument = {
           items: [
             "voir comment on joue au jeu, sous forme de statistiques, afin de l’améliorer ;",
             "trouver et corriger les erreurs et les écrans lents ;",
-            "voir quels produits sont achetés et repérer les faux achats."
+            "voir quels produits sont achetés."
           ]
         },
         {
@@ -131,11 +131,15 @@ export const privacyFr: LegalDocument = {
         },
         {
           kind: "paragraph",
+          html: "Séparément, nous vérifions les achats pour empêcher la fraude, et nous marquons un achat qui semble faux. Cela ne fait pas partie des statistiques. Notre base légale est notre intérêt légitime à prévenir la fraude (article 6, paragraphe 1, point f, du RGPD)."
+        },
+        {
+          kind: "paragraph",
           html: "Nous n’utilisons pas ces données pour la publicité. Nous ne créons pas de profil vous concernant. Nous ne prenons aucune décision automatisée à votre sujet. Nous ne combinons pas ces données avec des données provenant d’autres sources."
         },
         {
           kind: "paragraph",
-          html: "Nous n’ouvrons les enregistrements d’un joueur que dans un seul cas : ce joueur a écrit à l’assistance et nous a envoyé son identifiant de joueur."
+          html: "Nous n’ouvrons les enregistrements d’un joueur que dans un seul cas : ce joueur a écrit à l’assistance et nous a envoyé son identifiant de joueur. Nous le faisons parce que le joueur l’a demandé."
         },
         {
           kind: "paragraph",
@@ -186,7 +190,7 @@ export const privacyFr: LegalDocument = {
       blocks: [
         {
           kind: "paragraph",
-          html: 'Notre serveur et sa base de données fonctionnent chez Cloudflare, sur notre propre compte. Cloudflare traite les données pour nous et selon nos instructions. La base de données est stockée dans l’Union européenne. Les requêtes passent par le réseau de Cloudflare, qui fonctionne dans le monde entier. Pour les transferts hors de l’UE, Cloudflare s’appuie sur l’EU-U.S. Data Privacy Framework (cadre de protection des données UE-États-Unis) et sur les clauses contractuelles types. Consultez la <a href="https://www.cloudflare.com/privacypolicy/" rel="noopener">Politique de confidentialité de Cloudflare</a>.'
+          html: 'Notre serveur et sa base de données fonctionnent chez Cloudflare, sur notre propre compte. Cloudflare traite les données pour nous et selon nos instructions. La base de données est stockée dans l’Union européenne. Les requêtes passent par le réseau de Cloudflare, qui fonctionne dans le monde entier. Pour les transferts hors de l’UE, Cloudflare s’appuie sur l’EU-U.S. Data Privacy Framework (cadre de protection des données UE-États-Unis) et sur les clauses contractuelles types. Ces clauses font partie du <a href="https://www.cloudflare.com/cloudflare-customer-dpa/" rel="noopener">Cloudflare Data Processing Addendum</a>. Consultez la <a href="https://www.cloudflare.com/privacypolicy/" rel="noopener">Politique de confidentialité de Cloudflare</a>.'
         },
         {
           kind: "paragraph",
@@ -218,7 +222,7 @@ export const privacyFr: LegalDocument = {
       blocks: [
         {
           kind: "paragraph",
-          html: "Si vous écrivez à {email:support}, nous recevons votre adresse e-mail et votre message. Nous les utilisons uniquement pour vous répondre."
+          html: "Si vous écrivez à {email:support}, nous recevons votre adresse e-mail et votre message. Nous les utilisons uniquement pour vous répondre. Notre base légale est notre intérêt légitime à répondre aux personnes qui nous écrivent (article 6, paragraphe 1, point f, du RGPD)."
         },
         {
           kind: "paragraph",
@@ -226,7 +230,7 @@ export const privacyFr: LegalDocument = {
         },
         {
           kind: "paragraph",
-          html: "Si vous nous envoyez votre identifiant de joueur, nous l’utilisons uniquement pour retrouver vos enregistrements et faire ce que vous avez demandé."
+          html: "Si vous nous envoyez votre identifiant de joueur, nous l’utilisons uniquement pour retrouver vos enregistrements et faire ce que vous avez demandé. Votre e-mail est alors lié à cet identifiant dans notre messagerie, jusqu’à ce que l’e-mail soit supprimé."
         }
       ]
     },
@@ -272,6 +276,7 @@ export const privacyFr: LegalDocument = {
             "d’accéder aux données personnelles que nous détenons à votre sujet et d’en obtenir une copie ;",
             "de les faire rectifier ;",
             "de les faire effacer ;",
+            "de recevoir vos données dans un format portable, lorsque la loi donne ce droit ;",
             "de vous opposer à la manière dont nous les utilisons, ou de nous demander d’en limiter l’utilisation ;",
             'd’introduire une réclamation auprès d’une autorité de contrôle de la protection des données. En Espagne, il s’agit de l’Agencia Española de Protección de Datos (<a href="https://www.aepd.es" rel="noopener">www.aepd.es</a>).'
           ]

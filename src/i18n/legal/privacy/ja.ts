@@ -122,7 +122,7 @@ export const privacyJa: LegalDocument = {
           items: [
             "ゲームがどのようにプレイされているかを統計として把握し、ゲームをより良くするため",
             "エラーや動作の遅い画面を見つけて修正するため",
-            "どの商品が購入されているかを把握し、偽の購入を見つけるため"
+            "どの商品が購入されているかを把握するため"
           ]
         },
         {
@@ -131,11 +131,15 @@ export const privacyJa: LegalDocument = {
         },
         {
           kind: "paragraph",
+          html: "これとは別に、私たちは不正を止めるために購入を確認し、偽物に見える購入にしるしを付けます。これは統計の一部ではありません。法的根拠は、不正を防ぐという私たちの正当な利益です（GDPR 第6条第1項(f)）。"
+        },
+        {
+          kind: "paragraph",
           html: "このデータを広告に使用することはありません。お客様のプロフィールを作成することはありません。お客様について自動化された決定を行うことはありません。このデータをほかの情報源のデータと組み合わせることはありません。"
         },
         {
           kind: "paragraph",
-          html: "ひとりのプレイヤーの記録を開くのは、ひとつの場合だけです。そのプレイヤーがサポートにメールを送り、ご自身のプレイヤー ID を私たちに送った場合です。"
+          html: "ひとりのプレイヤーの記録を開くのは、ひとつの場合だけです。そのプレイヤーがサポートにメールを送り、ご自身のプレイヤー ID を私たちに送った場合です。これを行うのは、そのプレイヤーから依頼があったためです。"
         },
         {
           kind: "paragraph",
@@ -186,7 +190,7 @@ export const privacyJa: LegalDocument = {
       blocks: [
         {
           kind: "paragraph",
-          html: '私たちのサーバーとそのデータベースは、Cloudflare 上で、私たち自身のアカウントで動いています。Cloudflare は、私たちのために、私たちの指示に従ってデータを処理します。データベースは欧州連合（EU）内に保存されています。リクエストは、世界中で稼働する Cloudflare のネットワークを通ります。EU 域外への移転について、Cloudflare は EU-U.S. Data Privacy Framework（EU・米国データプライバシーフレームワーク）と標準契約条項に依拠しています。<a href="https://www.cloudflare.com/privacypolicy/" rel="noopener">Cloudflare のプライバシーポリシー</a>をご覧ください。'
+          html: '私たちのサーバーとそのデータベースは、Cloudflare 上で、私たち自身のアカウントで動いています。Cloudflare は、私たちのために、私たちの指示に従ってデータを処理します。データベースは欧州連合（EU）内に保存されています。リクエストは、世界中で稼働する Cloudflare のネットワークを通ります。EU 域外への移転について、Cloudflare は EU-U.S. Data Privacy Framework（EU・米国データプライバシーフレームワーク）と標準契約条項に依拠しています。この条項は <a href="https://www.cloudflare.com/cloudflare-customer-dpa/" rel="noopener">Cloudflare Data Processing Addendum</a> の一部です。<a href="https://www.cloudflare.com/privacypolicy/" rel="noopener">Cloudflare のプライバシーポリシー</a>をご覧ください。'
         },
         {
           kind: "paragraph",
@@ -218,7 +222,7 @@ export const privacyJa: LegalDocument = {
       blocks: [
         {
           kind: "paragraph",
-          html: "{email:support} にメールを送ると、私たちはお客様のメールアドレスとメッセージを受け取ります。これらは返信のためにのみ使用します。"
+          html: "{email:support} にメールを送ると、私たちはお客様のメールアドレスとメッセージを受け取ります。これらは返信のためにのみ使用します。法的根拠は、私たちにメールをくださった方に返信するという私たちの正当な利益です（GDPR 第6条第1項(f)）。"
         },
         {
           kind: "paragraph",
@@ -226,7 +230,7 @@ export const privacyJa: LegalDocument = {
         },
         {
           kind: "paragraph",
-          html: "プレイヤー ID をお送りいただいた場合、その ID は、お客様の記録を見つけることと、ご依頼の内容を行うことにのみ使用します。"
+          html: "プレイヤー ID をお送りいただいた場合、その ID は、お客様の記録を見つけることと、ご依頼の内容を行うことにのみ使用します。その場合、お客様のメールは、そのメールが削除されるまで、私たちのメールボックスの中でその ID と結び付いています。"
         }
       ]
     },
@@ -272,6 +276,7 @@ export const privacyJa: LegalDocument = {
             "私たちが保有するお客様の個人データにアクセスし、その写しを受け取る権利",
             "それを訂正する権利",
             "それを削除してもらう権利",
+            "法律がこの権利を認めている場合に、お客様のデータを持ち運び可能な形式で受け取る権利",
             "その利用に異議を唱える権利、またはその利用の制限を求める権利",
             'データ保護監督機関に苦情を申し立てる権利。スペインでは、Agencia Española de Protección de Datos（<a href="https://www.aepd.es" rel="noopener">www.aepd.es</a>）です。'
           ]

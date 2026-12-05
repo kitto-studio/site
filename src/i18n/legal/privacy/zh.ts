@@ -121,7 +121,7 @@ export const privacyZh: LegalDocument = {
           items: [
             "以统计数据的形式了解游戏的游玩情况，以便把游戏做得更好；",
             "发现并修复错误和运行缓慢的界面；",
-            "了解哪些商品被购买，并识别伪造的购买。"
+            "了解哪些商品被购买。"
           ]
         },
         {
@@ -130,11 +130,15 @@ export const privacyZh: LegalDocument = {
         },
         {
           kind: "paragraph",
+          html: "另外，我们会核实购买以阻止欺诈，并对看起来是伪造的购买加上标记。这不属于统计数据的一部分。我们的法律依据是我们在防止欺诈方面的合法利益（GDPR 第 6 条第 1 款 (f) 项）。"
+        },
+        {
+          kind: "paragraph",
           html: "我们不将这些数据用于广告。我们不为您建立用户画像。我们不对您作出自动化决策。我们不把这些数据与其他来源的数据合并。"
         },
         {
           kind: "paragraph",
-          html: "我们只在一种情况下查看某一名玩家的记录：该玩家写信联系支持，并把自己的玩家 ID 发给了我们。"
+          html: "我们只在一种情况下查看某一名玩家的记录：该玩家写信联系支持，并把自己的玩家 ID 发给了我们。我们这样做是因为该玩家提出了请求。"
         },
         {
           kind: "paragraph",
@@ -185,7 +189,7 @@ export const privacyZh: LegalDocument = {
       blocks: [
         {
           kind: "paragraph",
-          html: '我们的服务器及其数据库运行在 Cloudflare 上，使用的是我们自己的账户。Cloudflare 代表我们并按照我们的指示处理这些数据。数据库存储在欧盟境内。请求会经过 Cloudflare 的网络传输，该网络在全球范围内运行。对于向欧盟以外的传输，Cloudflare 依据 EU-U.S. Data Privacy Framework（欧盟—美国数据隐私框架）和标准合同条款。请阅读<a href="https://www.cloudflare.com/privacypolicy/" rel="noopener">Cloudflare 隐私政策</a>。'
+          html: '我们的服务器及其数据库运行在 Cloudflare 上，使用的是我们自己的账户。Cloudflare 代表我们并按照我们的指示处理这些数据。数据库存储在欧盟境内。请求会经过 Cloudflare 的网络传输，该网络在全球范围内运行。对于向欧盟以外的传输，Cloudflare 依据 EU-U.S. Data Privacy Framework（欧盟—美国数据隐私框架）和标准合同条款。这些条款是 <a href="https://www.cloudflare.com/cloudflare-customer-dpa/" rel="noopener">Cloudflare Data Processing Addendum</a> 的一部分。请阅读<a href="https://www.cloudflare.com/privacypolicy/" rel="noopener">Cloudflare 隐私政策</a>。'
         },
         {
           kind: "paragraph",
@@ -217,7 +221,7 @@ export const privacyZh: LegalDocument = {
       blocks: [
         {
           kind: "paragraph",
-          html: "如果您发邮件至 {email:support}，我们会收到您的邮箱地址和邮件内容。我们仅将其用于回复您。"
+          html: "如果您发邮件至 {email:support}，我们会收到您的邮箱地址和邮件内容。我们仅将其用于回复您。我们的法律依据是我们在回复写信给我们的人方面的合法利益（GDPR 第 6 条第 1 款 (f) 项）。"
         },
         {
           kind: "paragraph",
@@ -225,7 +229,7 @@ export const privacyZh: LegalDocument = {
         },
         {
           kind: "paragraph",
-          html: "如果您把玩家 ID 发给我们，我们只会用它来查找您的记录，并完成您提出的请求。"
+          html: "如果您把玩家 ID 发给我们，我们只会用它来查找您的记录，并完成您提出的请求。此后，您的邮件会在我们的邮箱中与该 ID 相关联，直到该邮件被删除。"
         }
       ]
     },
@@ -271,6 +275,7 @@ export const privacyZh: LegalDocument = {
             "访问我们持有的关于您的个人数据并获取副本；",
             "更正这些数据；",
             "要求删除这些数据；",
+            "在法律赋予此项权利的情况下，以可携带的格式接收您的数据；",
             "反对我们使用这些数据的方式，或要求我们限制使用；",
             '向数据保护监管机构投诉。在西班牙，该机构是 Agencia Española de Protección de Datos（<a href="https://www.aepd.es" rel="noopener">www.aepd.es</a>）。'
           ]
