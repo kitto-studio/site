@@ -1,7 +1,7 @@
 import { mkdir, mkdtemp, readFile, rm, writeFile } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import path from "node:path";
-import { afterEach, beforeEach, describe, expect, it } from "vitest";
+import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { EMAILS } from "../../../../config";
 import { t } from "../../../../i18n";
 import { LOCALES, type Locale } from "../../../../i18n/languages";
@@ -18,6 +18,10 @@ import { cardHash, ogInputs } from "../../og/hash";
 import { cardText, renderOgCard } from "../../og/render";
 import type { CardStores, OgManifest } from "../../og/types";
 import { readManifest, writeOgCards } from "../../og/write";
+
+// Drawing a card takes 1 to 2 s on a quiet machine and passed 5 s on a busy one (load 40, other
+// builds running). Raised with the owner's word, 2026-12-06.
+vi.setConfig({ testTimeout: 30_000 });
 
 /** The site's art, the assets plugin's `outDir`; tests run from the project root. */
 const MEDIA = "public/media";

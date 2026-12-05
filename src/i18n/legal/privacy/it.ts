@@ -74,7 +74,7 @@ export const privacyIt: LegalDocument = {
           items: [
             "<strong>Un ID giocatore casuale.</strong> Vedi la sezione successiva.",
             "<strong>Come viene giocato il gioco.</strong> Quando una sessione inizia e finisce, quali passaggi del gioco inizi, completi o fallisci, la valuta di gioco che guadagni e spendi, le offerte che vedi e apri.",
-            "<strong>Acquisti.</strong> Che un acquisto è stato avviato, completato, non riuscito o annullato, di quale prodotto si trattava e un contrassegno se la conferma d’acquisto sembra falsa. Nessun prezzo e nessun dato di pagamento.",
+            "<strong>Acquisti.</strong> Che un acquisto è stato avviato, completato, non riuscito o annullato e di quale prodotto si trattava. Nessun prezzo e nessun dato di pagamento.",
             "<strong>Dati tecnici.</strong> La versione del gioco, iOS o Android e la relativa versione, il modello del dispositivo quando il gioco può leggerlo, la quantità di memoria, la lingua del gioco, la regione impostata nelle impostazioni del dispositivo, la frequenza dei fotogrammi e l’uso della memoria.",
             "<strong>Segnalazioni di errore.</strong> Il tipo di errore, il messaggio di errore e il punto nel nostro codice, la schermata in cui ti trovavi e gli ultimi eventi di gioco prima dell’errore."
           ]
@@ -159,7 +159,8 @@ export const privacyIt: LegalDocument = {
           items: [
             "Finché è disattivata, il gioco non invia dati di analisi: niente eventi, niente acquisti, niente segnalazioni di errore.",
             "Puoi riattivarla in qualsiasi momento. Il gioco usa allora lo stesso ID giocatore di prima.",
-            "Il gioco può comunque chiedere l’ora attuale al nostro server. Questa richiesta non contiene alcun ID giocatore e non viene memorizzato nulla."
+            "Il gioco può comunque chiedere l’ora attuale al nostro server. Questa richiesta non contiene alcun ID giocatore e non viene memorizzato nulla.",
+            "Dopo un acquisto, il gioco lo verifica comunque con il nostro server (vedi «Acquisti»). Questa verifica non contiene alcun ID giocatore."
           ]
         },
         {
@@ -177,7 +178,7 @@ export const privacyIt: LegalDocument = {
           items: [
             "Registrazioni dettagliate, cioè gli eventi e le segnalazioni di errore così come li ha inviati il gioco: fino a 30 giorni.",
             "La tua attività giorno per giorno: 32 giorni.",
-            "Una riga per il tuo ID giocatore (primo giorno, ultimo mese, versione del gioco, piattaforma, regione): per 13 mesi dopo l’ultimo mese in cui hai giocato con quell’ID.",
+            "Una riga per il tuo ID giocatore (primo giorno, ultimo mese, versione del gioco, piattaforma, regione): per 13 mesi dopo l’ultimo mese in cui hai giocato con quell’ID. Non viene mai conservata per più di 25 mesi dal tuo primo giorno con quell’ID.",
             "Le statistiche su tutti i giocatori insieme non contengono il tuo ID giocatore. Le conserviamo senza limiti di tempo."
           ]
         }
@@ -207,7 +208,7 @@ export const privacyIt: LegalDocument = {
         },
         {
           kind: "paragraph",
-          html: "Dopo un acquisto, il gioco invia al nostro server la conferma d’acquisto ricevuta dallo store. Il nostro server la verifica con Apple o Google, per individuare gli acquisti falsi. Memorizziamo il prodotto e il risultato della verifica sotto il tuo ID giocatore. Non memorizziamo la conferma stessa e non memorizziamo alcun dato dell’account dello store."
+          html: "Dopo un acquisto, il gioco invia al nostro server la conferma d’acquisto ricevuta dallo store. Il nostro server la verifica con Apple o Google, per individuare gli acquisti falsi. Questa verifica non contiene alcun ID giocatore. Memorizziamo una forma offuscata del numero d’acquisto, il prodotto, il risultato della verifica e il giorno. Questa registrazione non è collegata al tuo ID giocatore, quindi un’eliminazione tramite ID giocatore non la rimuove. Non memorizziamo la conferma stessa e non memorizziamo alcun dato dell’account dello store."
         },
         {
           kind: "paragraph",

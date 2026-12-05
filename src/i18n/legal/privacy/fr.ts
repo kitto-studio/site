@@ -75,7 +75,7 @@ export const privacyFr: LegalDocument = {
           items: [
             "<strong>Un identifiant de joueur aléatoire.</strong> Voir la section suivante.",
             "<strong>La façon dont on joue.</strong> Le début et la fin d’une session, les étapes du jeu que vous commencez, terminez ou ratez, la monnaie du jeu que vous gagnez et dépensez, les offres que vous voyez et ouvrez.",
-            "<strong>Les achats.</strong> Le fait qu’un achat a été commencé, terminé, a échoué ou a été annulé, le produit concerné, et une marque si la confirmation d’achat semble fausse. Ni le prix ni les informations de paiement.",
+            "<strong>Les achats.</strong> Le fait qu’un achat a été commencé, terminé, a échoué ou a été annulé, et le produit concerné. Ni le prix ni les informations de paiement.",
             "<strong>Des données techniques.</strong> La version du jeu, iOS ou Android et sa version, le modèle de l’appareil quand le jeu peut le lire, la quantité de mémoire, la langue du jeu, la région définie dans les réglages de votre appareil, la fréquence d’images et l’utilisation de la mémoire.",
             "<strong>Des rapports d’erreur.</strong> Le type d’erreur, le message d’erreur et l’endroit dans notre code, l’écran où vous étiez et les derniers événements du jeu avant l’erreur."
           ]
@@ -160,7 +160,8 @@ export const privacyFr: LegalDocument = {
           items: [
             "Tant qu’elle est désactivée, le jeu n’envoie aucune donnée de mesure d’audience : ni événements, ni achats, ni rapports d’erreur.",
             "Vous pouvez la réactiver à tout moment. Le jeu utilise alors le même identifiant de joueur qu’avant.",
-            "Le jeu peut tout de même demander l’heure actuelle à notre serveur. Cette requête ne contient aucun identifiant de joueur, et rien n’est enregistré."
+            "Le jeu peut tout de même demander l’heure actuelle à notre serveur. Cette requête ne contient aucun identifiant de joueur, et rien n’est enregistré.",
+            "Après un achat, le jeu le vérifie tout de même auprès de notre serveur (voir « Achats »). Cette vérification ne contient aucun identifiant de joueur."
           ]
         },
         {
@@ -178,7 +179,7 @@ export const privacyFr: LegalDocument = {
           items: [
             "Les enregistrements détaillés, c’est-à-dire les événements et les rapports d’erreur tels que le jeu les a envoyés : jusqu’à 30 jours.",
             "Votre activité par jour : 32 jours.",
-            "Une ligne pour votre identifiant de joueur (premier jour, dernier mois, version du jeu, plateforme, région) : pendant 13 mois après le dernier mois où vous avez joué avec cet identifiant.",
+            "Une ligne pour votre identifiant de joueur (premier jour, dernier mois, version du jeu, plateforme, région) : pendant 13 mois après le dernier mois où vous avez joué avec cet identifiant. Elle n’est jamais conservée plus de 25 mois après votre premier jour avec cet identifiant.",
             "Les statistiques sur l’ensemble des joueurs ne contiennent pas votre identifiant de joueur. Nous les conservons sans limite de durée."
           ]
         }
@@ -208,7 +209,7 @@ export const privacyFr: LegalDocument = {
         },
         {
           kind: "paragraph",
-          html: "Après un achat, le jeu envoie à notre serveur la confirmation d’achat qu’il a reçue de la boutique. Notre serveur la vérifie auprès d’Apple ou de Google, afin de repérer les faux achats. Nous enregistrons le produit et le résultat de la vérification sous votre identifiant de joueur. Nous n’enregistrons pas la confirmation elle-même, ni aucune donnée de votre compte de boutique."
+          html: "Après un achat, le jeu envoie à notre serveur la confirmation d’achat qu’il a reçue de la boutique. Notre serveur la vérifie auprès d’Apple ou de Google, afin de repérer les faux achats. Cette vérification ne contient aucun identifiant de joueur. Nous enregistrons une forme brouillée du numéro d’achat, le produit, le résultat de la vérification et le jour. Cet enregistrement n’est pas lié à votre identifiant de joueur : une suppression par identifiant de joueur ne l’efface donc pas. Nous n’enregistrons pas la confirmation elle-même, ni aucune donnée de votre compte de boutique."
         },
         {
           kind: "paragraph",

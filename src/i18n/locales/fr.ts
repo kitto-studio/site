@@ -300,9 +300,9 @@ export const fr: UIStrings = {
     mailSubject: "Delete my data",
     deleted: "Supprimé",
     kept: "Conservé",
-    keptValue: "Statistiques uniquement.",
+    keptValue: "Rien sous votre identifiant.",
     keptNote:
-      "Des statistiques sur l’ensemble des joueurs, par exemple « combien de joueurs ont terminé le chapitre 2 ». Elles ne contiennent pas votre identifiant de joueur et ne permettent pas de remonter jusqu’à vous."
+      "Ce qui reste ne contient aucun identifiant de joueur et ne permet pas de remonter jusqu’à vous : des statistiques sur l’ensemble des joueurs, par exemple « combien de joueurs ont terminé le chapitre 2 », et les enregistrements indiquant qu’un achat a été vérifié."
   },
   notFound: {
     title: "Page introuvable",

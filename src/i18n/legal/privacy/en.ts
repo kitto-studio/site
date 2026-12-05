@@ -79,7 +79,7 @@ export const privacyEn: LegalDocument = {
           items: [
             "<strong>A random player ID.</strong> See the next section.",
             "<strong>How the game is played.</strong> When a session starts and ends, which steps of the game you start, finish or fail, in-game currency you earn and spend, offers you see and open.",
-            "<strong>Purchases.</strong> That a purchase was started, completed, failed or cancelled, which product it was, and a mark if the purchase confirmation looks fake. No price and no payment details.",
+            "<strong>Purchases.</strong> That a purchase was started, completed, failed or cancelled, and which product it was. No price and no payment details.",
             "<strong>Technical data.</strong> The game version, iOS or Android and its version, the device model when the game can read it, the amount of memory, the language of the game, the region set in your device settings, frame rate and memory use.",
             "<strong>Error reports.</strong> The error type, the error message and the place in our code, the screen you were on, and the last game events before the error."
           ]
@@ -164,7 +164,8 @@ export const privacyEn: LegalDocument = {
           items: [
             "While it is off, the game sends no analytics: no events, no purchases, no error reports.",
             "You can switch it on again at any time. The game then uses the same player ID as before.",
-            "The game may still ask our server for the current time. This request carries no player ID, and nothing is stored."
+            "The game may still ask our server for the current time. This request carries no player ID, and nothing is stored.",
+            "After a purchase, the game still checks it with our server (see “Purchases”). This check carries no player ID."
           ]
         },
         {
@@ -182,7 +183,7 @@ export const privacyEn: LegalDocument = {
           items: [
             "Detailed records, the events and error reports as the game sent them: up to 30 days.",
             "Your activity by day: 32 days.",
-            "One line for your player ID (first day, last month, game version, platform, region): until 13 months after the last month you played with that ID.",
+            "One line for your player ID (first day, last month, game version, platform, region): until 13 months after the last month you played with that ID. It is never kept longer than 25 months after your first day with that ID.",
             "Statistics about all players together do not contain your player ID. We keep them without a time limit."
           ]
         }
@@ -212,7 +213,7 @@ export const privacyEn: LegalDocument = {
         },
         {
           kind: "paragraph",
-          html: "After a purchase, the game sends the purchase confirmation it got from the store to our server. Our server checks it with Apple or Google, to spot fake purchases. We store the product and the result of the check under your player ID. We do not store the confirmation itself, and we do not store any store account data."
+          html: "After a purchase, the game sends the purchase confirmation it got from the store to our server. Our server checks it with Apple or Google, to spot fake purchases. This check carries no player ID. We store a scrambled form of the purchase number, the product, the result of the check and the day. This record is not linked to your player ID, so a deletion by player ID does not remove it. We do not store the confirmation itself, and we do not store any store account data."
         },
         {
           kind: "paragraph",

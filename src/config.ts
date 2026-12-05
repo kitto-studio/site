@@ -26,7 +26,7 @@ export const EMAILS = {
 } as const;
 
 /** «Last updated» date of the legal pages, set at release (ISO date). */
-export const LEGAL_UPDATED = "2026-12-05";
+export const LEGAL_UPDATED = "2026-12-06";
 
 /**
  * Head defaults of every page, the same in the build and in the browser: the title template, the
