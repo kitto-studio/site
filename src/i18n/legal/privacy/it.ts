@@ -179,6 +179,7 @@ export const privacyIt: LegalDocument = {
             "Registrazioni dettagliate, cioè gli eventi e le segnalazioni di errore così come li ha inviati il gioco: fino a 30 giorni.",
             "La tua attività giorno per giorno: 32 giorni.",
             "Una riga per il tuo ID giocatore (primo giorno, ultimo mese, versione del gioco, piattaforma, regione): per 13 mesi dopo l’ultimo mese in cui hai giocato con quell’ID. Non viene mai conservata per più di 25 mesi dal tuo primo giorno con quell’ID.",
+            "La registrazione della verifica di un acquisto viene eliminata 30 giorni dopo l’acquisto.",
             "Le statistiche su tutti i giocatori insieme non contengono il tuo ID giocatore. Le conserviamo senza limiti di tempo."
           ]
         }

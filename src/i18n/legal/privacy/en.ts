@@ -184,6 +184,7 @@ export const privacyEn: LegalDocument = {
             "Detailed records, the events and error reports as the game sent them: up to 30 days.",
             "Your activity by day: 32 days.",
             "One line for your player ID (first day, last month, game version, platform, region): until 13 months after the last month you played with that ID. It is never kept longer than 25 months after your first day with that ID.",
+            "A record of a purchase check is deleted 30 days after the purchase.",
             "Statistics about all players together do not contain your player ID. We keep them without a time limit."
           ]
         }

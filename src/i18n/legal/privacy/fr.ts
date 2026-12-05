@@ -180,6 +180,7 @@ export const privacyFr: LegalDocument = {
             "Les enregistrements détaillés, c’est-à-dire les événements et les rapports d’erreur tels que le jeu les a envoyés : jusqu’à 30 jours.",
             "Votre activité par jour : 32 jours.",
             "Une ligne pour votre identifiant de joueur (premier jour, dernier mois, version du jeu, plateforme, région) : pendant 13 mois après le dernier mois où vous avez joué avec cet identifiant. Elle n’est jamais conservée plus de 25 mois après votre premier jour avec cet identifiant.",
+            "L’enregistrement de la vérification d’un achat est supprimé 30 jours après l’achat.",
             "Les statistiques sur l’ensemble des joueurs ne contiennent pas votre identifiant de joueur. Nous les conservons sans limite de durée."
           ]
         }

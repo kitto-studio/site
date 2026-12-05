@@ -180,6 +180,7 @@ export const privacyDe: LegalDocument = {
             "Detaillierte Datensätze, also die Ereignisse und Fehlerberichte, wie das Spiel sie gesendet hat: bis zu 30 Tage.",
             "Deine Aktivität nach Tagen: 32 Tage.",
             "Eine Zeile für deine Spieler-ID (erster Tag, letzter Monat, Version des Spiels, Plattform, Region): bis 13 Monate nach dem letzten Monat, in dem du mit dieser ID gespielt hast. Sie wird nie länger als 25 Monate nach deinem ersten Tag mit dieser ID aufbewahrt.",
+            "Der Datensatz über die Prüfung eines Kaufs wird 30 Tage nach dem Kauf gelöscht.",
             "Statistiken über alle Spielerinnen und Spieler zusammen enthalten deine Spieler-ID nicht. Wir bewahren sie ohne zeitliche Begrenzung auf."
           ]
         }
