@@ -47,9 +47,9 @@ export const NAV_PATHS = ["/games/", "/about/", "/support/"] as const;
 
 /** Numbered sections per legal page (design context §6 A6–A8). */
 export const LEGAL_SECTIONS: Readonly<Record<string, number>> = {
-  privacy: 10,
+  privacy: 16,
   terms: 11,
-  "delete-data": 6
+  "delete-data": 7
 };
 
 /** The site's addresses (design context §8). */

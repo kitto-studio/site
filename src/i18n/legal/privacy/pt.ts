@@ -74,7 +74,7 @@ export const privacyPt: LegalDocument = {
           items: [
             "<strong>Um ID de jogador aleatório.</strong> Veja a próxima seção.",
             "<strong>Como o jogo é jogado.</strong> Quando uma sessão começa e termina, quais etapas do jogo você inicia, conclui ou não consegue concluir, a moeda do jogo que você ganha e gasta, as ofertas que você vê e abre.",
-            "<strong>Compras.</strong> Que uma compra foi iniciada, concluída, falhou ou foi cancelada, qual era o produto, e uma marca se a confirmação da compra parecer falsa. Sem preço e sem dados de pagamento.",
+            "<strong>Compras.</strong> Que uma compra foi iniciada, concluída, falhou ou foi cancelada e qual era o produto. Sem preço e sem dados de pagamento.",
             "<strong>Dados técnicos.</strong> A versão do jogo, iOS ou Android e a versão dele, o modelo do dispositivo quando o jogo consegue lê-lo, a quantidade de memória, o idioma do jogo, a região definida nas configurações do seu dispositivo, a taxa de quadros e o uso de memória.",
             "<strong>Relatórios de erros.</strong> O tipo de erro, a mensagem de erro e o lugar no nosso código, a tela em que você estava e os últimos eventos do jogo antes do erro."
           ]
@@ -159,7 +159,8 @@ export const privacyPt: LegalDocument = {
           items: [
             "Enquanto elas estão desativadas, o jogo não envia nenhuma análise: nem eventos, nem compras, nem relatórios de erros.",
             "Você pode ativá-las de novo a qualquer momento. O jogo então usa o mesmo ID de jogador de antes.",
-            "O jogo ainda pode pedir a hora atual ao nosso servidor. Esse pedido não leva nenhum ID de jogador, e nada é armazenado."
+            "O jogo ainda pode pedir a hora atual ao nosso servidor. Esse pedido não leva nenhum ID de jogador, e nada é armazenado.",
+            "Depois de uma compra, o jogo ainda a verifica com o nosso servidor (veja “Compras”). Essa verificação não leva nenhum ID de jogador."
           ]
         },
         {
@@ -177,7 +178,7 @@ export const privacyPt: LegalDocument = {
           items: [
             "Registros detalhados, os eventos e os relatórios de erros como o jogo os enviou: até 30 dias.",
             "Sua atividade por dia: 32 dias.",
-            "Uma linha para o seu ID de jogador (primeiro dia, último mês, versão do jogo, plataforma, região): até que se passem 13 meses desde o último mês em que você jogou com esse ID.",
+            "Uma linha para o seu ID de jogador (primeiro dia, último mês, versão do jogo, plataforma, região): até que se passem 13 meses desde o último mês em que você jogou com esse ID. Ela nunca fica guardada por mais de 25 meses desde o seu primeiro dia com esse ID.",
             "As estatísticas sobre todos os jogadores em conjunto não contêm seu ID de jogador. Nós as guardamos sem limite de tempo."
           ]
         }
@@ -207,7 +208,7 @@ export const privacyPt: LegalDocument = {
         },
         {
           kind: "paragraph",
-          html: "Depois de uma compra, o jogo envia ao nosso servidor a confirmação de compra que recebeu da loja. Nosso servidor a verifica com a Apple ou o Google, para identificar compras falsas. Guardamos o produto e o resultado da verificação sob o seu ID de jogador. Não guardamos a confirmação em si e não guardamos nenhum dado da conta da loja."
+          html: "Depois de uma compra, o jogo envia ao nosso servidor a confirmação de compra que recebeu da loja. Nosso servidor a verifica com a Apple ou o Google, para identificar compras falsas. Essa verificação não leva nenhum ID de jogador. Guardamos uma forma embaralhada do número da compra, o produto, o resultado da verificação e o dia. Esse registro não está ligado ao seu ID de jogador, por isso uma exclusão pelo ID de jogador não o remove. Não guardamos a confirmação em si e não guardamos nenhum dado da conta da loja."
         },
         {
           kind: "paragraph",

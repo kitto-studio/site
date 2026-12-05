@@ -288,9 +288,9 @@ export const zh: UIStrings = {
     mailSubject: "删除我的数据",
     deleted: "已删除",
     kept: "已保留",
-    keptValue: "仅统计数据。",
+    keptValue: "你的 ID 下无内容。",
     keptNote:
-      "关于全体玩家的汇总统计数据，例如“有多少玩家完成了第 2 章”。其中不包含你的玩家 ID，也无法追溯到你。"
+      "保留下来的内容不包含玩家 ID，也无法追溯到你：关于全体玩家的汇总统计数据，例如“有多少玩家完成了第 2 章”，以及购买已被核实的记录。"
   },
   notFound: {
     title: "页面未找到",

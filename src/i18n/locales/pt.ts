@@ -299,9 +299,9 @@ export const pt: UIStrings = {
     mailSubject: "Delete my data",
     deleted: "Excluído",
     kept: "Mantido",
-    keptValue: "Só estatísticas.",
+    keptValue: "Nada sob seu ID.",
     keptNote:
-      "Estatísticas sobre todos os jogadores em conjunto, por exemplo “quantos jogadores terminaram o capítulo 2”. Elas não contêm seu ID de jogador e não podem ser ligadas a você."
+      "O que fica não contém nenhum ID de jogador e não pode ser ligado a você: estatísticas sobre todos os jogadores em conjunto, por exemplo “quantos jogadores terminaram o capítulo 2”, e os registros de que uma compra foi verificada."
   },
   notFound: {
     title: "Página não encontrada",

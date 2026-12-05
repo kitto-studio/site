@@ -95,7 +95,7 @@ describe("legal page content", () => {
     const ledger = html.match(/<div data-legal-ledger[\s\S]*?<\/section>/)?.[0] ?? "";
     expect(ledger).toContain("Your game progress and settings. You delete them on your device.");
     expect(ledger).toContain("Your emails and email address. We delete them when you ask.");
-    expect(ledger).toContain("Statistics only.");
+    expect(ledger).toContain("Nothing under your ID.");
   });
 });
 

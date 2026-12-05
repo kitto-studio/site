@@ -75,7 +75,7 @@ export const privacyDe: LegalDocument = {
           items: [
             "<strong>Eine zufällige Spieler-ID.</strong> Siehe den nächsten Abschnitt.",
             "<strong>Wie das Spiel gespielt wird.</strong> Wann eine Sitzung beginnt und endet, welche Schritte des Spiels du beginnst, abschließt oder nicht schaffst, Spielwährung, die du verdienst und ausgibst, Angebote, die du siehst und öffnest.",
-            "<strong>Käufe.</strong> Dass ein Kauf begonnen, abgeschlossen oder abgebrochen wurde oder fehlgeschlagen ist, welches Produkt es war, und eine Markierung, wenn die Kaufbestätigung gefälscht aussieht. Kein Preis und keine Zahlungsdaten.",
+            "<strong>Käufe.</strong> Dass ein Kauf begonnen, abgeschlossen oder abgebrochen wurde oder fehlgeschlagen ist und welches Produkt es war. Kein Preis und keine Zahlungsdaten.",
             "<strong>Technische Daten.</strong> Die Version des Spiels, iOS oder Android und dessen Version, das Gerätemodell, wenn das Spiel es auslesen kann, die Größe des Arbeitsspeichers, die Sprache des Spiels, die Region aus den Einstellungen deines Geräts, Bildrate und Speichernutzung.",
             "<strong>Fehlerberichte.</strong> Die Art des Fehlers, die Fehlermeldung und die Stelle in unserem Code, der Bildschirm, auf dem du warst, und die letzten Spielereignisse vor dem Fehler."
           ]
@@ -160,7 +160,8 @@ export const privacyDe: LegalDocument = {
           items: [
             "Solange sie aus ist, sendet das Spiel keine Analysedaten: keine Ereignisse, keine Käufe, keine Fehlerberichte.",
             "Du kannst sie jederzeit wieder einschalten. Das Spiel nutzt dann dieselbe Spieler-ID wie vorher.",
-            "Das Spiel kann unseren Server weiterhin nach der aktuellen Uhrzeit fragen. Diese Anfrage enthält keine Spieler-ID, und es wird nichts gespeichert."
+            "Das Spiel kann unseren Server weiterhin nach der aktuellen Uhrzeit fragen. Diese Anfrage enthält keine Spieler-ID, und es wird nichts gespeichert.",
+            "Nach einem Kauf prüft das Spiel ihn weiterhin bei unserem Server (siehe „Käufe“). Diese Prüfung enthält keine Spieler-ID."
           ]
         },
         {
@@ -178,7 +179,7 @@ export const privacyDe: LegalDocument = {
           items: [
             "Detaillierte Datensätze, also die Ereignisse und Fehlerberichte, wie das Spiel sie gesendet hat: bis zu 30 Tage.",
             "Deine Aktivität nach Tagen: 32 Tage.",
-            "Eine Zeile für deine Spieler-ID (erster Tag, letzter Monat, Version des Spiels, Plattform, Region): bis 13 Monate nach dem letzten Monat, in dem du mit dieser ID gespielt hast.",
+            "Eine Zeile für deine Spieler-ID (erster Tag, letzter Monat, Version des Spiels, Plattform, Region): bis 13 Monate nach dem letzten Monat, in dem du mit dieser ID gespielt hast. Sie wird nie länger als 25 Monate nach deinem ersten Tag mit dieser ID aufbewahrt.",
             "Statistiken über alle Spielerinnen und Spieler zusammen enthalten deine Spieler-ID nicht. Wir bewahren sie ohne zeitliche Begrenzung auf."
           ]
         }
@@ -208,7 +209,7 @@ export const privacyDe: LegalDocument = {
         },
         {
           kind: "paragraph",
-          html: "Nach einem Kauf sendet das Spiel die Kaufbestätigung, die es vom Store bekommen hat, an unseren Server. Unser Server prüft sie bei Apple oder Google, um gefälschte Käufe zu erkennen. Wir speichern das Produkt und das Ergebnis der Prüfung unter deiner Spieler-ID. Die Bestätigung selbst speichern wir nicht, und wir speichern keine Daten deines Store-Kontos."
+          html: "Nach einem Kauf sendet das Spiel die Kaufbestätigung, die es vom Store bekommen hat, an unseren Server. Unser Server prüft sie bei Apple oder Google, um gefälschte Käufe zu erkennen. Diese Prüfung enthält keine Spieler-ID. Wir speichern eine unkenntlich gemachte Form der Kaufnummer, das Produkt, das Ergebnis der Prüfung und den Tag. Dieser Datensatz ist nicht mit deiner Spieler-ID verknüpft, deshalb entfernt eine Löschung über die Spieler-ID ihn nicht. Die Bestätigung selbst speichern wir nicht, und wir speichern keine Daten deines Store-Kontos."
         },
         {
           kind: "paragraph",
