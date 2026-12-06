@@ -2,7 +2,9 @@
  * @file English «Privacy Policy», the approved prototype text.
  *
  * Rewritten on 2026-12-05 for the game's own analytics (Moku Analytics): what the game sends, the
- * player ID, the switch, retention, Cloudflare.
+ * player ID, the switch, retention, Cloudflare. Since 2026-12-06 it also names the deletion from the
+ * game settings: within 7 days of the request reaching our server, no confirmation, a new player ID
+ * after it.
  *
  * Slots the page fills (see `src/lib/legal.ts`): `{email:support}` becomes the support address link,
  * `{route:deleteData}` the URL of that page in the same locale. The owner's address is final, so
@@ -107,7 +109,8 @@ export const privacyEn: LegalDocument = {
             "It is kept in the game’s save on your device. You can see it in the game settings.",
             "It is made for one game only. Another Kitto game has a different ID, and we do not link them.",
             "It is not tied to your device, your name, your email or your advertising ID.",
-            "The game replaces it with a new random ID every 13 months. After that we see you as a new player."
+            "The game replaces it with a new random ID every 13 months. After that we see you as a new player.",
+            "If you delete your data in the game settings, this ID is erased. If you later switch analytics on again, the game makes a new random ID."
           ]
         },
         {
@@ -163,7 +166,7 @@ export const privacyEn: LegalDocument = {
           kind: "list",
           items: [
             "While it is off, the game sends no analytics: no events, no purchases, no error reports.",
-            "You can switch it on again at any time. The game then uses the same player ID as before.",
+            "You can switch it on again at any time. The game then uses the same player ID as before. The exception: if you deleted your data in the game, the ID is new.",
             "The game may still ask our server for the current time. This request carries no player ID, and nothing is stored.",
             "After a purchase, the game still checks it with our server (see “Purchases”). This check carries no player ID."
           ]
@@ -292,7 +295,8 @@ export const privacyEn: LegalDocument = {
           kind: "list",
           items: [
             "<strong>To object:</strong> switch analytics off in the game settings.",
-            '<strong>To get a copy or to delete:</strong> write to {email:support} and include your player ID. You find it in the game settings. We answer within 30 days. The steps are on <a href="{route:deleteData}">Delete your data</a>.',
+            "<strong>To delete:</strong> open the game settings and tap “Delete my data”. The game sends the request to our server the next time it is online and switches analytics off. We delete the records of your player ID within 7 days of receiving the request. The game does not send a confirmation. If you want one, write to us instead.",
+            '<strong>To get a copy, or to delete by email:</strong> write to {email:support} and include your player ID. You find it in the game settings. We answer within 30 days. The steps are on <a href="{route:deleteData}">Delete your data</a>.',
             "We can find your game records only by the player ID. Without it we cannot tell which records are yours.",
             "We ask for nothing else: no form, no account, no documents."
           ]

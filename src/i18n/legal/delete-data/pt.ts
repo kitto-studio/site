@@ -14,8 +14,8 @@ export const deleteDataPt: LegalDocument = {
   inShort: [
     "Não há contas, então não há nenhuma conta para excluir.",
     "Seu progresso e suas configurações ficam apenas no seu dispositivo. Você pode excluí-los por conta própria com poucos toques.",
-    "As análises do jogo ficam armazenadas no nosso servidor sob um ID de jogador aleatório. Para excluí-las, envie o ID para nós por e-mail.",
-    "Nós as excluímos em até 30 dias e enviamos uma confirmação."
+    "As análises do jogo ficam armazenadas no nosso servidor sob um ID de jogador aleatório. Para excluí-las, toque em “Excluir meus dados” nas configurações do jogo ou envie o ID para nós por e-mail.",
+    "Pelo jogo, nós as excluímos em até 7 dias. Por e-mail, nós as excluímos em até 30 dias e enviamos uma confirmação."
   ],
   sections: [
     {
@@ -36,6 +36,23 @@ export const deleteDataPt: LegalDocument = {
       id: "analytics",
       heading: "Excluir os dados de análise",
       blocks: [
+        { kind: "paragraph", html: "<b>No jogo</b>" },
+        {
+          kind: "steps",
+          items: [
+            "Abra o jogo e depois as configurações.",
+            "Toque em <b>Excluir meus dados</b> e depois em <b>Excluir</b>."
+          ]
+        },
+        {
+          kind: "list",
+          items: [
+            "O jogo envia o pedido ao nosso servidor na próxima vez que estiver online. Excluímos os registros do seu ID de jogador em até 7 dias após recebê-lo.",
+            "As análises são desativadas. Seu progresso no jogo continua.",
+            "O jogo não envia confirmação. Se você quiser uma, use o e-mail."
+          ]
+        },
+        { kind: "paragraph", html: "<b>Por e-mail</b>" },
         {
           kind: "steps",
           items: [
@@ -118,7 +135,7 @@ export const deleteDataPt: LegalDocument = {
         {
           kind: "list",
           items: [
-            "Os registros armazenados sob o seu ID de jogador no nosso servidor: eventos, compras, relatórios de erros, atividade por dia. Nós os excluímos quando você pedir.",
+            "Os registros armazenados sob o seu ID de jogador no nosso servidor: eventos, compras, relatórios de erros, atividade por dia. Nós os excluímos quando você pedir, no jogo ou por e-mail.",
             "Seus e-mails e seu endereço de e-mail. Nós os excluímos quando você pedir.",
             "O progresso e as configurações dos seus jogos. Você os exclui no seu dispositivo."
           ]

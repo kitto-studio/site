@@ -103,7 +103,8 @@ export const privacyFr: LegalDocument = {
             "Il est conservé dans la sauvegarde du jeu, sur votre appareil. Vous pouvez le voir dans les réglages du jeu.",
             "Il est créé pour un seul jeu. Un autre jeu Kitto a un identifiant différent, et nous ne les relions pas.",
             "Il n’est lié ni à votre appareil, ni à votre nom, ni à votre adresse e-mail, ni à votre identifiant publicitaire.",
-            "Le jeu le remplace par un nouvel identifiant aléatoire tous les 13 mois. Après cela, nous vous voyons comme un nouveau joueur."
+            "Le jeu le remplace par un nouvel identifiant aléatoire tous les 13 mois. Après cela, nous vous voyons comme un nouveau joueur.",
+            "Si vous supprimez vos données dans les réglages du jeu, cet identifiant est effacé. Si vous réactivez ensuite la mesure d’audience, le jeu crée un nouvel identifiant aléatoire."
           ]
         },
         {
@@ -159,7 +160,7 @@ export const privacyFr: LegalDocument = {
           kind: "list",
           items: [
             "Tant qu’elle est désactivée, le jeu n’envoie aucune donnée de mesure d’audience : ni événements, ni achats, ni rapports d’erreur.",
-            "Vous pouvez la réactiver à tout moment. Le jeu utilise alors le même identifiant de joueur qu’avant.",
+            "Vous pouvez la réactiver à tout moment. Le jeu utilise alors le même identifiant de joueur qu’avant. Exception : si vous avez supprimé vos données dans le jeu, l’identifiant est nouveau.",
             "Le jeu peut tout de même demander l’heure actuelle à notre serveur. Cette requête ne contient aucun identifiant de joueur, et rien n’est enregistré.",
             "Après un achat, le jeu le vérifie tout de même auprès de notre serveur (voir « Achats »). Cette vérification ne contient aucun identifiant de joueur."
           ]
@@ -288,7 +289,8 @@ export const privacyFr: LegalDocument = {
           kind: "list",
           items: [
             "<strong>Pour vous opposer :</strong> désactivez la mesure d’audience dans les réglages du jeu.",
-            '<strong>Pour obtenir une copie ou faire supprimer vos données :</strong> écrivez à {email:support} en indiquant votre identifiant de joueur. Vous le trouverez dans les réglages du jeu. Nous répondons dans un délai de 30 jours. Les étapes sont décrites sur la page <a href="{route:deleteData}">Supprimer vos données</a>.',
+            "<strong>Pour supprimer vos données :</strong> ouvrez les réglages du jeu et touchez « Supprimer mes données ». Le jeu envoie la demande à notre serveur la prochaine fois qu’il est en ligne et désactive la mesure d’audience. Nous supprimons les enregistrements de votre identifiant de joueur dans un délai de 7 jours à compter de la réception de la demande. Le jeu n’envoie pas de confirmation. Si vous en voulez une, écrivez-nous plutôt.",
+            '<strong>Pour obtenir une copie ou faire supprimer vos données par e-mail :</strong> écrivez à {email:support} en indiquant votre identifiant de joueur. Vous le trouverez dans les réglages du jeu. Nous répondons dans un délai de 30 jours. Les étapes sont décrites sur la page <a href="{route:deleteData}">Supprimer vos données</a>.',
             "Nous ne pouvons retrouver vos enregistrements de jeu que grâce à l’identifiant de joueur. Sans lui, nous ne pouvons pas savoir quels enregistrements sont les vôtres.",
             "Nous ne demandons rien d’autre : ni formulaire, ni compte, ni documents."
           ]

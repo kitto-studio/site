@@ -102,7 +102,8 @@ export const privacyPt: LegalDocument = {
             "Ele fica nos dados salvos do jogo, no seu dispositivo. Você pode vê-lo nas configurações do jogo.",
             "Ele é feito para um único jogo. Outro jogo do Kitto Studio tem um ID diferente, e não ligamos um ao outro.",
             "Ele não está ligado ao seu dispositivo, ao seu nome, ao seu e-mail nem ao seu ID de publicidade.",
-            "O jogo o substitui por um novo ID aleatório a cada 13 meses. Depois disso, vemos você como um novo jogador."
+            "O jogo o substitui por um novo ID aleatório a cada 13 meses. Depois disso, vemos você como um novo jogador.",
+            "Se você excluir seus dados nas configurações do jogo, esse ID é apagado. Se depois você ativar as análises de novo, o jogo cria um novo ID aleatório."
           ]
         },
         {
@@ -158,7 +159,7 @@ export const privacyPt: LegalDocument = {
           kind: "list",
           items: [
             "Enquanto elas estão desativadas, o jogo não envia nenhuma análise: nem eventos, nem compras, nem relatórios de erros.",
-            "Você pode ativá-las de novo a qualquer momento. O jogo então usa o mesmo ID de jogador de antes.",
+            "Você pode ativá-las de novo a qualquer momento. O jogo então usa o mesmo ID de jogador de antes. A exceção: se você excluiu seus dados no jogo, o ID é novo.",
             "O jogo ainda pode pedir a hora atual ao nosso servidor. Esse pedido não leva nenhum ID de jogador, e nada é armazenado.",
             "Depois de uma compra, o jogo ainda a verifica com o nosso servidor (veja “Compras”). Essa verificação não leva nenhum ID de jogador."
           ]
@@ -287,7 +288,8 @@ export const privacyPt: LegalDocument = {
           kind: "list",
           items: [
             "<strong>Para se opor:</strong> desative as análises nas configurações do jogo.",
-            '<strong>Para obter uma cópia ou excluir:</strong> escreva para {email:support} e inclua seu ID de jogador. Você o encontra nas configurações do jogo. Respondemos em até 30 dias. O passo a passo está em <a href="{route:deleteData}">Excluir seus dados</a>.',
+            "<strong>Para excluir:</strong> abra as configurações do jogo e toque em “Excluir meus dados”. O jogo envia o pedido ao nosso servidor na próxima vez que estiver online e desativa as análises. Excluímos os registros do seu ID de jogador em até 7 dias após recebermos o pedido. O jogo não envia confirmação. Se você quiser uma, escreva para nós em vez disso.",
+            '<strong>Para obter uma cópia ou excluir por e-mail:</strong> escreva para {email:support} e inclua seu ID de jogador. Você o encontra nas configurações do jogo. Respondemos em até 30 dias. O passo a passo está em <a href="{route:deleteData}">Excluir seus dados</a>.',
             "Só conseguimos encontrar seus registros do jogo pelo ID de jogador. Sem ele, não temos como saber quais registros são seus.",
             "Não pedimos mais nada: nem formulário, nem conta, nem documentos."
           ]

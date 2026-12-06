@@ -14,8 +14,8 @@ export const deleteDataDe: LegalDocument = {
   inShort: [
     "Es gibt kein Konto, also auch kein Konto zum Löschen.",
     "Dein Fortschritt und deine Einstellungen liegen nur auf deinem Gerät. Du kannst sie mit ein paar Fingertipps selbst löschen.",
-    "Die Analysedaten des Spiels liegen auf unserem Server unter einer zufälligen Spieler-ID. Um sie zu löschen, schick uns die ID per E-Mail.",
-    "Wir löschen sie innerhalb von 30 Tagen und schicken dir eine Bestätigung."
+    "Die Analysedaten des Spiels liegen auf unserem Server unter einer zufälligen Spieler-ID. Um sie zu löschen, tippe in den Einstellungen des Spiels auf „Meine Daten löschen“ oder schick uns die ID per E-Mail.",
+    "Über das Spiel löschen wir sie innerhalb von 7 Tagen. Per E-Mail löschen wir sie innerhalb von 30 Tagen und schicken dir eine Bestätigung."
   ],
   sections: [
     {
@@ -36,6 +36,23 @@ export const deleteDataDe: LegalDocument = {
       id: "analytics",
       heading: "Analysedaten löschen",
       blocks: [
+        { kind: "paragraph", html: "<b>Im Spiel</b>" },
+        {
+          kind: "steps",
+          items: [
+            "Öffne das Spiel und dann die Einstellungen.",
+            "Tippe auf <b>Meine Daten löschen</b> und dann auf <b>Löschen</b>."
+          ]
+        },
+        {
+          kind: "list",
+          items: [
+            "Das Spiel sendet die Anfrage an unseren Server, sobald es das nächste Mal online ist. Wir löschen die Datensätze deiner Spieler-ID innerhalb von 7 Tagen, nachdem wir sie erhalten haben.",
+            "Die Analyse wird ausgeschaltet. Dein Spielfortschritt bleibt.",
+            "Das Spiel schickt keine Bestätigung. Wenn du eine möchtest, nutze die E-Mail."
+          ]
+        },
+        { kind: "paragraph", html: "<b>Per E-Mail</b>" },
         {
           kind: "steps",
           items: [
@@ -118,7 +135,7 @@ export const deleteDataDe: LegalDocument = {
         {
           kind: "list",
           items: [
-            "Die Datensätze, die unter deiner Spieler-ID auf unserem Server gespeichert sind: Ereignisse, Käufe, Fehlerberichte, Aktivität nach Tagen. Wir löschen sie, wenn du darum bittest.",
+            "Die Datensätze, die unter deiner Spieler-ID auf unserem Server gespeichert sind: Ereignisse, Käufe, Fehlerberichte, Aktivität nach Tagen. Wir löschen sie, wenn du darum bittest, im Spiel oder per E-Mail.",
             "Deine E-Mails und deine E-Mail-Adresse. Wir löschen sie, wenn du darum bittest.",
             "Dein Spielfortschritt und deine Einstellungen. Du löschst sie auf deinem Gerät."
           ]

@@ -2,7 +2,9 @@
  * @file English «Delete your data», the approved prototype text.
  *
  * Slots the page fills (see `src/lib/legal.ts`): `{email:support}` becomes the support address link,
- * `{route:privacy}` the URL of that page in the same locale. The list of the `kept` section is the
+ * `{route:privacy}` the URL of that page in the same locale. The `analytics` section has two paths,
+ * each under a bold one-line paragraph: in the game (within 7 days, no confirmation) and by email
+ * (within 30 days, with a confirmation). The list of the `kept` section is the
  * «Deleted» column of the deleted-and-kept ledger the page draws there. A translation keeps every
  * slot, section id and block exactly as written here.
  */
@@ -14,8 +16,8 @@ export const deleteDataEn: LegalDocument = {
   inShort: [
     "There is no account, so there is no account to delete.",
     "Your progress and settings live only on your device. You can delete them yourself in a few taps.",
-    "The game’s analytics is stored on our server under a random player ID. To delete it, email us the ID.",
-    "We delete it within 30 days and send you a confirmation."
+    "The game’s analytics is stored on our server under a random player ID. To delete it, tap “Delete my data” in the game settings, or email us the ID.",
+    "From the game, we delete it within 7 days. By email, we delete it within 30 days and send you a confirmation."
   ],
   sections: [
     {
@@ -36,6 +38,23 @@ export const deleteDataEn: LegalDocument = {
       id: "analytics",
       heading: "Delete the analytics data",
       blocks: [
+        { kind: "paragraph", html: "<b>In the game</b>" },
+        {
+          kind: "steps",
+          items: [
+            "Open the game, then the settings.",
+            "Tap <b>Delete my data</b>, then <b>Delete</b>."
+          ]
+        },
+        {
+          kind: "list",
+          items: [
+            "The game sends the request to our server the next time it is online. We delete the records of your player ID within 7 days of receiving it.",
+            "Analytics is switched off. Your game progress stays.",
+            "The game does not send a confirmation. If you want one, use email."
+          ]
+        },
+        { kind: "paragraph", html: "<b>By email</b>" },
         {
           kind: "steps",
           items: [
@@ -118,7 +137,7 @@ export const deleteDataEn: LegalDocument = {
         {
           kind: "list",
           items: [
-            "The records stored under your player ID on our server: events, purchases, error reports, activity by day. We delete them when you ask.",
+            "The records stored under your player ID on our server: events, purchases, error reports, activity by day. We delete them when you ask, in the game or by email.",
             "Your emails and email address. We delete them when you ask.",
             "Your game progress and settings. You delete them on your device."
           ]
