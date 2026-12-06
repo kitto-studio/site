@@ -68,6 +68,62 @@ describe("legal pages in every locale", () => {
   });
 });
 
+type LegalPart = { where: string; html: string };
+
+/** Every string of a document with a label that names its place: intro, in-short item, block item. */
+const partsOf = (document: LegalDocument): LegalPart[] => [
+  { where: "intro", html: document.intro },
+  ...document.inShort.map((html, index) => ({ where: `inShort[${index}]`, html })),
+  ...document.sections.flatMap(section =>
+    section.blocks.flatMap((block, index): LegalPart[] => {
+      const place = `section "${section.id}" block ${index} (${block.kind})`;
+      return block.kind === "paragraph"
+        ? [{ where: place, html: block.html }]
+        : block.items.map((html, item) => ({ where: `${place} item ${item}`, html }));
+    })
+  )
+];
+const NON_ENGLISH = LOCALES.filter(locale => locale !== "en");
+
+describe("legal documents against the English one", () => {
+  // Catches: a translation that drops a slot (`{email:support}`, `{route:deleteData}`), a section, a
+  // block, a list item or an HTML tag, so a locale's page loses its link or its structure.
+  it.each(
+    DOCUMENT_IDS.flatMap(id => NON_ENGLISH.map(locale => [id, locale] as const))
+  )("%s in %s keeps the English structure, slots and tags", (id, locale) => {
+    const english = LEGAL.en[id];
+    const translated = LEGAL[locale][id];
+    expect(translated.inShort, `${id} in ${locale}: inShort length`).toHaveLength(
+      english.inShort.length
+    );
+    expect(
+      translated.sections.map(section => section.id),
+      `${id} in ${locale}: section ids`
+    ).toEqual(english.sections.map(section => section.id));
+    // The labels carry section id, block order, block kind and item index, so one comparison covers
+    // the block kinds and the item counts of every section.
+    const englishParts = partsOf(english);
+    const translatedParts = partsOf(translated);
+    expect(
+      translatedParts.map(part => part.where),
+      `${id} in ${locale}: blocks and items`
+    ).toEqual(englishParts.map(part => part.where));
+    for (const [index, part] of englishParts.entries()) {
+      const other = translatedParts[index]?.html ?? "";
+      const label = `${id} in ${locale}, ${part.where}`;
+      expect(captures(other, /(\{[a-z]+:[A-Za-z]+\})/g).toSorted(), `${label}: slots`).toEqual(
+        captures(part.html, /(\{[a-z]+:[A-Za-z]+\})/g).toSorted()
+      );
+      expect(captures(other, /<\/?([a-z]+)/g), `${label}: tags`).toEqual(
+        captures(part.html, /<\/?([a-z]+)/g)
+      );
+      expect(captures(other, /href="([^"]*)"/g), `${label}: hrefs`).toEqual(
+        captures(part.html, /href="([^"]*)"/g)
+      );
+    }
+  });
+});
+
 describe("legal page content", () => {
   // Catches: a placeholder that reaches the page as plain text, so an unfinished policy looks done.
   it("ships no unfilled placeholder and no draft line on any legal page", () => {
