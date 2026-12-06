@@ -13,8 +13,8 @@ export const deleteDataIt: LegalDocument = {
   inShort: [
     "Non ci sono account, quindi non c’è nessun account da eliminare.",
     "I tuoi progressi e le tue impostazioni si trovano solo sul tuo dispositivo. Puoi eliminarli in autonomia con pochi tocchi.",
-    "I dati di analisi del gioco sono conservati sul nostro server sotto un ID giocatore casuale. Per eliminarli, inviaci l’ID via email.",
-    "Li eliminiamo entro 30 giorni e ti inviamo una conferma."
+    "I dati di analisi del gioco sono conservati sul nostro server sotto un ID giocatore casuale. Per eliminarli, tocca «Elimina i miei dati» nelle impostazioni del gioco oppure inviaci l’ID via email.",
+    "Dal gioco, li eliminiamo entro 7 giorni. Via email, li eliminiamo entro 30 giorni e ti inviamo una conferma."
   ],
   sections: [
     {
@@ -35,6 +35,23 @@ export const deleteDataIt: LegalDocument = {
       id: "analytics",
       heading: "Eliminare i dati di analisi",
       blocks: [
+        { kind: "paragraph", html: "<b>Nel gioco</b>" },
+        {
+          kind: "steps",
+          items: [
+            "Apri il gioco, poi le impostazioni.",
+            "Tocca <b>Elimina i miei dati</b>, poi <b>Elimina</b>."
+          ]
+        },
+        {
+          kind: "list",
+          items: [
+            "Il gioco invia la richiesta al nostro server la prossima volta che è online. Eliminiamo le registrazioni del tuo ID giocatore entro 7 giorni dal suo ricevimento.",
+            "L’analisi viene disattivata. I tuoi progressi di gioco restano.",
+            "Il gioco non invia una conferma. Se ne vuoi una, usa l’email."
+          ]
+        },
+        { kind: "paragraph", html: "<b>Via email</b>" },
         {
           kind: "steps",
           items: [
@@ -117,7 +134,7 @@ export const deleteDataIt: LegalDocument = {
         {
           kind: "list",
           items: [
-            "Le registrazioni conservate sotto il tuo ID giocatore sul nostro server: eventi, acquisti, segnalazioni di errore, attività giorno per giorno. Le eliminiamo quando ce lo chiedi.",
+            "Le registrazioni conservate sotto il tuo ID giocatore sul nostro server: eventi, acquisti, segnalazioni di errore, attività giorno per giorno. Le eliminiamo quando ce lo chiedi, nel gioco o via email.",
             "Le tue email e il tuo indirizzo email. Li eliminiamo quando ce lo chiedi.",
             "I progressi e le impostazioni di gioco. Li elimini tu sul tuo dispositivo."
           ]

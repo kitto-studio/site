@@ -61,7 +61,8 @@ Each pass runs over every string, in this order.
    13 months; what is sent and what is not (no IP address stored, no location); legitimate
    interest; the switch in the game settings; 30 days, 32 days and 13 months of storage;
    Cloudflare and storage in the EU; the purchase check; purchases through the stores; the
-   support mail address, 30 days and a confirmation, the AEPD, no cookies on the site, Cloudflare
+   support mail address, 30 days and a confirmation, deletion from the game within 7 days, no
+   confirmation, a new ID after it, the AEPD, no cookies on the site, Cloudflare
    server logs, the app ID
    `studio.kitto.memorymissing`. Slots and tags are the same as in `en`. Nav labels and buttons
    stay short.

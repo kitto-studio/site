@@ -103,7 +103,8 @@ export const privacyDe: LegalDocument = {
             "Sie liegt im Spielstand auf deinem Gerät. Du kannst sie in den Einstellungen des Spiels sehen.",
             "Sie gilt nur für ein Spiel. Ein anderes Spiel von Kitto hat eine andere ID, und wir verknüpfen die beiden nicht.",
             "Sie ist nicht an dein Gerät, deinen Namen, deine E-Mail-Adresse oder deine Werbe-ID gebunden.",
-            "Das Spiel ersetzt sie alle 13 Monate durch eine neue zufällige ID. Danach sehen wir dich als neue Spielerin oder neuen Spieler."
+            "Das Spiel ersetzt sie alle 13 Monate durch eine neue zufällige ID. Danach sehen wir dich als neue Spielerin oder neuen Spieler.",
+            "Wenn du deine Daten in den Einstellungen des Spiels löschst, wird diese ID gelöscht. Wenn du die Analyse später wieder einschaltest, erzeugt das Spiel eine neue zufällige ID."
           ]
         },
         {
@@ -159,7 +160,7 @@ export const privacyDe: LegalDocument = {
           kind: "list",
           items: [
             "Solange sie aus ist, sendet das Spiel keine Analysedaten: keine Ereignisse, keine Käufe, keine Fehlerberichte.",
-            "Du kannst sie jederzeit wieder einschalten. Das Spiel nutzt dann dieselbe Spieler-ID wie vorher.",
+            "Du kannst sie jederzeit wieder einschalten. Das Spiel nutzt dann dieselbe Spieler-ID wie vorher. Die Ausnahme: Wenn du deine Daten im Spiel gelöscht hast, ist die ID neu.",
             "Das Spiel kann unseren Server weiterhin nach der aktuellen Uhrzeit fragen. Diese Anfrage enthält keine Spieler-ID, und es wird nichts gespeichert.",
             "Nach einem Kauf prüft das Spiel ihn weiterhin bei unserem Server (siehe „Käufe“). Diese Prüfung enthält keine Spieler-ID."
           ]
@@ -288,7 +289,8 @@ export const privacyDe: LegalDocument = {
           kind: "list",
           items: [
             "<strong>Widersprechen:</strong> Schalte die Analyse in den Einstellungen des Spiels aus.",
-            '<strong>Eine Kopie bekommen oder löschen lassen:</strong> Schreib an {email:support} und gib deine Spieler-ID an. Du findest sie in den Einstellungen des Spiels. Wir antworten innerhalb von 30 Tagen. Die Schritte stehen auf der Seite <a href="{route:deleteData}">Daten löschen</a>.',
+            "<strong>Löschen:</strong> Öffne die Einstellungen des Spiels und tippe auf „Meine Daten löschen“. Das Spiel sendet die Anfrage an unseren Server, sobald es das nächste Mal online ist, und schaltet die Analyse aus. Wir löschen die Datensätze deiner Spieler-ID innerhalb von 7 Tagen, nachdem wir die Anfrage erhalten haben. Das Spiel schickt keine Bestätigung. Wenn du eine möchtest, schreib uns stattdessen.",
+            '<strong>Eine Kopie bekommen oder per E-Mail löschen lassen:</strong> Schreib an {email:support} und gib deine Spieler-ID an. Du findest sie in den Einstellungen des Spiels. Wir antworten innerhalb von 30 Tagen. Die Schritte stehen auf der Seite <a href="{route:deleteData}">Daten löschen</a>.',
             "Wir können deine Spieldatensätze nur über die Spieler-ID finden. Ohne sie können wir nicht erkennen, welche Datensätze deine sind.",
             "Mehr verlangen wir nicht: kein Formular, kein Konto, keine Dokumente."
           ]

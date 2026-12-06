@@ -13,8 +13,8 @@ export const deleteDataEs: LegalDocument = {
   inShort: [
     "No hay cuentas, así que no hay ninguna cuenta que eliminar.",
     "Tu progreso y tus ajustes están solo en tu dispositivo. Puedes eliminarlos por tu cuenta con unos pocos toques.",
-    "Las analíticas del juego se guardan en nuestro servidor bajo un ID de jugador aleatorio. Para eliminarlas, envíanos el ID por correo.",
-    "Las eliminamos en un plazo de 30 días y te enviamos una confirmación."
+    "Las analíticas del juego se guardan en nuestro servidor bajo un ID de jugador aleatorio. Para eliminarlas, toca «Eliminar mis datos» en los ajustes del juego o envíanos el ID por correo.",
+    "Desde el juego, las eliminamos en un plazo de 7 días. Por correo, las eliminamos en un plazo de 30 días y te enviamos una confirmación."
   ],
   sections: [
     {
@@ -35,6 +35,23 @@ export const deleteDataEs: LegalDocument = {
       id: "analytics",
       heading: "Eliminar los datos de analíticas",
       blocks: [
+        { kind: "paragraph", html: "<b>En el juego</b>" },
+        {
+          kind: "steps",
+          items: [
+            "Abre el juego y, después, los ajustes.",
+            "Toca <b>Eliminar mis datos</b> y, después, <b>Eliminar</b>."
+          ]
+        },
+        {
+          kind: "list",
+          items: [
+            "El juego envía la solicitud a nuestro servidor la próxima vez que tenga conexión. Eliminamos los registros de tu ID de jugador en un plazo de 7 días desde que la recibimos.",
+            "Las analíticas se desactivan. Tu progreso en el juego se mantiene.",
+            "El juego no envía ninguna confirmación. Si quieres una, usa el correo."
+          ]
+        },
+        { kind: "paragraph", html: "<b>Por correo</b>" },
         {
           kind: "steps",
           items: [
@@ -117,7 +134,7 @@ export const deleteDataEs: LegalDocument = {
         {
           kind: "list",
           items: [
-            "Los registros guardados bajo tu ID de jugador en nuestro servidor: eventos, compras, informes de errores, actividad por día. Los eliminamos cuando nos lo pidas.",
+            "Los registros guardados bajo tu ID de jugador en nuestro servidor: eventos, compras, informes de errores, actividad por día. Los eliminamos cuando nos lo pidas, en el juego o por correo.",
             "Tus correos y tu dirección de correo electrónico. Los eliminamos cuando nos lo pidas.",
             "El progreso y los ajustes de tus juegos. Los eliminas tú en tu dispositivo."
           ]

@@ -102,7 +102,8 @@ export const privacyIt: LegalDocument = {
             "È conservato nel salvataggio del gioco sul tuo dispositivo. Puoi vederlo nelle impostazioni del gioco.",
             "È creato per un solo gioco. Un altro gioco Kitto ha un ID diverso e non li colleghiamo.",
             "Non è legato al tuo dispositivo, al tuo nome, alla tua email o al tuo ID pubblicitario.",
-            "Il gioco lo sostituisce con un nuovo ID casuale ogni 13 mesi. Da quel momento ti vediamo come un nuovo giocatore."
+            "Il gioco lo sostituisce con un nuovo ID casuale ogni 13 mesi. Da quel momento ti vediamo come un nuovo giocatore.",
+            "Se elimini i tuoi dati nelle impostazioni del gioco, questo ID viene cancellato. Se in seguito riattivi l’analisi, il gioco crea un nuovo ID casuale."
           ]
         },
         {
@@ -158,7 +159,7 @@ export const privacyIt: LegalDocument = {
           kind: "list",
           items: [
             "Finché è disattivata, il gioco non invia dati di analisi: niente eventi, niente acquisti, niente segnalazioni di errore.",
-            "Puoi riattivarla in qualsiasi momento. Il gioco usa allora lo stesso ID giocatore di prima.",
+            "Puoi riattivarla in qualsiasi momento. Il gioco usa allora lo stesso ID giocatore di prima. L’eccezione: se hai eliminato i tuoi dati nel gioco, l’ID è nuovo.",
             "Il gioco può comunque chiedere l’ora attuale al nostro server. Questa richiesta non contiene alcun ID giocatore e non viene memorizzato nulla.",
             "Dopo un acquisto, il gioco lo verifica comunque con il nostro server (vedi «Acquisti»). Questa verifica non contiene alcun ID giocatore."
           ]
@@ -287,7 +288,8 @@ export const privacyIt: LegalDocument = {
           kind: "list",
           items: [
             "<strong>Per opporti:</strong> disattiva l’analisi nelle impostazioni del gioco.",
-            '<strong>Per ottenere una copia o per eliminare i dati:</strong> scrivi a {email:support} e indica il tuo ID giocatore. Lo trovi nelle impostazioni del gioco. Rispondiamo entro 30 giorni. I passaggi sono nella pagina <a href="{route:deleteData}">Elimina i tuoi dati</a>.',
+            "<strong>Per eliminare i dati:</strong> apri le impostazioni del gioco e tocca «Elimina i miei dati». Il gioco invia la richiesta al nostro server la prossima volta che è online e disattiva l’analisi. Eliminiamo le registrazioni del tuo ID giocatore entro 7 giorni dal ricevimento della richiesta. Il gioco non invia una conferma. Se ne vuoi una, in alternativa scrivici.",
+            '<strong>Per ottenere una copia o per eliminare i dati via email:</strong> scrivi a {email:support} e indica il tuo ID giocatore. Lo trovi nelle impostazioni del gioco. Rispondiamo entro 30 giorni. I passaggi sono nella pagina <a href="{route:deleteData}">Elimina i tuoi dati</a>.',
             "Possiamo trovare le tue registrazioni di gioco solo tramite l’ID giocatore. Senza di esso non possiamo sapere quali registrazioni sono tue.",
             "Non chiediamo nient’altro: nessun modulo, nessun account, nessun documento."
           ]

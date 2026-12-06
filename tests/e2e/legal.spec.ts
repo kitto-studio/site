@@ -26,7 +26,7 @@ for (const [id, count] of Object.entries(LEGAL_SECTIONS)) {
 
 test("delete-data: steps and the deletion request mail", async ({ page }) => {
   await visit(page, "/en/delete-data/");
-  await expect(page.locator('[data-component="step-list"]')).toHaveCount(4);
+  await expect(page.locator('[data-component="step-list"]')).toHaveCount(5);
   const request = page.locator(`main a[href^="mailto:${EMAILS.support}?subject="]`);
   await expect(request).toHaveText("Email a deletion request");
   await expect(request).toHaveAttribute("data-legal-action");

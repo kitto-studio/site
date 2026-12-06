@@ -14,8 +14,8 @@ export const deleteDataFr: LegalDocument = {
   inShort: [
     "Il n’y a pas de compte, donc aucun compte à supprimer.",
     "Votre progression et vos réglages se trouvent uniquement sur votre appareil. Vous pouvez les supprimer vous-même en quelques gestes.",
-    "Les données de mesure d’audience du jeu sont stockées sur notre serveur sous un identifiant de joueur aléatoire. Pour les faire supprimer, envoyez-nous cet identifiant par e-mail.",
-    "Nous les supprimons dans un délai de 30 jours et vous envoyons une confirmation."
+    "Les données de mesure d’audience du jeu sont stockées sur notre serveur sous un identifiant de joueur aléatoire. Pour les supprimer, touchez « Supprimer mes données » dans les réglages du jeu, ou envoyez-nous cet identifiant par e-mail.",
+    "Depuis le jeu, nous les supprimons dans un délai de 7 jours. Par e-mail, nous les supprimons dans un délai de 30 jours et vous envoyons une confirmation."
   ],
   sections: [
     {
@@ -36,6 +36,23 @@ export const deleteDataFr: LegalDocument = {
       id: "analytics",
       heading: "Supprimer les données de mesure d’audience",
       blocks: [
+        { kind: "paragraph", html: "<b>Dans le jeu</b>" },
+        {
+          kind: "steps",
+          items: [
+            "Ouvrez le jeu, puis les réglages.",
+            "Touchez <b>Supprimer mes données</b>, puis <b>Supprimer</b>."
+          ]
+        },
+        {
+          kind: "list",
+          items: [
+            "Le jeu envoie la demande à notre serveur la prochaine fois qu’il est en ligne. Nous supprimons les enregistrements de votre identifiant de joueur dans un délai de 7 jours à compter de sa réception.",
+            "La mesure d’audience est désactivée. Votre progression dans le jeu est conservée.",
+            "Le jeu n’envoie pas de confirmation. Si vous en voulez une, passez par l’e-mail."
+          ]
+        },
+        { kind: "paragraph", html: "<b>Par e-mail</b>" },
         {
           kind: "steps",
           items: [
@@ -118,7 +135,7 @@ export const deleteDataFr: LegalDocument = {
         {
           kind: "list",
           items: [
-            "Les enregistrements stockés sous votre identifiant de joueur sur notre serveur : événements, achats, rapports d’erreur, activité par jour. Nous les supprimons à votre demande.",
+            "Les enregistrements stockés sous votre identifiant de joueur sur notre serveur : événements, achats, rapports d’erreur, activité par jour. Nous les supprimons à votre demande, dans le jeu ou par e-mail.",
             "Vos e-mails et votre adresse e-mail. Nous les supprimons à votre demande.",
             "Votre progression et vos réglages de jeu. Vous les supprimez sur votre appareil."
           ]
