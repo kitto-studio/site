@@ -2,6 +2,7 @@
  * @file Spanish (Spain) «Política de privacidad», translated from `en.ts`.
  *
  * Same sections, blocks, slots and tags as `en.ts`; only the words are translated.
+ * Since 2026-12-12 it names the country the server works out from the request's IP address (country only, the IP not stored).
  */
 import type { LegalDocument } from "../../types";
 
@@ -76,6 +77,7 @@ export const privacyEs: LegalDocument = {
             "<strong>Cómo se juega.</strong> Cuándo empieza y termina una sesión, qué pasos del juego empiezas, terminas o fallas, la moneda del juego que ganas y gastas, las ofertas que ves y abres.",
             "<strong>Compras.</strong> Que una compra se inició, se completó, falló o se canceló y qué producto era. Ni el precio ni los datos de pago.",
             "<strong>Datos técnicos.</strong> La versión del juego, iOS o Android y su versión, el modelo del dispositivo cuando el juego puede leerlo, la cantidad de memoria, el idioma del juego, la región configurada en los ajustes de tu dispositivo, la velocidad de fotogramas y el uso de memoria.",
+            "<strong>Tu país.</strong> Cuando el juego envía estadísticas, nuestro servidor calcula tu país a partir de la dirección IP de la petición. Solo el país, nada más preciso: ni ciudad, ni zona, ni coordenadas. Si usas una VPN, es el país de la VPN.",
             "<strong>Informes de errores.</strong> El tipo de error, el mensaje de error y el lugar en nuestro código, la pantalla en la que estabas y los últimos eventos del juego antes del error."
           ]
         },
@@ -83,7 +85,7 @@ export const privacyEs: LegalDocument = {
         {
           kind: "list",
           items: [
-            "Tu dirección IP no se guarda y no se usa para localizarte. No recopilamos tu ubicación.",
+            "Tu dirección IP no se guarda. La usamos solo para calcular tu país y para limitar cuántas peticiones llegan desde una misma dirección. No recopilamos tu ubicación precisa: ni GPS, ni ciudad, ni dirección postal.",
             "Ni nombre, ni correo electrónico, ni número de teléfono, ni contactos, ni fotos.",
             "Ni ID de publicidad ni ID del dispositivo.",
             "Ningún texto que escribas. El juego no tiene chat."
@@ -179,7 +181,7 @@ export const privacyEs: LegalDocument = {
           items: [
             "Registros detallados, los eventos y los informes de errores tal como los envió el juego: hasta 30 días.",
             "Tu actividad por día: 32 días.",
-            "Una línea para tu ID de jugador (primer día, último mes, versión del juego, plataforma, región): hasta que pasen 13 meses desde el último mes en que jugaste con ese ID. Nunca se guarda más de 25 meses desde tu primer día con ese ID.",
+            "Una línea para tu ID de jugador (primer día, último mes, versión del juego, plataforma, país): hasta que pasen 13 meses desde el último mes en que jugaste con ese ID. Nunca se guarda más de 25 meses desde tu primer día con ese ID.",
             "El registro de la comprobación de una compra se elimina 30 días después de la compra.",
             "Las estadísticas sobre todos los jugadores en conjunto no contienen tu ID de jugador. Las conservamos sin límite de tiempo."
           ]

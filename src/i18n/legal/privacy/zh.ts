@@ -2,6 +2,7 @@
  * @file Simplified Chinese «Privacy Policy», translated from the English text (formal 您).
  *
  * Keeps every slot of the English document: `{email:support}` and `{route:deleteData}`.
+ * Since 2026-12-12 it names the country the server works out from the request's IP address (country only, the IP not stored).
  */
 import type { LegalDocument } from "../../types";
 
@@ -76,6 +77,7 @@ export const privacyZh: LegalDocument = {
             "<strong>游戏的游玩情况。</strong>一次游戏会话何时开始、何时结束，您开始、完成或未通过游戏的哪些步骤，您获得和花费的游戏内货币，您看到和打开的优惠。",
             "<strong>购买。</strong>一次购买已开始、已完成、失败或已取消，以及购买的是哪件商品。不包含价格，也不包含支付信息。",
             "<strong>技术数据。</strong>游戏版本，iOS 或 Android 及其版本，设备型号（在游戏能够读取时），内存大小，游戏语言，您在设备设置中设定的地区，帧率和内存占用。",
+            "<strong>您所在的国家。</strong>当游戏发送统计数据时，我们的服务器会根据请求的 IP 地址判断您所在的国家。仅限国家，不会更精确：没有城市，没有区域，没有坐标。如果您使用 VPN，则为 VPN 所在的国家。",
             "<strong>错误报告。</strong>错误类型、错误信息及其在我们代码中的位置，您当时所在的界面，以及出错前最后的几个游戏事件。"
           ]
         },
@@ -83,7 +85,7 @@ export const privacyZh: LegalDocument = {
         {
           kind: "list",
           items: [
-            "您的 IP 地址不会被存储，也不会被用来确定您的位置。我们不收集您的位置信息。",
+            "您的 IP 地址不会被存储。我们只用它来判断您所在的国家，并限制同一地址发来的请求数量。我们不收集您的精确位置：没有 GPS，没有城市，没有街道地址。",
             "不收集姓名、邮箱、电话号码、通讯录或照片。",
             "不收集广告 ID，也不收集设备 ID。",
             "不收集您输入的任何文字。游戏没有聊天功能。"
@@ -179,7 +181,7 @@ export const privacyZh: LegalDocument = {
           items: [
             "详细记录，即游戏发送的原始事件和错误报告：最长 30 天。",
             "您按天记录的活动：32 天。",
-            "与您的玩家 ID 对应的一行记录（首日、最后月份、游戏版本、平台、地区）：保留至您使用该 ID 游玩的最后一个月之后 13 个月。但自您首次使用该 ID 之日起，保留时间绝不超过 25 个月。",
+            "与您的玩家 ID 对应的一行记录（首日、最后月份、游戏版本、平台、国家）：保留至您使用该 ID 游玩的最后一个月之后 13 个月。但自您首次使用该 ID 之日起，保留时间绝不超过 25 个月。",
             "购买核实记录会在购买 30 天后删除。",
             "关于全体玩家的汇总统计数据不包含您的玩家 ID。我们对其保留不设期限。"
           ]

@@ -2,7 +2,8 @@
  * @file German «Datenschutzerklärung», translated from `en.ts`.
  *
  * Same sections, blocks, slots and tags as `en.ts`; only the words are translated. The text says
- * «du», the same as the rest of the German site.
+ * «du», the same as the rest of the German site. Since 2026-12-12 it names the country the server
+ * works out from the request's IP address (country only, the IP not stored).
  */
 import type { LegalDocument } from "../../types";
 
@@ -77,6 +78,7 @@ export const privacyDe: LegalDocument = {
             "<strong>Wie das Spiel gespielt wird.</strong> Wann eine Sitzung beginnt und endet, welche Schritte des Spiels du beginnst, abschließt oder nicht schaffst, Spielwährung, die du verdienst und ausgibst, Angebote, die du siehst und öffnest.",
             "<strong>Käufe.</strong> Dass ein Kauf begonnen, abgeschlossen oder abgebrochen wurde oder fehlgeschlagen ist und welches Produkt es war. Kein Preis und keine Zahlungsdaten.",
             "<strong>Technische Daten.</strong> Die Version des Spiels, iOS oder Android und dessen Version, das Gerätemodell, wenn das Spiel es auslesen kann, die Größe des Arbeitsspeichers, die Sprache des Spiels, die Region aus den Einstellungen deines Geräts, Bildrate und Speichernutzung.",
+            "<strong>Dein Land.</strong> Wenn das Spiel Statistiken sendet, ermittelt unser Server dein Land anhand der IP-Adresse der Anfrage. Nur das Land, nichts Genaueres: keine Stadt, kein Gebiet, keine Koordinaten. Wenn du ein VPN nutzt, ist es das Land des VPN.",
             "<strong>Fehlerberichte.</strong> Die Art des Fehlers, die Fehlermeldung und die Stelle in unserem Code, der Bildschirm, auf dem du warst, und die letzten Spielereignisse vor dem Fehler."
           ]
         },
@@ -84,7 +86,7 @@ export const privacyDe: LegalDocument = {
         {
           kind: "list",
           items: [
-            "Deine IP-Adresse wird nicht gespeichert und nicht genutzt, um deinen Standort zu bestimmen. Wir erheben deinen Standort nicht.",
+            "Deine IP-Adresse wird nicht gespeichert. Wir nutzen sie nur, um dein Land zu ermitteln und um zu begrenzen, wie viele Anfragen von einer Adresse kommen. Wir erheben deinen genauen Standort nicht: kein GPS, keine Stadt, keine Straßenadresse.",
             "Kein Name, keine E-Mail-Adresse, keine Telefonnummer, keine Kontakte, keine Fotos.",
             "Keine Werbe-ID und keine Geräte-ID.",
             "Kein Text, den du eintippst. Das Spiel hat keinen Chat."
@@ -180,7 +182,7 @@ export const privacyDe: LegalDocument = {
           items: [
             "Detaillierte Datensätze, also die Ereignisse und Fehlerberichte, wie das Spiel sie gesendet hat: bis zu 30 Tage.",
             "Deine Aktivität nach Tagen: 32 Tage.",
-            "Eine Zeile für deine Spieler-ID (erster Tag, letzter Monat, Version des Spiels, Plattform, Region): bis 13 Monate nach dem letzten Monat, in dem du mit dieser ID gespielt hast. Sie wird nie länger als 25 Monate nach deinem ersten Tag mit dieser ID aufbewahrt.",
+            "Eine Zeile für deine Spieler-ID (erster Tag, letzter Monat, Version des Spiels, Plattform, Land): bis 13 Monate nach dem letzten Monat, in dem du mit dieser ID gespielt hast. Sie wird nie länger als 25 Monate nach deinem ersten Tag mit dieser ID aufbewahrt.",
             "Der Datensatz über die Prüfung eines Kaufs wird 30 Tage nach dem Kauf gelöscht.",
             "Statistiken über alle Spielerinnen und Spieler zusammen enthalten deine Spieler-ID nicht. Wir bewahren sie ohne zeitliche Begrenzung auf."
           ]
