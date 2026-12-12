@@ -3,6 +3,8 @@
  *
  * Same sections, blocks, slots and tags as `en.ts`; only the words are translated. Spaces before
  * `; : ! ?` and inside « » are plain: `src/lib/typography.ts` makes them narrow no-break spaces.
+ * Since 2026-12-12 it names the country the server works out from the request's IP address
+ * (country only, the IP not stored).
  */
 import type { LegalDocument } from "../../types";
 
@@ -77,6 +79,7 @@ export const privacyFr: LegalDocument = {
             "<strong>La façon dont on joue.</strong> Le début et la fin d’une session, les étapes du jeu que vous commencez, terminez ou ratez, la monnaie du jeu que vous gagnez et dépensez, les offres que vous voyez et ouvrez.",
             "<strong>Les achats.</strong> Le fait qu’un achat a été commencé, terminé, a échoué ou a été annulé, et le produit concerné. Ni le prix ni les informations de paiement.",
             "<strong>Des données techniques.</strong> La version du jeu, iOS ou Android et sa version, le modèle de l’appareil quand le jeu peut le lire, la quantité de mémoire, la langue du jeu, la région définie dans les réglages de votre appareil, la fréquence d’images et l’utilisation de la mémoire.",
+            "<strong>Votre pays.</strong> Lorsque le jeu envoie des statistiques, notre serveur détermine votre pays à partir de l’adresse IP de la requête. Uniquement le pays, rien de plus précis : ni ville, ni zone, ni coordonnées. Si vous utilisez un VPN, il s’agit du pays du VPN.",
             "<strong>Des rapports d’erreur.</strong> Le type d’erreur, le message d’erreur et l’endroit dans notre code, l’écran où vous étiez et les derniers événements du jeu avant l’erreur."
           ]
         },
@@ -84,7 +87,7 @@ export const privacyFr: LegalDocument = {
         {
           kind: "list",
           items: [
-            "Votre adresse IP n’est pas enregistrée et ne sert pas à vous localiser. Nous ne collectons pas votre position.",
+            "Votre adresse IP n’est pas enregistrée. Nous l’utilisons uniquement pour déterminer votre pays et pour limiter le nombre de requêtes provenant d’une même adresse. Nous ne collectons pas votre position précise : ni GPS, ni ville, ni adresse postale.",
             "Ni nom, ni adresse e-mail, ni numéro de téléphone, ni contacts, ni photos.",
             "Ni identifiant publicitaire ni identifiant d’appareil.",
             "Aucun texte que vous saisissez. Le jeu n’a pas de chat."
@@ -180,7 +183,7 @@ export const privacyFr: LegalDocument = {
           items: [
             "Les enregistrements détaillés, c’est-à-dire les événements et les rapports d’erreur tels que le jeu les a envoyés : jusqu’à 30 jours.",
             "Votre activité par jour : 32 jours.",
-            "Une ligne pour votre identifiant de joueur (premier jour, dernier mois, version du jeu, plateforme, région) : pendant 13 mois après le dernier mois où vous avez joué avec cet identifiant. Elle n’est jamais conservée plus de 25 mois après votre premier jour avec cet identifiant.",
+            "Une ligne pour votre identifiant de joueur (premier jour, dernier mois, version du jeu, plateforme, pays) : pendant 13 mois après le dernier mois où vous avez joué avec cet identifiant. Elle n’est jamais conservée plus de 25 mois après votre premier jour avec cet identifiant.",
             "L’enregistrement de la vérification d’un achat est supprimé 30 jours après l’achat.",
             "Les statistiques sur l’ensemble des joueurs ne contiennent pas votre identifiant de joueur. Nous les conservons sans limite de durée."
           ]

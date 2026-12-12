@@ -2,6 +2,7 @@
  * @file Korean «Privacy Policy», translated from the English text in the formal style (합니다체).
  *
  * Keeps every slot of the English document: `{email:support}` and `{route:deleteData}`.
+ * Since 2026-12-12 it names the country the server works out from the request's IP address (country only, the IP not stored).
  */
 import type { LegalDocument } from "../../types";
 
@@ -76,6 +77,7 @@ export const privacyKo: LegalDocument = {
             "<strong>게임을 플레이하는 방식.</strong> 세션이 시작되고 끝나는 시점, 이용자가 시작하거나 완료하거나 실패한 게임 단계, 이용자가 얻고 쓴 게임 내 재화, 이용자가 보고 연 상품 제안.",
             "<strong>구매.</strong> 구매가 시작, 완료, 실패 또는 취소되었다는 사실, 그리고 어떤 상품이었는지. 가격과 결제 정보는 보내지 않습니다.",
             "<strong>기술 데이터.</strong> 게임 버전, iOS 또는 Android와 그 버전, 게임이 읽을 수 있는 경우 기기 모델, 메모리 용량, 게임 언어, 기기 설정에 지정된 지역, 프레임 속도와 메모리 사용량.",
+            "<strong>이용자의 국가.</strong> 게임이 통계를 보낼 때 저희 서버는 요청의 IP 주소로 이용자의 국가를 파악합니다. 국가만 파악하며 그보다 정확한 정보는 파악하지 않습니다. 도시도, 지역도, 좌표도 없습니다. VPN을 사용하면 VPN의 국가가 됩니다.",
             "<strong>오류 보고서.</strong> 오류 유형, 오류 메시지와 저희 코드에서의 위치, 이용자가 보고 있던 화면, 오류 직전의 마지막 게임 이벤트."
           ]
         },
@@ -83,7 +85,7 @@ export const privacyKo: LegalDocument = {
         {
           kind: "list",
           items: [
-            "이용자의 IP 주소는 저장하지 않으며 이용자의 위치를 파악하는 데 사용하지 않습니다. 이용자의 위치를 수집하지 않습니다.",
+            "이용자의 IP 주소는 저장하지 않습니다. 저희는 이를 이용자의 국가를 파악하고 한 주소에서 오는 요청 수를 제한하는 데에만 사용합니다. 이용자의 정확한 위치는 수집하지 않습니다. GPS도, 도시도, 상세 주소도 수집하지 않습니다.",
             "이름, 이메일, 전화번호, 연락처, 사진을 수집하지 않습니다.",
             "광고 ID와 기기 ID를 수집하지 않습니다.",
             "이용자가 입력하는 텍스트를 수집하지 않습니다. 게임에는 채팅이 없습니다."
@@ -179,7 +181,7 @@ export const privacyKo: LegalDocument = {
           items: [
             "상세 기록, 즉 게임이 보낸 그대로의 이벤트와 오류 보고서: 최대 30일.",
             "이용자의 일별 활동: 32일.",
-            "이용자의 플레이어 ID에 대한 한 줄(첫날, 마지막 달, 게임 버전, 플랫폼, 지역): 그 ID로 마지막으로 플레이한 달로부터 13개월 후까지. 다만 그 ID를 처음 사용한 날로부터 25개월을 넘겨 보관하지 않습니다.",
+            "이용자의 플레이어 ID에 대한 한 줄(첫날, 마지막 달, 게임 버전, 플랫폼, 국가): 그 ID로 마지막으로 플레이한 달로부터 13개월 후까지. 다만 그 ID를 처음 사용한 날로부터 25개월을 넘겨 보관하지 않습니다.",
             "구매 검증 기록은 구매 후 30일이 지나면 삭제됩니다.",
             "모든 플레이어를 합친 통계에는 이용자의 플레이어 ID가 들어 있지 않습니다. 저희는 이 통계를 기간 제한 없이 보관합니다."
           ]

@@ -2,6 +2,7 @@
  * @file Italian «Informativa sulla privacy», translated from `en.ts`.
  *
  * Same sections, blocks, slots and tags as `en.ts`; only the words are translated.
+ * Since 2026-12-12 it names the country the server works out from the request's IP address (country only, the IP not stored).
  */
 import type { LegalDocument } from "../../types";
 
@@ -76,6 +77,7 @@ export const privacyIt: LegalDocument = {
             "<strong>Come viene giocato il gioco.</strong> Quando una sessione inizia e finisce, quali passaggi del gioco inizi, completi o fallisci, la valuta di gioco che guadagni e spendi, le offerte che vedi e apri.",
             "<strong>Acquisti.</strong> Che un acquisto è stato avviato, completato, non riuscito o annullato e di quale prodotto si trattava. Nessun prezzo e nessun dato di pagamento.",
             "<strong>Dati tecnici.</strong> La versione del gioco, iOS o Android e la relativa versione, il modello del dispositivo quando il gioco può leggerlo, la quantità di memoria, la lingua del gioco, la regione impostata nelle impostazioni del dispositivo, la frequenza dei fotogrammi e l’uso della memoria.",
+            "<strong>Il tuo paese.</strong> Quando il gioco invia statistiche, il nostro server ricava il tuo paese dall’indirizzo IP della richiesta. Solo il paese, niente di più preciso: nessuna città, nessuna zona, nessuna coordinata. Se usi una VPN, è il paese della VPN.",
             "<strong>Segnalazioni di errore.</strong> Il tipo di errore, il messaggio di errore e il punto nel nostro codice, la schermata in cui ti trovavi e gli ultimi eventi di gioco prima dell’errore."
           ]
         },
@@ -83,7 +85,7 @@ export const privacyIt: LegalDocument = {
         {
           kind: "list",
           items: [
-            "Il tuo indirizzo IP non viene memorizzato e non viene usato per localizzarti. Non raccogliamo la tua posizione.",
+            "Il tuo indirizzo IP non viene memorizzato. Lo usiamo solo per ricavare il tuo paese e per limitare quante richieste arrivano da un solo indirizzo. Non raccogliamo la tua posizione precisa: niente GPS, nessuna città, nessun indirizzo di casa.",
             "Niente nome, email, numero di telefono, contatti o foto.",
             "Niente ID pubblicitario e niente ID del dispositivo.",
             "Nessun testo che scrivi. Il gioco non ha una chat."
@@ -179,7 +181,7 @@ export const privacyIt: LegalDocument = {
           items: [
             "Registrazioni dettagliate, cioè gli eventi e le segnalazioni di errore così come li ha inviati il gioco: fino a 30 giorni.",
             "La tua attività giorno per giorno: 32 giorni.",
-            "Una riga per il tuo ID giocatore (primo giorno, ultimo mese, versione del gioco, piattaforma, regione): per 13 mesi dopo l’ultimo mese in cui hai giocato con quell’ID. Non viene mai conservata per più di 25 mesi dal tuo primo giorno con quell’ID.",
+            "Una riga per il tuo ID giocatore (primo giorno, ultimo mese, versione del gioco, piattaforma, paese): per 13 mesi dopo l’ultimo mese in cui hai giocato con quell’ID. Non viene mai conservata per più di 25 mesi dal tuo primo giorno con quell’ID.",
             "La registrazione della verifica di un acquisto viene eliminata 30 giorni dopo l’acquisto.",
             "Le statistiche su tutti i giocatori insieme non contengono il tuo ID giocatore. Le conserviamo senza limiti di tempo."
           ]

@@ -4,7 +4,8 @@
  * Rewritten on 2026-12-05 for the game's own analytics (Moku Analytics): what the game sends, the
  * player ID, the switch, retention, Cloudflare. Since 2026-12-06 it also names the deletion from the
  * game settings: within 7 days of the request reaching our server, no confirmation, a new player ID
- * after it.
+ * after it. Since 2026-12-12 it names the country the server works out from the request's IP address
+ * (country only, the IP not stored).
  *
  * Slots the page fills (see `src/lib/legal.ts`): `{email:support}` becomes the support address link,
  * `{route:deleteData}` the URL of that page in the same locale. The owner's address is final, so
@@ -83,6 +84,7 @@ export const privacyEn: LegalDocument = {
             "<strong>How the game is played.</strong> When a session starts and ends, which steps of the game you start, finish or fail, in-game currency you earn and spend, offers you see and open.",
             "<strong>Purchases.</strong> That a purchase was started, completed, failed or cancelled, and which product it was. No price and no payment details.",
             "<strong>Technical data.</strong> The game version, iOS or Android and its version, the device model when the game can read it, the amount of memory, the language of the game, the region set in your device settings, frame rate and memory use.",
+            "<strong>Your country.</strong> When the game sends statistics, our server works out your country from the IP address of the request. Only the country, nothing more precise: no city, no area, no coordinates. If you use a VPN, it is the VPN’s country.",
             "<strong>Error reports.</strong> The error type, the error message and the place in our code, the screen you were on, and the last game events before the error."
           ]
         },
@@ -90,7 +92,7 @@ export const privacyEn: LegalDocument = {
         {
           kind: "list",
           items: [
-            "Your IP address is not stored and is not used to locate you. We do not collect your location.",
+            "Your IP address is not stored. We use it only to work out your country and to limit how many requests come from one address. We do not collect your precise location: no GPS, no city, no street address.",
             "No name, email, phone number, contacts or photos.",
             "No advertising ID and no device ID.",
             "No text that you type. The game has no chat."
@@ -186,7 +188,7 @@ export const privacyEn: LegalDocument = {
           items: [
             "Detailed records, the events and error reports as the game sent them: up to 30 days.",
             "Your activity by day: 32 days.",
-            "One line for your player ID (first day, last month, game version, platform, region): until 13 months after the last month you played with that ID. It is never kept longer than 25 months after your first day with that ID.",
+            "One line for your player ID (first day, last month, game version, platform, country): until 13 months after the last month you played with that ID. It is never kept longer than 25 months after your first day with that ID.",
             "A record of a purchase check is deleted 30 days after the purchase.",
             "Statistics about all players together do not contain your player ID. We keep them without a time limit."
           ]
